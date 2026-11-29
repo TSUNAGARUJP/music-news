@@ -1,0 +1,1821 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T10:45:21.013149+00:00",
+ "article_count": 173,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "Mike Love死去がBBC・CNNなど一般メディアでも大きく報じられた。ヒップホップでは2Pacのドキュメンタリーをめぐる発言やMeek Millの集客論争など、議論の切り口がある話題が多い日。",
+  "top": [
+   {
+    "id": "s3",
+    "title_ja": "The Beach Boys共同創設者Mike Loveが85歳で死去",
+    "genre": "POP",
+    "summary_ja": "The Beach Boysの共同創設者でシンガーのMike Loveが、85歳で亡くなったと報じられている。「Good Vibrations」「California Girls」「Kokomo」など、バンドの代表曲の共作者として知られる。",
+    "why_ja": "BBC・CNN・AP通信など一般メディアを含む11媒体が報じ、関連ニュース動画は公開5時間で約17万回再生された。日本でもuDiscoverMusic Japanが追悼記事を掲載している。",
+    "debate_ja": "The Beach Boysのサウンドは、今の音楽にどう受け継がれている？",
+    "line_point": "The Beach Boys共同創設者Mike Loveが85歳で死去。「Good Vibrations」などの共作者",
+    "reels": [
+     {
+      "hook": "Beach Boysの明るさ、誰が作ったか知ってる？",
+      "angle": "訃報の事実→代表曲の共作者としての役割→歌詞が描いたカリフォルニア像を自分の言葉で語る→好きな1曲をコメントで募集"
+     },
+     {
+      "hook": "「Good Vibrations」の共作者は彼だった",
+      "angle": "共作した代表曲を短く紹介し、作詞面での貢献を解説。日本の追悼記事が触れた歌詞の世界とカリフォルニア像も紹介する"
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "title_ja": "Jamie Miller「Babydoll」全英6週1位、ウェールズ勢56年ぶり",
+    "genre": "POP",
+    "summary_ja": "Jamie Millerの「Babydoll」が全英チャートで6週1位を記録した。ウェールズ出身のアーティストが6週首位を続けたのは1971年以来で、56年ぶりの記録になる。新たに公開されたMVにはElton Johnも出演している。",
+    "why_ja": "MVは公開92時間で約410万回再生され、YouTube音楽チャートで英国1位・米国14位に入っている。Billboard Hot 100でも最高30位を記録し、日本ではuDiscoverMusic Japanが報じている。",
+    "debate_ja": "なぜ今「Babydoll」がここまでロングヒットしたのか？",
+    "line_point": "Jamie Miller「Babydoll」が全英6週1位。ウェールズ勢で56年ぶりの長期首位、MVにElton John",
+    "reels": [
+     {
+      "hook": "6週連続1位、この曲の何がそんなに刺さる？",
+      "angle": "記録の事実→ロングヒットの理由を論点に→曲の魅力やElton John出演への自分の見解→ヒットの理由をコメントで募集"
+     },
+     {
+      "hook": "ウェールズ勢でこの記録は56年ぶり",
+      "angle": "1971年以来という記録の重みを説明し、英国1位・米国14位・Hot 100最高30位の数字を並べて、英米での受け方の差を読み解く"
+     }
+    ]
+   },
+   {
+    "id": "s28",
+    "title_ja": "2Pacのテープ巡りAngie MartinezがDiddyらの関与を否定",
+    "genre": "Hip-Hop",
+    "summary_ja": "Netflixのドキュメンタリーと報じられている『The Tupac Tapes with Angie Martinez』が注目を集めている。Angie Martinezは、DiddyとJAY-Zはこのテープに一切関わっていないと説明した。一方で、E.D.I. Meanは2Pacのインタビューが全編は公開されていないと主張していると報じられている。",
+    "why_ja": "HotNewHipHopやComplexが報じ、今日の候補だけでも2Pac関連の話題が4件出ている。一般メディアの報道はなく、ヒップホップメディアを中心に広がっている話題。",
+    "debate_ja": "亡くなった人のインタビューは、どこまで公開すべき？",
+    "line_point": "2Pac関連のNetflix作品で、Angie MartinezがDiddyとJAY-Zの関与を否定。全編未公開との指摘も",
+    "reels": [
+     {
+      "hook": "故人の声、全部出すべき？一部だけでいい？",
+      "angle": "作品と否定コメントの事実→E.D.I. Meanの指摘から編集の是非を論点に→自分の見解→どこまで公開すべきかをコメントで募集"
+     },
+     {
+      "hook": "2Pacの話題、なぜ今また増えてる？",
+      "angle": "Monie LoveやAnthony Mackieの発言など、同じ時期に出た2Pac関連の報道を並べ、ドキュメンタリーをきっかけに噂や再評価が広がる流れを解説"
+     }
+    ]
+   },
+   {
+    "id": "s25",
+    "title_ja": "Joe Budden、Meek Millのツアー苦戦の理由を持論展開",
+    "genre": "Hip-Hop",
+    "summary_ja": "Joe Buddenが自身のポッドキャストで、Meek Millのツアーが苦戦している理由について持論を述べた。その後ネット上での言い合いに発展し、Joe BuddenがMeek Millを「Failed Rapper」と呼んだとComplexが報じている。",
+    "why_ja": "ComplexとHotNewHipHopの2媒体が報じた。人気ラッパーのライブ集客という、業界の現実に踏み込んだ話題になっている。",
+    "debate_ja": "ラッパーのツアー集客を左右するのは、ヒット曲？話題性？",
+    "line_point": "Joe BuddenがMeek Millのツアー苦戦の理由を語り、ネット上で応酬に発展と報道",
+    "reels": [
+     {
+      "hook": "ヒット曲があってもツアーは埋まらない？",
+      "angle": "発言と応酬の事実→集客を決める要素は何かを論点に→自分の見解→大事だと思う要素をコメントで募集。個人批判ではなく仕組みに焦点を当てる"
+     },
+     {
+      "hook": "ポッドキャストの一言が論争に発展",
+      "angle": "ポッドキャストでの発言がアーティスト本人との応酬に発展した流れを解説し、ラップ界でトーク番組が持つ影響力を整理する"
+     }
+    ]
+   },
+   {
+    "id": "s20",
+    "title_ja": "Janelle Monáeら、Macklemoreのツアー巡り会場に書簡",
+    "genre": "POP",
+    "summary_ja": "Macklemoreは、自身の「Free Palestine Tour」を受け入れなかったと述べていた。その会場に向けた書簡に、Janelle Monáe、Ms. Rachel、Kneecapらが署名した。書簡はMadison Square Garden、Crypto.com Arena、Chase Centerなどを名指ししており、Jane FondaやMark Ruffaloも署名したと報じられている。",
+    "why_ja": "Consequenceが報じた。音楽家に加えて俳優も名を連ねており、公演会場の判断と表現の場をめぐる議論に広がる可能性がある。",
+    "debate_ja": "会場が公演の内容を理由に開催を判断するのはアリ？ナシ？",
+    "line_point": "Janelle Monáeらが、MacklemoreのFree Palestine Tourを受け入れないとされた会場に書簡",
+    "reels": [
+     {
+      "hook": "会場が公演を断るのは、アリ？ナシ？",
+      "angle": "書簡の事実→会場側の運営判断と表現の自由という両方の見方を整理→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "署名した顔ぶれが意外と幅広い",
+      "angle": "Janelle Monáe、Kneecap、Ms. Rachel、Jane Fondaら署名者の顔ぶれを紹介し、名指しされた会場とあわせて、報じられた事実だけで経緯を整理する"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [
+    {
+     "id": "s47",
+     "title_ja": "EXIT206、高級車倉庫をシアトルのレイブ会場に",
+     "note": "希少車が並ぶ倉庫にVOID Acousticsの音響を導入。Alison Wonderlandらが出演。"
+    }
+   ],
+   "POP": [
+    {
+     "id": "s2",
+     "title_ja": "Take That、『Dreamers』で10作目の全英1位",
+     "note": "ABBA、Elton John、Michael Jacksonと並ぶ歴代記録に。BBCも報道。"
+    },
+    {
+     "id": "s12",
+     "title_ja": "CL、2027年のソロアルバム発表を目指すと語る",
+     "note": "CLが2027年のソロアルバムのリリースに向けて「ベストを尽くす」とコメント。"
+    }
+   ],
+   "Hip-Hop": [
+    {
+     "id": "s22",
+     "title_ja": "50 Cent、Eminemが新アルバムを制作中と明かす",
+     "note": "タイトルや発売日は未定。Paul RosenbergやKid Rockらも手がかりを発言。"
+    },
+    {
+     "id": "s27",
+     "title_ja": "E.D.I. Mean、Netflixの2Pac作品は全編でないと指摘",
+     "note": "Angie Martinezが2Pacのインタビューを全部は公開していないと主張。"
+    }
+   ],
+   "Other": [
+    {
+     "id": "s5",
+     "title_ja": "Deep Purple新作『SPLAT!』に見る新体制の実力",
+     "note": "来日公演でも示した新体制の実力を新作から読み解き、長寿バンドの今を語れる。"
+    },
+    {
+     "id": "s29",
+     "title_ja": "Anthony Mackie、2Pacは3つの現実を生きたと語る",
+     "note": "Anthony Mackieが語る2Pac像を入り口に、伝説のラッパーの多面性を掘り下げられる。"
+    },
+    {
+     "id": "s33",
+     "title_ja": "The Weeknd『Starboy』10周年記念盤が発売",
+     "note": "記念盤の内容と、未公開だった「I Feel It Coming」別バージョンMVから名盤を振り返れる。"
+    }
+   ]
+  },
+  "japan_tours": [
+   {
+    "id": "s44",
+    "title_ja": "Gyubin、20歳の誕生日に日本初の単独ライブ開催",
+    "note": "20歳の誕生日に開催。ファンからのサプライズに感激し、セットリストも公開。"
+   },
+   {
+    "id": "s42",
+    "title_ja": "VXON、フィリピンフェスティバル東京で初来日",
+    "note": "『フィリピンフェスティバル東京 2026』1日目に出演し、日本語曲「KNT（君の特別）」を日本初披露。"
+   },
+   {
+    "id": "s41",
+    "title_ja": "The Roots、来日ツアーのセットリスト予想が公開",
+    "note": "Mikiki by TOWER RECORDSが、名曲とカバーを軸にセットリストを予想。"
+   }
+  ],
+  "tour_candidates": 5
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s3",
+   "label": "Mike Love, Beach Boys co-founder, dies at 85",
+   "artists": [
+    "The Beach Boys",
+    "Mike Love"
+   ],
+   "genre": "POP",
+   "kind": "death",
+   "talk": 1,
+   "outlets": [
+    "AP通信",
+    "BBC",
+    "Billboard",
+    "CNN",
+    "Consequence",
+    "NME",
+    "Pitchfork",
+    "Rolling Stone",
+    "The Guardian",
+    "Variety",
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 11,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [
+    "AP通信",
+    "BBC",
+    "CNN",
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 10,
+   "score": 15,
+   "latest": "2026-11-29T10:22:34+00:00",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "title": "The Beach Boys co-founder Mike Love dies aged 85",
+     "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-11-29T10:22:34+00:00",
+     "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around."
+    },
+    {
+     "outlet": "NME",
+     "title": "The Beach Boys co-founder Mike Love dies aged 85: “The deeper the joy, the deeper the sorrow”",
+     "link": "https://www.nme.com/news/music/the-beach-boys-co-founder-mike-love-dies-aged-85-3977204",
+     "published": "2026-11-29T08:34:33+00:00",
+     "summary": "The singer co-wrote some of the band's biggest hits, including ‘Good Vibrations’, ‘California Girls’ and ‘Kokomo’ The post The Beach Boys co-founder Mike Love dies aged 85: “The deeper the joy, the deeper the sorrow” appeared first on NME ."
+    },
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "【追悼】ビーチ・ボーイズのマイク・ラヴによる歌詞世界とカリフォルニア・ラヴの創造",
+     "link": "https://www.udiscovermusic.jp/stories/californian-dream2",
+     "published": "2026-11-29T07:29:43+00:00",
+     "summary": "2026年11月29日、マイク・ラブが亡くなった。彼はザ・ビーチ・ボーイズの中心人物として、明るく親しみやすい歌声と個性的な存在感でバンドの音楽を支えてきた。ブライアン・ウィルソンらとともに生み出した楽曲の数々は、カリフォルニアの陽光や青春のきらめきを世界中に届け、世代を超えて愛されている。 The post 【追悼】ビーチ・ボーイズのマイク・ラヴによる歌詞世界とカリフォルニア・ラヴの創造 appeared first on uDiscoverMusic | 洋楽についての音"
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Beach Boys co-founder and singer Mike Love dies aged 85",
+     "link": "https://www.theguardian.com/culture/2026/nov/29/beach-boys-co-founder-and-singer-mike-love-dies-aged-85",
+     "published": "2026-11-29T07:05:44+00:00",
+     "summary": "Love co-wrote hits such as Good Vibrations and I Get Around, and fronted the group in its latter years, sometimes amid legal disputes Mike Love of the Beach Boys – a life in pictures Mike Love, the co-founder of the Beach Boys who later led"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "See Mike Love and Brian Wilson Close Out Their Last Concerts With Same Song",
+     "link": "https://www.rollingstone.com/music/music-news/mike-love-brian-wilson-fun-fun-fun-last-concert-show-1235665687/",
+     "published": "2026-11-29T06:29:27+00:00",
+     "summary": "The last time they each took the stage, when they were unable to stand and could barely sing, both men ended the night with 1964's \"Fun, Fun, Fun\""
+    },
+    {
+     "outlet": "Billboard",
+     "title": "John Stamos, Carnie Wilson and More Remember Beach Boys’ Mike Love",
+     "link": "https://www.billboard.com/music/music-news/mike-love-tributes-john-stamos-beach-boys-1236390600/",
+     "published": "2026-11-29T05:44:57+00:00",
+     "summary": "John Stamos, Carnie Wilson and more are remembering the Beach Boys co-founder, who died Saturday (Nov. 28) at 85."
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "John Stamos Mourns Bandmate Mike Love: ‘Tonight, I’ll Cry Myself to Sleep’",
+     "link": "https://www.rollingstone.com/music/music-news/john-stamos-mike-love-tribute-1235665663/",
+     "published": "2026-11-29T05:24:06+00:00",
+     "summary": "\"It’s been a privilege to have loved someone enough to hurt this much,\" Longtime Beach Boys special guest writes"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Mike Love, Beach Boys’ co-founder and singer, dies at 85",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0NFBrRnpaUjdWNUVSazZWV1Blb1RNNHFJMzNfaHhQNmROMnVhNVJMTjRMQUhqMms2eTFyTEJvTXpaSm90WUdiRHJmVDdHUVFTck5zeXRPLUpOS0RodkYwNXVwampfYVJJY0hPMHVRc2d4dDRJZkxfZGF6bUR0X28?oc=5",
+     "published": "2026-11-29T05:15:58+00:00",
+     "summary": "Mike Love, Beach Boys’ co-founder and singer, dies at 85 CNN"
+    },
+    {
+     "outlet": "AP通信",
+     "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVVIZGZKRzY4R3FLaDk2M3NvSzhVM0RsX1FVQkhOMnl1XzVLZ3VvLXRUM1BTYk1va0VZT0wxM1h2bTU3ajFrM1NVRzFVOWY5d09YMjNMaW0yZXJFNldNMC0yc0pPWXBDMUNiWjgyMnItUEpoSmYyUXBiY1doVDVFaFFXbXlVQ1VralhGMmZob0ZrWXdaSHIxTUFB?oc=5",
+     "published": "2026-11-29T05:13:00+00:00",
+     "summary": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85 AP News"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "The Beach Boys’ Mike Love Dies at 85",
+     "link": "https://pitchfork.com/story/the-beach-boys-mike-love-dies-at-85/",
+     "published": "2026-11-29T04:48:23+00:00",
+     "summary": "A co-founder of the legendary group, Love had a contentious relationship with his bandmates for decades"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "g1mR36vAgis",
+    "title": "Mike Love, co-founder of Beach Boys and lead singer of \"California Girls,\" dies at 85",
+    "channel": "ABC7",
+    "published": "2026-11-29T05:44:14Z",
+    "hours_since": 5,
+    "views": 174927,
+    "url": "https://www.youtube.com/watch?v=g1mR36vAgis",
+    "views_per_hour": 34985
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s25",
+   "label": "Joe Budden questions Meek Mill's touring struggles",
+   "artists": [
+    "Meek Mill",
+    "Joe Budden"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-11-28T23:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Joe Budden Reveals Why Meek Mill’s Tours Are Struggling",
+     "link": "https://www.hotnewhiphop.com/1017304-joe-budden-meek-mill-touring",
+     "published": "2026-11-28T23:00:00+00:00",
+     "summary": "Joe Budden took to his podcast and offered up an explanation for why Meek Mill is struggling with touring. The post Joe Budden Reveals Why Meek Mill’s Tours Are Struggling appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "Complex",
+     "title": "Joe Budden Dubs Meek Mill a 'Failed Rapper' During Fiery Online Spat",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDZaeDg1ck9Tak9nRXNHaFNzcUVYMTNKNU0zWVAweTdRazlCOUF6TVFfbkxsMHlURVNaZkpzRDJfN1ZaZHkwUldVVkU1WnpFa29HSXVodnZzQlpPYTg5ejFqWktMd0lQOU9xWmdJQUtoOVVlQk9acndKdkQxMFhtbVhfVDVVX0g3TjVmZWZvVmRkQ0huNmgzdTVIcndLR2ZrNmctSDlOcHM?oc=5",
+     "published": "2026-11-28T21:31:21+00:00",
+     "summary": "Joe Budden Dubs Meek Mill a 'Failed Rapper' During Fiery Online Spat Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s6",
+   "label": "Monie Love disputes Miss Jones' Tupac Shakur rumor",
+   "artists": [
+    "Monie Love",
+    "Tupac Shakur"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-29T08:05:02+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Monie Love Screams Cap On Miss Jones’ Wild Tupac Shakur Rumor",
+     "link": "https://allhiphop.com/rumors/monie-love-screams-cap-on-miss-jones-wild-tupac-shakur-rumor/",
+     "published": "2026-11-29T08:05:02+00:00",
+     "summary": "Monie Love goes off over Miss Jones’ Tupac rumors, but recalled what the iconic rapper whispered to her at a party."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s28",
+   "label": "Angie Martinez dispels Diddy and JAY-Z involvement in Tupac tapes",
+   "artists": [
+    "Angie Martinez",
+    "Tupac Shakur",
+    "Diddy",
+    "JAY-Z"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-28T20:07:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Angie Martinez Promises Diddy & JAŸ-Z Had Nothing To Do With The Tupac Tapes",
+     "link": "https://www.hotnewhiphop.com/1017301-angie-martinez-diddy-jay-z-tupac-tapes",
+     "published": "2026-11-28T20:07:00+00:00",
+     "summary": "\"The Tupac Tapes with Angie Martinez\" are getting a lot of attention right now, and Martinez is dispelling some myths. The post Angie Martinez Promises Diddy & JAŸ-Z Had Nothing To Do With The Tupac Tapes appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s20",
+   "label": "Janelle Monáe, Ms. Rachel, Kneecap sign letter against venue restrictions on 'Free Palestine Tour'",
+   "artists": [
+    "Janelle Monáe",
+    "Ms. Rachel",
+    "Kneecap"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "Consequence"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-28T17:28:35+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "Janelle Monáe, Ms. Rachel, Kneecap, More Sign Letter to Venues Macklemore Said Wouldn’t Host “Free Palestine Tour”",
+     "link": "https://consequence.net/2026/11/letter-supporting-macklemore/",
+     "published": "2026-11-28T17:28:35+00:00",
+     "summary": "Jane Fonda, Mark Ruffalo, and Allison Russell also signed the letter calling out Madison Square Garden, Crypto.com Arena, Chase Center, and more. Janelle Monáe, Ms. Rachel, Kneecap, More Sign Letter to Venues Macklemore Said Wouldn’t Host “"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s27",
+   "label": "E.D.I. Mean claims Angie Martinez didn't share full Tupac interview",
+   "artists": [
+    "E.D.I. Mean",
+    "Angie Martinez",
+    "Tupac Shakur"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-28T16:55:22+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "E.D.I. Mean Says Angie Martinez Didn't Share 'Whole' 2Pac Interview in Netflix Doc",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQODFMVDlHSmZRTE55MUVTY3FFejBIMG5FUWg5Z0ZEWHBMbFZvWF9QWmxOLVI0bkI3ODNrRHVMbURjaEZ6Y0VpNVJFLXU0RVZEZTFHRDVwRy1POGtCbVdLeVE0Q3Z1cW1jNmo2NTlpSmVIOWdSaTdNTVFjMnlkdWlvNm9ZR0VCOUhpYktlWDBpTXRkbkRwaTFiOF9pQ3hudVk?oc=5",
+     "published": "2026-11-28T16:55:22+00:00",
+     "summary": "E.D.I. Mean Says Angie Martinez Didn't Share 'Whole' 2Pac Interview in Netflix Doc Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s26",
+   "label": "Meek Mill speaks on American media and Islam",
+   "artists": [
+    "Meek Mill"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-28T08:08:29+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Meek Mill Says ‘American Media’ Has Hit an ‘All-Time Low,’ Floats Taking His Shahada in Dubai",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNFNIZFN2Q0oyaHBFdFRoaXc0YlByYmNiOWxFNUtUbXFzN1V3Wi04LVJ2Y2duQmoyOVZXR2U1cUwyOXpMb1RFMHlKYW11QllkWVhKS1RCaDZlbnkxYUlXSDAtS1I0dTVIWjd4TlZlMXZWcjUxZnU4WFkzVXY4clFicUo5dEpFUQ?oc=5",
+     "published": "2026-11-28T08:08:29+00:00",
+     "summary": "Meek Mill Says ‘American Media’ Has Hit an ‘All-Time Low,’ Floats Taking His Shahada in Dubai Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s2",
+   "label": "Take That score 10th UK No. 1 album with 'Dreamers'",
+   "artists": [
+    "Take That"
+   ],
+   "genre": "POP",
+   "kind": "chart",
+   "talk": 0,
+   "outlets": [
+    "BBC",
+    "Billboard"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-11-29T10:36:11+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Take That Score 10th U.K. No. 1 Album With ‘Dreamers’ With Massive Opening Week",
+     "link": "https://www.billboard.com/music/chart-beat/take-that-dreamers-uk-number-one-1236390622/",
+     "published": "2026-11-29T10:36:11+00:00",
+     "summary": "They're now tied with ABBA, Elton John and Michael Jackson on the all-time list."
+    },
+    {
+     "outlet": "BBC",
+     "title": "Take That say 10th number one album feels as special as first",
+     "link": "https://www.bbc.co.uk/news/articles/cvlyj7wy7j5go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-11-28T12:45:19+00:00",
+     "summary": "The Manchester group has topped the UK album chart with Dreamers."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s13",
+   "label": "PJ Sin Suela participates in Puerto Rico Black Friday protests",
+   "artists": [
+    "PJ Sin Suela"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-29T03:02:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Grammy Winning Rapper PJ Sin Suela Joins Puerto Rico’s Black Friday Day Of Outrage",
+     "link": "https://allhiphop.com/news/grammy-winning-rapper-pj-sin-suela-joins-puerto-ricos-black-friday-day-of-outrage/",
+     "published": "2026-11-29T03:02:00+00:00",
+     "summary": "Puerto Rican rapper and doctor PJ Sin Suela marched in San Juan on Black Friday over high bills and public services."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s21",
+   "label": "Ginuwine takes back master tapes in AI video game",
+   "artists": [
+    "Ginuwine"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Consequence"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-28T15:37:47+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "Ginuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game",
+     "link": "https://consequence.net/2026/11/ginuwine-ai-video-game/",
+     "published": "2026-11-28T15:37:47+00:00",
+     "summary": "The R&B singer goes face-to-face with an evil Sony Music executive in the outlandish web game. Ginuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game Travis Bland"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s22",
+   "label": "50 Cent says Eminem working on new album",
+   "artists": [
+    "Eminem",
+    "50 Cent"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "announcement",
+   "talk": 1,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-28T15:13:33+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "50 Cent Says Eminem Is Working On A New Album: Everything We Know",
+     "link": "https://www.hotnewhiphop.com/1017296-eminem-new-album-everything-we-know",
+     "published": "2026-11-28T15:13:33+00:00",
+     "summary": "Eminem has no release date, title, or tracklist yet, but 50 Cent, Paul Rosenberg, IDK, and Kid Rock have all added clues. Here is what we know so far. The post 50 Cent Says Eminem Is Working On A New Album: Everything We Know appeared first"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s1",
+   "label": "Jamie Miller's 'Babydoll' becomes longest-running UK No. 1 by Welsh act in 56 years",
+   "artists": [
+    "Jamie Miller"
+   ],
+   "genre": "POP",
+   "kind": "chart",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-11-29T10:36:34+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Jamie Miller’s ‘Babydoll’ is Longest-Running U.K. No. 1 by a Welsh Act in 56 Years",
+     "link": "https://www.billboard.com/music/chart-beat/jamie-miller-babydoll-sixth-week-1236390625/",
+     "published": "2026-11-29T10:36:34+00:00",
+     "summary": "The last Welsh act to achieve a six-week run came in 1971."
+    },
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "ジェイミー・ミラー、全英6週1位「Babydoll」のMV公開。エルトン・ジョンが出演",
+     "link": "https://www.udiscovermusic.jp/news/jamie-miller-babydoll-elton-john-video",
+     "published": "2026-11-28T10:55:56+00:00",
+     "summary": "ジェイミー・ミラーが「Babydoll」のMVを公開。ジェイソン・レスター監督の映像にはエルトン・ジョンも登場する。全英チャート6週1位、Billboard Hot 100最高30位を記録した楽曲の新映像。 The post ジェイミー・ミラー、全英6週1位「Babydoll」のMV公開。エルトン・ジョンが出演 appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "chart": [
+    {
+     "id": "HQoB61gvVOw",
+     "title": "Jamie Miller - Babydoll (Official Music Video)",
+     "channel": "JamieMillerVEVO",
+     "published": "2026-11-25T15:00:10Z",
+     "hours_since": 92,
+     "views": 4100298,
+     "url": "https://www.youtube.com/watch?v=HQoB61gvVOw",
+     "region": "GB",
+     "rank": 1
+    },
+    {
+     "id": "HQoB61gvVOw",
+     "title": "Jamie Miller - Babydoll (Official Music Video)",
+     "channel": "JamieMillerVEVO",
+     "published": "2026-11-25T15:00:10Z",
+     "hours_since": 92,
+     "views": 4100298,
+     "url": "https://www.youtube.com/watch?v=HQoB61gvVOw",
+     "region": "US",
+     "rank": 14
+    }
+   ],
+   "video": {
+    "id": "HQoB61gvVOw",
+    "title": "Jamie Miller - Babydoll (Official Music Video)",
+    "channel": "JamieMillerVEVO",
+    "published": "2026-11-25T15:00:10Z",
+    "hours_since": 92,
+    "views": 4100298,
+    "url": "https://www.youtube.com/watch?v=HQoB61gvVOw",
+    "region": "GB",
+    "rank": 1
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s24",
+   "label": "Drake spotted at Texas A&M game with Sexyy Red and others",
+   "artists": [
+    "Drake"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-11-29T03:00:52+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Drake Makes It To Kyle Field After Johnny Manziel’s Earlier Plans Fell Through",
+     "link": "https://allhiphop.com/news/drake-makes-it-to-kyle-field-after-johnny-manziels-earlier-plans-fell-through/",
+     "published": "2026-11-29T03:00:52+00:00",
+     "summary": "Drake turns up at the Lone Star Showdown months after Johnny Manziel said illness derailed their plans to watch Texas A&M."
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Drake Spotted Alongside Sexyy Red, Shane Gillis, & Johnny Manziel At Texas A&M Game",
+     "link": "https://www.hotnewhiphop.com/1017299-drake-johnny-manziel-texas-am",
+     "published": "2026-11-28T17:08:52+00:00",
+     "summary": "Drake linked up with Sexyy Red, Shane Gillis, and Johnny Manziel at Kyle Field as Texas beat Texas A&M 16-6 in the Lone Star Showdown on Friday. The post Drake Spotted Alongside Sexyy Red, Shane Gillis, & Johnny Manziel At Texas A&M Game ap"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s45",
+   "label": "Vale – Song by Lackvill",
+   "artists": [],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-29T07:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Vale – Song by Lackvill",
+     "link": "https://www.hotnewhiphop.com/1017259-vale-lackvill",
+     "published": "2026-11-29T07:00:00+00:00",
+     "summary": "Lackvill has returned, this time with a hard-hitting new track called \"Vale,\" that builds upon his signature sound. The post Vale – Song by Lackvill appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s11",
+   "label": "BET creates annual Chaka Khan Humanitarian Award",
+   "artists": [
+    "Chaka Khan"
+   ],
+   "genre": "POP",
+   "kind": "award",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-29T06:02:12+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "BET Creates Annual Chaka Khan Humanitarian Award",
+     "link": "https://allhiphop.com/news/bet-creates-annual-chaka-khan-humanitarian-award/",
+     "published": "2026-11-29T06:02:12+00:00",
+     "summary": "BET created an annual Chaka Khan Humanitarian Award for artists and cultural figures, with the first recipient due in 2027."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s10",
+   "label": "Yasiin Bey brings 'The Ecstatic' and new work to Blue Note LA",
+   "artists": [
+    "Yasiin Bey"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "tour",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-29T05:01:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Yasiin Bey Brings New Work And ‘The Ecstatic’ To Blue Note LA",
+     "link": "https://allhiphop.com/news/yasiin-bey-blue-note-los-angeles-ecstatic-archives-new-works/",
+     "published": "2026-11-29T05:01:00+00:00",
+     "summary": "Yasiin Bey splits a Los Angeles run between his revived 2009 album and a pair of late-night sets billed as new work."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s12",
+   "label": "CL plans to release solo album in 2027",
+   "artists": [
+    "CL"
+   ],
+   "genre": "POP",
+   "kind": "announcement",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-29T04:08:40+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "CL Says She’s Pushing to Release a Solo Album in 2027: ‘I’ll Do My Best'",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3UxZWZDRi1NN1JDTnp1WUpEemt4X0U2bnk5NHJyVWczTXdlc2w4YVc4VThGcVg5NDJJNm5nbG9mN3QzX0diX1R0MlowZ3BXeWFXY3J0ZGlRRldybjVEaXRDcFg5Nld5bGNIdEQyRTJESnA3VFVYMmFYOF91aGxkV2FrNnN5S2V1R2xCcTRCX3RJOGdM?oc=5",
+     "published": "2026-11-29T04:08:40+00:00",
+     "summary": "CL Says She’s Pushing to Release a Solo Album in 2027: ‘I’ll Do My Best' Complex"
+    }
+   ],
+   "chart": [
+    {
+     "id": "f7zX9Xd2CNI",
+     "title": "Closer",
+     "channel": "SIXTONES - Topic",
+     "published": "2026-11-27T15:00:26Z",
+     "hours_since": 44,
+     "views": 565687,
+     "url": "https://www.youtube.com/watch?v=f7zX9Xd2CNI",
+     "region": "JP",
+     "rank": 3
+    }
+   ],
+   "video": {
+    "id": "f7zX9Xd2CNI",
+    "title": "Closer",
+    "channel": "SIXTONES - Topic",
+    "published": "2026-11-27T15:00:26Z",
+    "hours_since": 44,
+    "views": 565687,
+    "url": "https://www.youtube.com/watch?v=f7zX9Xd2CNI",
+    "region": "JP",
+    "rank": 3
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s9",
+   "label": "Lizzo receives Houston's Key to the City, reunites with high school marching band",
+   "artists": [
+    "Lizzo"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-29T02:35:16+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Lizzo Receives Houston's Key to the City and Reunites With Her High School Marching Band",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTVZGV3NIWWFXV29MS1p4dWpOSUVKMjFEUWR0X0pvbTdSUXU4azJnaHlubUdwVmp2TkZzbllPNjZWbng4bjFrRWJFZ1FvMk9TeUF3bFRjQmp2alNsMkwxX3RiOHk0bzgwaFVuY0p1STI1MHlwXzNRNkF3YWtYaDVSNlRfUHl1R21sdEduMWw2WQ?oc=5",
+     "published": "2026-11-29T02:35:16+00:00",
+     "summary": "Lizzo Receives Houston's Key to the City and Reunites With Her High School Marching Band Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s46",
+   "label": "Lil Uzi Vert Honors Malayshia Alford After Philadelphia Funeral",
+   "artists": [],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-29T02:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Lil Uzi Vert Honors Malayshia Alford After Philadelphia Funeral",
+     "link": "https://allhiphop.com/news/lil-uzi-vert-honors-malayshia-alford-after-philadelphia-funeral/",
+     "published": "2026-11-29T02:00:00+00:00",
+     "summary": "Lil Uzi Vert remembers Malayshia Alford and urges Philadelphia to look after one another after the child's funeral."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s47",
+   "label": "EXIT206 Turns Exotic Car Warehouse Into Seattle Rave Venue With Alison Wonderland, SIDEPIECE and More",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "EDM.com"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-29T00:57:34+00:00",
+   "articles": [
+    {
+     "outlet": "EDM.com",
+     "title": "EXIT206 Turns Exotic Car Warehouse Into Seattle Rave Venue With Alison Wonderland, SIDEPIECE and More",
+     "link": "https://edm.com/events/seattle-exit206-exotic-car-warehouse-electronic-music-shows/",
+     "published": "2026-11-29T00:57:34+00:00",
+     "summary": "The Emerald City's nightlife scene is shifting into a higher gear with EXIT206, pairing a warehouse full of rare cars with a VOID Acoustics sound system. The post EXIT206 Turns Exotic Car Warehouse Into Seattle Rave Venue With Alison Wonder"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s35",
+   "label": "Dolly Parton tribute at 2026 Soul Train Awards",
+   "artists": [
+    "Dolly Parton",
+    "Mickey Guyton",
+    "Brittney Spencer"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-28T23:14:52+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Dolly Parton’s Sister Reacts to ‘Jolene’ Duet From 2026 Soul Train Awards",
+     "link": "https://www.billboard.com/music/awards/dolly-parton-jolene-soul-train-awards-sister-stella-1236390540/",
+     "published": "2026-11-28T23:14:52+00:00",
+     "summary": "\"If you’re gonna do something do it with your whole heart and both titties,\" Stella Parton wrote, raving about Mickey Guyton and Brittney Spencer's performance in tribute to the country icon."
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Tyla & PARTYNEXTDOOR, Dolly Parton & Freddie Jackson Tributes & More Highlights From 2026 Soul Train Awards",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeXR6LTJ6cVVNQW9nT2xkcUgxV2pJbjR6SDdldnBxTWxmQ1VJRTFOODd0eFYtVzMtSk9TVnRCMmdoemZLYXE5U3NlQUJqOHpKcGJkRkRyN1ZzTlZLamMweUtTWFU4RFhiSlB1Ui10c0lKT3Q4aFF2bFU1MHcweEdHcHBjOWhBYVk?oc=5",
+     "published": "2026-11-28T16:02:15+00:00",
+     "summary": "Tyla & PARTYNEXTDOOR, Dolly Parton & Freddie Jackson Tributes & More Highlights From 2026 Soul Train Awards Billboard"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s32",
+   "label": "Prince Estate releases '3121' Las Vegas live album",
+   "artists": [
+    "Prince"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-28T23:09:21+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Prince Estate Drops '3121' Las Vegas Live Album Ahead of Concert Film",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLS1USV94d3lJSGFiQkY2S3ZobktTcFR1UkJVdGRha04yZXNIMnF0dmY5MGlQX1NReWw5SEdxMXJpYndaWm5Od0hVZEVTYmJ3VXpaa2lUXzJNV0tsOFFCVE85OF9VSjZBd2V4b0JUdzRIdGlzYk9GYzRvZ0U4TlVYRk9tVEZYZGRFZGRmMmJNZmlsZw?oc=5",
+     "published": "2026-11-28T23:09:21+00:00",
+     "summary": "Prince Estate Drops '3121' Las Vegas Live Album Ahead of Concert Film Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s14",
+   "label": "Lloyd Banks previews 'Money in the Bank' with new track 'Dímelo'",
+   "artists": [
+    "Lloyd Banks"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-28T19:45:22+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Lloyd Banks Previews More 'Money in the Bank' Music With New Track \"Dímelo\"",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY1ZsUXpTRzVOX1Q5N0ctTWREbEw4U3duNEpWV1U5QmcxeUNYd3dySjlUcnRBMEJ6ZW9sQUpjb0NkSE1nQzVIX1E3SDh3TGR1QUNmMWhBNUl2endJX1VGV2Q1LXNSb0FQb2dXNWJtN3liLVJkS3BzUnZCSjhUZGRlWVFBRU5za0ZoXzdTMG9DOVJHd0U4b2RN?oc=5",
+     "published": "2026-11-28T19:45:22+00:00",
+     "summary": "Lloyd Banks Previews More 'Money in the Bank' Music With New Track \"Dímelo\" Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s15",
+   "label": "Ye releases new song 'Out of My Mind'",
+   "artists": [
+    "Ye"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-28T18:32:50+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Ye Releases New Song ‘Out of My Mind’: Stream It Here",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUTJMNElqV2RVTWZwdWQ3YmxJNXFvUEpFaFczdjJkc3U3OUtvVllRMDIxMkFuZm14cExoclNZWW81ZG90RWhlZjhGUFoxZ1o0TnpaNWoxd3luRWk4T2V2UmlYYmE5akJmb2E5cHBmUVdzdF81Y2RlVWY3RndyV0lwdWFDSTNWVEk1TUw0X0ZrRG5jdG9GVTFr?oc=5",
+     "published": "2026-11-28T18:32:50+00:00",
+     "summary": "Ye Releases New Song ‘Out of My Mind’: Stream It Here Billboard"
+    }
+   ],
+   "chart": [
+    {
+     "id": "ZVvlCy99AQg",
+     "title": "James Blunt - Another Year (Official Music Video)",
+     "channel": "James Blunt",
+     "published": "2026-11-27T12:00:08Z",
+     "hours_since": 47,
+     "views": 357352,
+     "url": "https://www.youtube.com/watch?v=ZVvlCy99AQg",
+     "region": "GB",
+     "rank": 7
+    },
+    {
+     "id": "xJy1bCLx_Kc",
+     "title": "OUT OF MY MIND",
+     "channel": "Kanye West - Topic",
+     "published": "2026-11-26T10:03:52Z",
+     "hours_since": 73,
+     "views": 1294731,
+     "url": "https://www.youtube.com/watch?v=xJy1bCLx_Kc",
+     "region": "US",
+     "rank": 28
+    }
+   ],
+   "video": {
+    "id": "ZVvlCy99AQg",
+    "title": "James Blunt - Another Year (Official Music Video)",
+    "channel": "James Blunt",
+    "published": "2026-11-27T12:00:08Z",
+    "hours_since": 47,
+    "views": 357352,
+    "url": "https://www.youtube.com/watch?v=ZVvlCy99AQg",
+    "region": "GB",
+    "rank": 7
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s44",
+   "label": "Gyubin celebrates 20th birthday with first solo Japan concert",
+   "artists": [
+    "Gyubin"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "KPOP monster"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "KPOP monster"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-11-28T13:15:02+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Babyface",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83Tl92OUR2LXFnazVnOWRkemd4R1VfbmxwVG5ZNFN4RXZmYS1ZUGdoSUs0S1lIcDR3cDQzU1lyQzhlbTlGWjE1Yk0yNXJBNnhQdEtza0dXdTZQM3AtWXdja1JuMkRkSEQxU0ZZ?oc=5",
+     "published": "2026-11-28T13:15:02+00:00",
+     "summary": "Babyface Billboard"
+    },
+    {
+     "outlet": "KPOP monster",
+     "title": "Gyubin（ギュビン）、20歳の誕生日に日本初単独ライブを開催！ ファンからのサプライズに感激「今私が一番幸せな人です！」［セットリストあり］",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxUmtRcUZRd3FJTWl3Y3g3NEJCSnFmYWdrM2g3cXVRc1ZtdDNadk80dFhsUEZGNi1zTS1feU1TaHBzMW9TckdCU0FRcGY?oc=5",
+     "published": "2026-11-28T13:04:33+00:00",
+     "summary": "Gyubin（ギュビン）、20歳の誕生日に日本初単独ライブを開催！ ファンからのサプライズに感激「今私が一番幸せな人です！」［セットリストあり］ KPOP monster"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s42",
+   "label": "VXON Philippine boy group makes Japan debut at Philippine Festival Tokyo",
+   "artists": [
+    "VXON"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "asiaent.net"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "asiaent.net"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-28T19:04:21+00:00",
+   "articles": [
+    {
+     "outlet": "asiaent.net",
+     "title": "フィリピン発ボーイズグループ「VXON（ヴィジョン）」初来日！『フィリピンフェスティバル東京 2026』1日目レポート、日本語曲「KNT（君の特別）Kimi no Tokubetsu」を日本初生披露",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QazI5RlpMZXIwVDFEamdPQ25IZWNiM2NWb2pDSTQ1SXMxRDFYejIzVkFKR193bE11aWx6Q285U0NPZkI4Vm5hSTNCUkFUMC1qajhYSEo0SWJTNGxCcFh3MG1CTkV6LTBrQ0MyVHNn?oc=5",
+     "published": "2026-11-28T19:04:21+00:00",
+     "summary": "フィリピン発ボーイズグループ「VXON（ヴィジョン）」初来日！『フィリピンフェスティバル東京 2026』1日目レポート、日本語曲「KNT（君の特別）Kimi no Tokubetsu」を日本初生披露 https://asiaent.net/"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s41",
+   "label": "The Roots Japan tour setlist prediction",
+   "artists": [
+    "The Roots"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Mikiki by TOWER RECORDS"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Mikiki by TOWER RECORDS"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-28T11:39:21+00:00",
+   "articles": [
+    {
+     "outlet": "Mikiki by TOWER RECORDS",
+     "title": "ザ・ルーツ（The Roots）来日ツアーのセットリストを大予想 名曲とカバーで体現するブラックミュージックの歴史",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43dzlVTUE4UHRzSEY5emJtVDdTNlBIYTZIZERNSkJxNEpRYzhxd1lBdzNfSmV0NHBwb01RSzkwVGhQNnMzRjUxNXJyeW9YZzZ0OVE?oc=5",
+     "published": "2026-11-28T11:39:21+00:00",
+     "summary": "ザ・ルーツ（The Roots）来日ツアーのセットリストを大予想 名曲とカバーで体現するブラックミュージックの歴史 Mikiki by TOWER RECORDS"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s40",
+   "label": "Iron Maiden celebrates 50th anniversary with Japan performance",
+   "artists": [
+    "Iron Maiden"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Yahoo!ニュース"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Yahoo!ニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-28T11:05:00+00:00",
+   "articles": [
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "アイアン・メイデン、黄金期の名曲で日本のファンを魅了 結成50周年に刻んだ圧倒的な存在感【ライブレポート】（オリコン）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05T0VfTzNRd0loMnloNlRidnVkSFBRYW9QekpyLTdXMmhUaW5aZTRUQUNZQUFhdjRMQU50aXlpbktjY2J6TEcyNVhBVTk2N2poUzJPU1ZhWEVHbENWVVJ5X2RBb2FlQXphS3E1bVprLTNHM0VTSlgySkZ3SUlodE0?oc=5",
+     "published": "2026-11-28T11:05:00+00:00",
+     "summary": "アイアン・メイデン、黄金期の名曲で日本のファンを魅了 結成50周年に刻んだ圧倒的な存在感【ライブレポート】（オリコン） Yahoo!ニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s43",
+   "label": "The Dawn Philippines rock legends announce March 2027 Japan debut",
+   "artists": [
+    "The Dawn"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "ニコニコニュース"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "ニコニコニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-28T06:45:34+00:00",
+   "articles": [
+    {
+     "outlet": "ニコニコニュース",
+     "title": "フィリピン・ロックの伝説、ついに日本へ！ The Dawn、2027年3月に初の日本公演開催決定！",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VbXIzM0FpWjVkRVpVQ2ctT3JmWnZTUkl0ZnhDMkZBb3p2bThEZnJIVjJDeEZaYlpTSVpKNW1JMEM4Y1ZaVXc0RkkybFdaTkZSLV8xQXpvNVJ3M2pFeFdpZ09iVjNIWjVr?oc=5",
+     "published": "2026-11-28T06:45:34+00:00",
+     "summary": "フィリピン・ロックの伝説、ついに日本へ！ The Dawn、2027年3月に初の日本公演開催決定！ ニコニコニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s5",
+   "label": "Deep Purple's new album 'SPLAT!' showcases band's new lineup",
+   "artists": [
+    "Deep Purple"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Mikiki by TOWER RECORDS"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Mikiki by TOWER RECORDS"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-29T09:16:29+00:00",
+   "articles": [
+    {
+     "outlet": "Mikiki by TOWER RECORDS",
+     "title": "ディープ・パープル（Deep Purple）の素晴らしい新作『SPLAT!』に聴く、来日公演でも実証した新体制の実力",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ncVpkZTNISXd6VkkwaXJneW10WFhwVE9zQnBCUkh6TlNrU0kyS3NGNDlETnNVbmtxc3NZNlExV2tpMW0waENiY2E1cjVqbTZJaGc?oc=5",
+     "published": "2026-11-29T09:16:29+00:00",
+     "summary": "ディープ・パープル（Deep Purple）の素晴らしい新作『SPLAT!』に聴く、来日公演でも実証した新体制の実力 Mikiki by TOWER RECORDS"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s29",
+   "label": "Anthony Mackie on 2Pac living in 'Three Different Realities'",
+   "artists": [
+    "Tupac Shakur"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-28T20:14:53+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Anthony Mackie Believes 2Pac Lived in 'Three Different Realities'",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYUxVcVVwd2V4bGE1UXRMakVBSjJKVDdfUzMtVzhnR2hxYjlfMlREQ09XWjY3TzVNeXpNVWJfTTJ1QmlrT3dtU193bGtITV9Pczc2clc5c1piNXY1dWtLWmJJQy1Mel9Na3lxczhSY2ROZjg1VWZDNDBtTU8yaVpvLTVBTlN3czFpWFBmbUZ5OFBmT09ETjRTUjlmalBoaDN3LS1PY1NlRUo?oc=5",
+     "published": "2026-11-28T20:14:53+00:00",
+     "summary": "Anthony Mackie Believes 2Pac Lived in 'Three Different Realities' Complex"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s33",
+   "label": "The Weeknd releases 'Starboy' 10th anniversary collectors edition",
+   "artists": [
+    "The Weeknd"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-28T10:47:02+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "ザ・ウィークエンド、『Starboy』10周年記念コレクターズ・エディションを発売",
+     "link": "https://www.udiscovermusic.jp/news/he-weeknd-starboy-decade-collection",
+     "published": "2026-11-28T10:47:02+00:00",
+     "summary": "ザ・ウィークエンドが『Starboy』発売10周年を記念し、7インチ・シングル2種や複数の2LP仕様、ポスター付きデラックスCDを発売。未公開だった「I Feel It Coming」の別ヴァージョンMVも公開される。 The post ザ・ウィークエンド、『Starboy』10周年記念コレクターズ・エディションを発売 appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": true
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 3
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 0
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 24
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 3
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ayouredm.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 3,
+   "kept": 0
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 16,
+   "kept": 5
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 8
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 8
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 2
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 4
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 30,
+   "kept": 1
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 3
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 0
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 12
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 0
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 9
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 7
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 5
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 42,
+   "kept": 9
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 21,
+   "kept": 6
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 26,
+   "kept": 3
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 25
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索・該当なし",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.creativeman.co.jp/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 3,
+   "kept": 0
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 21,
+   "kept": 5
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索・該当なし",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 25,
+   "kept": 6
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 32,
+   "kept": 14
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 8,
+   "kept": 1
+  }
+ ],
+ "cost": {
+  "usd": 0.311,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 14364,
+    "output_tokens": 5043
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 16865,
+    "output_tokens": 10200
+   }
+  ]
+ }
+}
