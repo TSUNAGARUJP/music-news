@@ -1,0 +1,1905 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T11:59:22.656435+00:00",
+ "article_count": 212,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "今日は『GTA VI』サントラの全米1位という業界の仕組みに関わる記録と、SZAとChlöe Baileyの創作の自由をめぐる発言が考察の軸です。Harry Styles公演の転落事故やKATSEYEの公演延期など、ライブの安全や健康を考える話題も目立ちます。",
+  "top": [
+   {
+    "id": "s5",
+    "title_ja": "『GTA VI』サントラ、ゲーム作品で史上初の全米1位",
+    "genre": "POP",
+    "summary_ja": "『グランド・セフト・オートVI：ザ・アルバム』が、2026年12月5日付の米Billboard 200で1位を獲得した。ゲームのサウンドトラックとして史上初の首位と報じられている。同じ週にはTXTも初登場している。",
+    "why_ja": "獲得したのは16万5,000ユニット（アルバム換算）で、BillboardやRolling Stone、Billboard JAPANなど6媒体が報じた。ゲームがヒットの入口になるという流れを象徴する記録です。",
+    "debate_ja": "ゲーム発の音楽ヒットは、新しい音楽の出会い方になる？",
+    "line_point": "『GTA VI』サントラがBillboard 200で1位。ゲームのサントラで史上初、16.5万ユニット",
+    "reels": [
+     {
+      "hook": "ゲームのサントラが全米1位って、アリ？",
+      "angle": "史上初の首位という事実→ゲームは新しいヒットの入口か？という論点→自分の見解→あなたはゲームで知った曲ある？とコメントで募る"
+     },
+     {
+      "hook": "16万5,000ユニットってどれくらいすごい？",
+      "angle": "獲得ユニット数と史上初の意味を解説。同作に関連した楽曲の再生急増の報道にも触れ、ゲーム起用で曲が広がる流れを整理"
+     }
+    ]
+   },
+   {
+    "id": "s33",
+    "title_ja": "SZA、Chlöe Baileyの創作の選択を擁護",
+    "genre": "POP",
+    "summary_ja": "Chlöe Baileyが、自分の作品作りを擁護してくれたSZAに感謝を伝えた。SZAは、ファンはアーティストが作るものをすべて好きでなくてもいい、という趣旨の発言に賛同したと報じられている。Chlöeはホリデー EPを自分のやり方で作ったと語っている。",
+    "why_ja": "ComplexとAllHipHopの2媒体が報道。人気アーティストのSZAが、作り手とファンの関係について発言した点が注目されています。",
+    "debate_ja": "推しの新作が好みじゃなかったら、正直に言う派？",
+    "line_point": "SZA、ファンは全部好きでなくていいという考えに賛同。Chlöe Baileyが感謝",
+    "reels": [
+     {
+      "hook": "推しの作品、全部好きじゃなきゃダメ？",
+      "angle": "SZAとChlöeのやりとりを紹介→ファンとアーティストの距離感という論点→自分の見解→好みじゃない新作への向き合い方をコメントで募る"
+     },
+     {
+      "hook": "アーティストが作りたいものを作る自由",
+      "angle": "ChlöeがホリデーEPを自分のやり方で作った背景を紹介。作り手の自由とファンの期待がすれ違う構図を整理する"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title_ja": "Harry Styles公演で観客がバルコニーから転落",
+    "genre": "POP",
+    "summary_ja": "現地時間11月28日、メルボルンのMarvel StadiumでのHarry Styles公演で、女性の観客がバルコニーから転落し、病院に搬送された。写真を撮っていたと報じられている。容体は安定していると伝えられている。",
+    "why_ja": "BBCやThe Guardianを含む8媒体が報道し、現地ニュースの動画は約49万6,000回再生。音楽ファン以外にも広く伝わっている出来事です。",
+    "debate_ja": "ライブ会場の安全、観客と会場それぞれにできることは？",
+    "line_point": "Harry Stylesのメルボルン公演で観客が転落し搬送。容体は安定と報道",
+    "reels": [
+     {
+      "hook": "ライブの安全、誰がどう守るべき？",
+      "angle": "報じられている事実を落ち着いて紹介→観客の行動と会場の設備という論点→自分の見解→ライブで危ないと感じた経験をコメントで募る"
+     },
+     {
+      "hook": "ライブでの撮影、どこまでOK？",
+      "angle": "写真撮影中だったという報道を、誰かを責めずに紹介。スマホで撮影する文化と安全のバランスを考える構成にする"
+     }
+    ]
+   },
+   {
+    "id": "s34",
+    "title_ja": "GOT7のMark Tuan、交際を公表",
+    "genre": "POP",
+    "summary_ja": "GOT7のMark Tuanが交際を公表した。報道によると、彼女と残りの人生を一緒に過ごしたいという趣旨のコメントを出している。",
+    "why_ja": "Complexが報道。K-POPアイドルが自分から交際を公表するのは今も珍しく、ファンの受け止め方に注目が集まります。",
+    "debate_ja": "アイドルの交際公表、あなたは祝福派？それとも複雑派？",
+    "line_point": "GOT7のMark Tuanが交際を公表。残りの人生を共に過ごしたいとコメント",
+    "reels": [
+     {
+      "hook": "アイドルの交際公表、正直どう思う？",
+      "angle": "公表の事実を紹介→アイドルの恋愛とファン心理という論点→自分の見解→祝福派か複雑派か、コメントで募る"
+     },
+     {
+      "hook": "K-POPアイドルの恋愛観、変わってきた？",
+      "angle": "アイドル本人が自分の言葉で公表したという点に注目。欧米のアーティストとの違いという視点で、交際公表の受け止め方を考える"
+     }
+    ]
+   },
+   {
+    "id": "s35",
+    "title_ja": "KATSEYE、体調不良でメキシコシティ公演を延期",
+    "genre": "POP",
+    "summary_ja": "KATSEYEが、体調不良を理由にメキシコシティ公演を延期した。Rolling Stoneは、Wildworld Tourの2026年の日程が再びの延期で終わったと報じている。",
+    "why_ja": "Rolling Stoneが報道し、この件を語るYouTube動画は約2万6,000回再生。来日公演も決まっているグループで、日本のファンも注目しています。",
+    "debate_ja": "ツアーの過密さとアーティストの健康、どう両立すべき？",
+    "line_point": "KATSEYE、体調不良でメキシコシティ公演を延期。2026年のツアーは延期で幕",
+    "reels": [
+     {
+      "hook": "アーティストの健康、もっと優先すべき？",
+      "angle": "延期の事実を紹介→ツアーの過密さと健康という論点→自分の見解→公演延期をファンとしてどう受け止めるか、コメントで募る"
+     },
+     {
+      "hook": "延期で終わったツアー、何があった？",
+      "angle": "Rolling Stoneの報道をもとに、2026年のツアーの流れを整理。体調についての推測は避け、事実だけを伝える"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [
+    {
+     "id": "s40",
+     "title_ja": "Tiësto、Reflektの名曲「Need To Feel Loved」をリワーク",
+     "note": "Tiëstoが、Reflektのクラシック曲を新たにリワークした"
+    },
+    {
+     "id": "s14",
+     "title_ja": "The Chemical Brothers、All Points East 2027のヘッドライナーに",
+     "note": "ロンドンのフェスで、The StreetsやThe Avalanchesらも出演"
+    }
+   ],
+   "POP": [
+    {
+     "id": "s31",
+     "title_ja": "Jessie Ware、俳優James Nortonと「Ride」のMVを再現",
+     "note": "自身最大規模の公演で、James Nortonをステージに招いた"
+    },
+    {
+     "id": "s15",
+     "title_ja": "The Thrills、20年ぶりの英国再結成公演を発表",
+     "note": "2027年にロンドンとマンチェスターで小規模な公演を行う"
+    }
+   ],
+   "Hip-Hop": [
+    {
+     "id": "s38",
+     "title_ja": "Meek Mill、Joe Buddenらと相次いでSNSで対立",
+     "note": "Joe BuddenやDJ Vladらとの間で、SNS上の応酬が続いている"
+    }
+   ],
+   "Other": [
+    {
+     "id": "s22",
+     "title_ja": "「Mustang Sally」60周年、子ども歌からソウルの定番へ",
+     "note": "植民地時代の数え歌が、ソウルの名曲になるまでの意外な歴史"
+    },
+    {
+     "id": "s37",
+     "title_ja": "Meek Mill、Drakeとの共作のダイヤモンド認定を語る",
+     "note": "対立した相手との曲が大ヒットした経緯と、本人の受け止め方"
+    },
+    {
+     "id": "s7",
+     "title_ja": "BBC Sound of 2027のロングリストが発表",
+     "note": "英国の次世代スターを予想する恒例企画。過去の受賞者を振り返れる"
+    }
+   ]
+  },
+  "japan_tours": [
+   {
+    "id": "s18",
+    "title_ja": "TOMORROW X TOGETHER、東京ドーム公演の生中継が決定",
+    "note": "年明けの東京ドーム公演2日目を生中継・生配信。5度目のワールドツアーの一環"
+   },
+   {
+    "id": "s1",
+    "title_ja": "Taeyeon、2027年4月に日本公演を開催へ",
+    "note": "約4年9か月ぶりのフルアルバム『Unspecial』を11月30日にリリース"
+   },
+   {
+    "id": "s27",
+    "title_ja": "BIGBANG、約9年ぶりの日本ドームツアーが開幕",
+    "note": "京セラドーム大阪で3公演、15万人を動員と報じられている"
+   },
+   {
+    "id": "s20",
+    "title_ja": "Cancer Bats、再来日公演が決定",
+    "note": "DARK HORSESが発表"
+   },
+   {
+    "id": "s39",
+    "title_ja": "NuNew、2027年2月に日本初の単独公演が決定",
+    "note": "タイの人気アーティスト。2027年2月に開催"
+   }
+  ],
+  "tour_candidates": 8
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s2",
+   "label": "Fan hospitalized after falling from balcony at Harry Styles concert",
+   "artists": [
+    "Harry Styles"
+   ],
+   "genre": "POP",
+   "kind": "health",
+   "talk": 1,
+   "outlets": [
+    "BBC",
+    "Billboard",
+    "Billboard JAPAN",
+    "Complex",
+    "Consequence",
+    "NME Japan",
+    "Rolling Stone",
+    "The Guardian"
+   ],
+   "n_outlets": 8,
+   "jp_outlets": [
+    "Billboard JAPAN",
+    "NME Japan"
+   ],
+   "mainstream_outlets": [
+    "BBC",
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 6,
+   "score": 9,
+   "latest": "2026-11-30T15:30:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "ハリー・スタイルズ、メルボルン公演後に観客がバルコニーから転落し病院に搬送",
+     "link": "https://www.billboard-japan.com/d_news/detail/167902",
+     "published": "2026-11-30T15:30:00+09:00",
+     "summary": "ハリー・スタイルズのコンサートで、写真を撮影していた観客がバルコニーから転落し、病院に搬送された。 現地時間11月2…"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "ハリー・スタイルズ、メルボルン公演でバルコニーから観客が転落するも容体は安定していることが明らかに",
+     "link": "https://nme-jp.com/news/174807/",
+     "published": "2026-11-30T10:30:37+00:00",
+     "summary": "ハリー・スタイルズは現地時間11月28日にメルボルンのマーベル・スタジアムで行われた公演でバルコニーから転落した女性が病院に搬送されたことが明らかになっている。"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Woman Falls from Balcony at Harry Styles Concert",
+     "link": "https://consequence.net/2026/11/woman-falls-from-balcony-at-harry-styles-concert/",
+     "published": "2026-11-30T00:37:06+00:00",
+     "summary": "Video posted to social media captured the incident, showing a woman who appeared to be posing for a photograph before falling backward over the balcony railing. Woman Falls from Balcony at Harry Styles Concert Alex Young"
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+     "link": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
+     "published": "2026-11-30T00:17:27+00:00",
+     "summary": "Woman in a stable condition after she fell several metres at Marvel stadium, with witnesses ‘nearly vomiting and collapsing’ A Harry Styles fan has been hospitalised with multiple injuries after she fell from a balcony at the singer’s conce"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Harry Styles fan injured after falling from balcony at concert",
+     "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-11-29T21:00:57+00:00",
+     "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne."
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Woman Hospitalized After Falling From Balcony at Harry Styles’ Melbourne Concert",
+     "link": "https://www.rollingstone.com/music/music-news/woman-hospitalized-fall-from-balcony-harry-styles-concert-1235665796/",
+     "published": "2026-11-29T20:46:09+00:00",
+     "summary": "Victim listed in stable condition following the incident Saturday at Marvel Stadium"
+    },
+    {
+     "outlet": "Complex",
+     "title": "Woman Falls Off Balcony Railing While Posing for Pictures at Harry Styles Concert",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWEF6N28yYjdWaGZlMUJjZVRnQ0tkdkl2SHNwMEtJdkMzdXNtSldHbmlLYjNKOTVjUTJybktKRk5QWFU5N0cwSDUwbVRqMjNvZHFaOHl4YWI5aVNQNjFsMGRQSHVSZXNsWWNnZEc5dU5hSDdxYmI2eC1SU0RnR2pxbWFkV0pPdENLWDNXMVJDMURBOG9NRjBaOA?oc=5",
+     "published": "2026-11-29T20:18:52+00:00",
+     "summary": "Woman Falls Off Balcony Railing While Posing for Pictures at Harry Styles Concert Complex"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Harry Styles Fan Hospitalized After Falling From Balcony While Taking Photos at Concert",
+     "link": "https://www.billboard.com/music/music-news/harry-styles-fan-hospitalized-balcony-fall-concert-1236390628/",
+     "published": "2026-11-29T18:45:44+00:00",
+     "summary": "The incident occurred during the pop superstar’s Melbourne show on Nov. 28."
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "_kUKwy6yvok",
+    "title": "Woman falls from Marvel Stadium balcony at Harry Styles concert | 7NEWS",
+    "channel": "7NEWS Australia",
+    "published": "2026-11-29T07:52:42Z",
+    "hours_since": 28,
+    "views": 496153,
+    "url": "https://www.youtube.com/watch?v=_kUKwy6yvok",
+    "views_per_hour": 17720
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s11",
+   "label": "Mike Love of The Beach Boys dies at 85",
+   "artists": [
+    "The Beach Boys"
+   ],
+   "genre": "Other",
+   "kind": "death",
+   "talk": 1,
+   "outlets": [
+    "AP通信",
+    "Billboard",
+    "Billboard JAPAN",
+    "Complex",
+    "Rolling Stone",
+    "The Guardian",
+    "Variety"
+   ],
+   "n_outlets": 7,
+   "jp_outlets": [
+    "Billboard JAPAN"
+   ],
+   "mainstream_outlets": [
+    "AP通信",
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 6,
+   "score": 9,
+   "latest": "2026-11-30T09:30:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "ザ・ビーチ・ボーイズのマイク・ラヴが85歳で死去、「Good Vibrations」などのヒット曲を共作",
+     "link": "https://www.billboard-japan.com/d_news/detail/167890",
+     "published": "2026-11-30T09:30:00+09:00",
+     "summary": "ザ・ビーチ・ボーイズの長年にわたるリード・シンガーで、サーフ・ポップ・バンドである同グループと創設一家ウィルソン家を…"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death",
+     "link": "https://www.billboard.com/music/music-news/donald-trump-mike-love-death-beach-boys-1236390696/",
+     "published": "2026-11-30T00:48:58+00:00",
+     "summary": "The U.S. president paid tribute to the late Beach Boys member in a statement posted on his Truth Social platform."
+    },
+    {
+     "outlet": "Variety",
+     "title": "Donald Trump Pays Tribute to the Beach Boys’ Mike Love: He Was a ‘Good Friend of Mine’ and a ‘Spectacular Person’",
+     "link": "https://variety.com/2026/music/news/donald-trump-pays-tribute-beach-boys-mike-love-1236960538/",
+     "published": "2026-11-29T23:08:01+00:00",
+     "summary": "Donald Trump took to social media Sunday to pay tribute to Mike Love, a co-founding member of the Beach Boys and the group’s longest-standing mainstay, who died Saturday. He was 85. “The Great Mike Love, a good friend of mine, is dead at 85"
+    },
+    {
+     "outlet": "AP通信",
+     "title": "The death of Mike Love of the Beach Boys brings tributes and sorrow from family, admirers",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdXJjYzctb3hTWkVkblJFa3cycXVRVHd4QU5rZU83TXQ4Q0tMN0VBM2g1dG5lOW9LYWpqaE4tNXI4YTFEdDJQdlFMemdqRXBCS005bU1DUDltSVo3ZzBZNG9ocTFKVmN6dlF5a0doRUZGMlRBQlRXM2d0UDFGZ082RVpXMktIZ2s?oc=5",
+     "published": "2026-11-29T19:49:00+00:00",
+     "summary": "The death of Mike Love of the Beach Boys brings tributes and sorrow from family, admirers AP News"
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Mike Love was hard to love – but his influence on the Beach Boys, from R&B to business sense, was undeniable",
+     "link": "https://www.theguardian.com/music/2026/nov/29/mike-love-hard-to-love-influence-beach-boys-r-and-b-undeniable",
+     "published": "2026-11-29T16:50:34+00:00",
+     "summary": "Love was infamous for suing his bandmates and supporting Trump. But he also co-wrote the band’s sun-kissed classics and never stopped touring them: God only knows what they would have done without him Beach Boys co-founder and singer Mike L"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Mike Love’s Rock & Roll Hall of Fame Speech Is Every Bit as Wild as You Remember",
+     "link": "https://www.rollingstone.com/music/music-news/flashback-mike-love-rages-at-the-1988-rock-hall-ceremony-197737/",
+     "published": "2026-11-29T16:17:15+00:00",
+     "summary": "The Beach Boys singer, who died Saturday at 85, raged against the Beatles, the Stones, and Bruce Springsteen in a notorious 1988 screed"
+    },
+    {
+     "outlet": "Variety",
+     "title": "John Stamos Pays Tribute to The Beach Boys’ Co-Founder Mike Love: ‘Tonight, I’ll Cry Myself to Sleep’",
+     "link": "https://variety.com/2026/music/news/john-stamos-mike-love-tribute-1236960356/",
+     "published": "2026-11-29T15:32:00+00:00",
+     "summary": "John Stamos has paid tribute to his Beach Boys bandmate Mike Love, writing on Instagram, “Tonight, I’ll cry myself to sleep.” “I can’t remember the last time I did that. I’ve spent so much of my life celebrating the joy that he brought. Now"
+    },
+    {
+     "outlet": "Complex",
+     "title": "The Beach Boys’ Mike Love Dead at 85",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa3hQakxlVXJjLWxRX3c3T0o0WHo4ZW1YaUJQSTQyOWZCVzBQc2l1Q0UteUlNaHd4YUJLWVR4bWZVWmJqYk9aRW1ManpKdEk0WHAwWm1XaFNHb2puV0VvWmtZT19WNTRVaFptMUpxenJaVzBVRkVrSmhmU3NobFZ0bF8zaFZZc0xRc1VDRw?oc=5",
+     "published": "2026-11-29T06:10:56+00:00",
+     "summary": "The Beach Boys’ Mike Love Dead at 85 Complex"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "B5_amMUkAsI",
+    "title": "Mike Love, founding member of The Beach Boys, dies at 85",
+    "channel": "Eyewitness News ABC7NY",
+    "published": "2026-11-29T04:49:38Z",
+    "hours_since": 31,
+    "views": 76478,
+    "url": "https://www.youtube.com/watch?v=B5_amMUkAsI",
+    "views_per_hour": 2467
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s5",
+   "label": "GTA VI soundtrack becomes first game OST to hit #1 on Billboard",
+   "artists": [],
+   "genre": "POP",
+   "kind": "chart",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop",
+    "Billboard",
+    "Billboard JAPAN",
+    "Pitchfork",
+    "Rolling Stone",
+    "Variety"
+   ],
+   "n_outlets": 6,
+   "jp_outlets": [
+    "Billboard JAPAN"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 5,
+   "score": 6,
+   "latest": "2026-11-30T12:40:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "【米ビルボード・アルバム・チャート】ゲーム・サウンドトラック『グランド・セフト・オートVI：ザ・アルバム』が史上初1位獲得、TXT初登場",
+     "link": "https://www.billboard-japan.com/d_news/detail/167893",
+     "published": "2026-11-30T12:40:00+09:00",
+     "summary": "今週（2026年12月5日付）の米ビルボード・アルバム・チャート“Billboard 200”は、ゲーム・サウンドト…"
+    },
+    {
+     "outlet": "AllHipHop",
+     "title": "GTA VI Becomes First Video Game Soundtrack To Top Billboard 200",
+     "link": "https://allhiphop.com/news/gta-vi-first-video-game-soundtrack-number-one-billboard-200/",
+     "published": "2026-11-30T11:00:00+00:00",
+     "summary": "GTA VI makes Billboard 200 history as the first video game soundtrack to reach No. 1, with 165,000 equivalent album units."
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "GTA VI Becomes First Video Game Soundtrack to Hit No. 1 on Billboard Chart",
+     "link": "https://pitchfork.com/story/gta-vi-becomes-first-video-game-soundtrack-to-hit-no-1-on-billboard-chart/",
+     "published": "2026-11-30T00:38:09+00:00",
+     "summary": "Grand Theft Auto VI: The Album earned the biggest week for a multi-artist soundtrack since A Star Is Born"
+    },
+    {
+     "outlet": "Variety",
+     "title": "‘Grand Theft Auto IV’ Soundtrack Debuts at No. 1 … and It’s the First Videogame ST Album to Even Reach the Top 20",
+     "link": "https://variety.com/2026/music/news/grand-theft-auto-soundtrack-top-billboard-album-chart-1236960574/",
+     "published": "2026-11-30T00:21:11+00:00",
+     "summary": "With “Grand Theft Auto VI” fever in full gear, it’s no great shock that a soundtrack album for the latest iteration of the franchise debuted at No. 1 on the Billboard 200 album chart. What is perhaps surprising is that “Grand Theft Auto VI:"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "‘GTA VI’ Is Officially the Biggest Video Game Soundtrack Ever",
+     "link": "https://www.rollingstone.com/music/music-news/gta-vi-soundtrack-number-one-billboard-200-chart-1235663951/",
+     "published": "2026-11-29T21:43:34+00:00",
+     "summary": "The massive star-studded project debuted at Number One on the Billboard 200 chart"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnJ3TkdpY3V5QmVidDZyR0UyZFVWWFdSd0dKUGV3aWZTVTRxWm5nb3phLXZnZWNRT2hMSUhCWEg0NkN6MDVPME0tRUxMeGFiN0ZmU25HWDVkZG8tcUREUGVjeVNaQU9JMF8tT2Q0WkU0Q1V4QjR0MkdyOHJFNWR0MVlUZGR6M0JZZVJ6aW9LLXhzRDY0eWdsQVNoazFQNHJQa3lXdExtYllrZ3hrLU5qUGRrcw?oc=5",
+     "published": "2026-11-29T20:35:57+00:00",
+     "summary": "‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200 Billboard"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s16",
+   "label": "Mastodon's Brann Dailor undergoes emergency heart surgery",
+   "artists": [
+    "Mastodon"
+   ],
+   "genre": "Other",
+   "kind": "health",
+   "talk": 1,
+   "outlets": [
+    "Billboard",
+    "Consequence",
+    "NME Japan",
+    "Rolling Stone"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 4,
+   "latest": "2026-11-30T10:00:08+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "マストドンのブラン・デイラー、大動脈瘤を除去するために開胸手術を受けたことを明かす",
+     "link": "https://nme-jp.com/news/174798/",
+     "published": "2026-11-30T10:00:08+00:00",
+     "summary": "マストドンのドラマーであるブラン・デイラーは命に関わる可能性のある大動脈瘤が発見されたことを受けて、心臓専門医による緊急の開胸手術を受けたことを明かしている。"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Mastodon’s Brann Dailor Shares Health Update After Heart Surgery: ‘Get Your Ticker Checked’",
+     "link": "https://www.billboard.com/music/rock/mastodon-brann-dailor-heart-surgery-recovery-1236390645/",
+     "published": "2026-11-29T19:57:10+00:00",
+     "summary": "The 51-year-old drummer said doctors recently found an aneurysm near his heart."
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Mastodon Drummer Brann Dailor Recovering After Open Heart Surgery",
+     "link": "https://www.rollingstone.com/music/music-news/mastodon-drummer-brann-dailor-recovery-open-heart-surgery-1235665762/",
+     "published": "2026-11-29T17:50:15+00:00",
+     "summary": "\"I got really lucky that they found it as I had no symptoms and was just going in for a standard heart workup at my cardiologist,\" Dailor says of procedure to repair aneurysm"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Mastodon Drummer Brann Dailor Recovering from Life-Saving Heart Surgery",
+     "link": "https://consequence.net/2026/11/brann-dailor-mastodon-heart-surgery/",
+     "published": "2026-11-29T15:41:33+00:00",
+     "summary": "Dailor's cardiologist discovered a potentially deadly aortic aneurysm during a recent routine checkup. Mastodon Drummer Brann Dailor Recovering from Life-Saving Heart Surgery Alex Young"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s38",
+   "label": "Meek Mill involved in multiple social media beefs",
+   "artists": [
+    "Meek Mill",
+    "Joe Budden",
+    "DJ Vlad"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-11-29T17:12:19+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "DJ Vlad Challenges Meek Mill to Debate: 'You'll Get Mutilated'",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQemdOWVlyekhUaXVlNVpPNkV2ZElIdDFrLVkwUjM1b05CbjE5TF9mcWRMMzVrV1VoZTBqZDJBUXNsMVh4cUJNN2RSek5RQTVyVHhaVmFNSWdNVkJWZ2w5bUU1ZV85eFExWVBUYk5RU3VGZGwzNWppeVRKQWM4ODNaa2t5cTRwUQ?oc=5",
+     "published": "2026-11-29T17:12:19+00:00",
+     "summary": "DJ Vlad Challenges Meek Mill to Debate: 'You'll Get Mutilated' Complex"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "DJ Akademiks Reacts Live As Meek Mill Accuses Him Of Grooming Kids",
+     "link": "https://www.hotnewhiphop.com/1017316-dj-akademiks-meek-mill-twitter-spaces",
+     "published": "2026-11-29T16:11:57+00:00",
+     "summary": "DJ Akademiks was streaming while Meek Mill was live on X spaces, and some heavy allegations were thrown around. The post DJ Akademiks Reacts Live As Meek Mill Accuses Him Of Grooming Kids appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Charlamagne Tha God’s Tupac Comments Leave Meek Mill Enraged",
+     "link": "https://www.hotnewhiphop.com/1017311-charlamagne-tha-god-tupac-meek-mill",
+     "published": "2026-11-29T15:10:39+00:00",
+     "summary": "Charlamagne Tha God was part of \"The Tupac Tapes with Angie Martinez,\" and Meek Mill did not appreciate the commentary. The post Charlamagne Tha God’s Tupac Comments Leave Meek Mill Enraged appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Meek Mill Goes Off On Joe Budden Amid Touring Debacle: “Ya Chick Mid”",
+     "link": "https://www.hotnewhiphop.com/1017308-meek-mill-joe-budden-touring-comments",
+     "published": "2026-11-29T14:20:51+00:00",
+     "summary": "Meek Mill was not happy with Joe Budden after his recent podcast comments, and went with some low blows. The post Meek Mill Goes Off On Joe Budden Amid Touring Debacle: “Ya Chick Mid” appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s33",
+   "label": "Chloe Bailey thanks SZA for defending artistic choices",
+   "artists": [
+    "Chloe Bailey",
+    "SZA"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop",
+    "Complex"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-11-29T21:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Chlöe Bailey Thanks SZA For Defending Her Creative Choices",
+     "link": "https://allhiphop.com/news/chloe-bailey-thanks-sza-for-defending-her-creative-choices/",
+     "published": "2026-11-29T21:30:00+00:00",
+     "summary": "Chlöe Bailey thanks SZA for defending her artistic choices as the singer opens up about making her holiday EP on her own terms."
+    },
+    {
+     "outlet": "Complex",
+     "title": "SZA Co-Signs Chloe Bailey Saying Fans 'Don't Have to Like Everything' Artists Make",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fb1IxT2tmUjRWUDJ4SnNVM3Z1STRCU1FiZWM1NGNHYjNobElrZzh6Ny11UzdYb09nVUhhOWs1UEtVaVpiVXpMdm1JZURrMGRUT29XdGliMVVKSVQxRHJMNlpUNXRmbEhDeHpHYnpMM182a3JNZEp3cQ?oc=5",
+     "published": "2026-11-29T15:27:30+00:00",
+     "summary": "SZA Co-Signs Chloe Bailey Saying Fans 'Don't Have to Like Everything' Artists Make Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s15",
+   "label": "The Thrills announce intimate UK reunion gigs for 2027",
+   "artists": [
+    "The Thrills"
+   ],
+   "genre": "POP",
+   "kind": "tour",
+   "talk": 1,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-30T10:00:55+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "The Thrills announce intimate 2027 UK reunion gigs",
+     "link": "https://www.nme.com/news/music/the-thrills-announce-intimate-2027-uk-reunion-gigs-tickets-3977260",
+     "published": "2026-11-30T10:00:55+00:00",
+     "summary": "Shows in London and Manchester will mark their first in 20 years The post The Thrills announce intimate 2027 UK reunion gigs appeared first on NME ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s40",
+   "label": "Tiësto reworks Reflekt's 'Need To Feel Loved'",
+   "artists": [
+    "Tiësto",
+    "Reflekt"
+   ],
+   "genre": "Dance",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Your EDM"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-30T09:40:05+00:00",
+   "articles": [
+    {
+     "outlet": "Your EDM",
+     "title": "Tiësto Reworks Classic Reflekt’s Anthem ‘Need To Feel Loved’",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVmpNb3dYbmZTOC01OVlZNWFQSDBjTmZsU0MzWGNRNXFMQ21pTExGV3pEYkUzMUZYd29KM1VPM1ZqcVFRZ1JzbVBUM0Z6b0M0WnYzRVcxMWUwdVkyMm5iQVJiSmFubVFVdHU4VmJjQWNxcHJJZWN3M0hwWElSakEzWEZFeFJMN1ZGTFV5T3ZvM0lyMG5ZeXc1LQ?oc=5",
+     "published": "2026-11-30T09:40:05+00:00",
+     "summary": "Tiësto Reworks Classic Reflekt’s Anthem ‘Need To Feel Loved’ Your EDM"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s14",
+   "label": "Chemical Brothers headline All Points East 2027 with The Streets",
+   "artists": [
+    "The Chemical Brothers",
+    "The Streets",
+    "The Avalanches",
+    "Kelly Lee Owens"
+   ],
+   "genre": "Dance",
+   "kind": "festival",
+   "talk": 0,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-30T09:00:04+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "The Chemical Brothers to headline London’s All Points East 2027",
+     "link": "https://www.nme.com/news/music/the-chemical-brothers-all-points-east-2027-line-up-tickets-3977224",
+     "published": "2026-11-30T09:00:04+00:00",
+     "summary": "The iconic dance duo will be joined by The Streets, The Avalanches, Kelly Lee Owens and many more The post The Chemical Brothers to headline London’s All Points East 2027 appeared first on NME ."
+    }
+   ],
+   "chart": [
+    {
+     "id": "D-n9NPdkBEg",
+     "title": "Large in the Streets",
+     "channel": "FZ - Topic",
+     "published": "2026-11-26T10:00:11Z",
+     "hours_since": 98,
+     "views": 28253,
+     "url": "https://www.youtube.com/watch?v=D-n9NPdkBEg",
+     "region": "GB",
+     "rank": 23
+    }
+   ],
+   "video": {
+    "id": "D-n9NPdkBEg",
+    "title": "Large in the Streets",
+    "channel": "FZ - Topic",
+    "published": "2026-11-26T10:00:11Z",
+    "hours_since": 98,
+    "views": 28253,
+    "url": "https://www.youtube.com/watch?v=D-n9NPdkBEg",
+    "region": "GB",
+    "rank": 23
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s30",
+   "label": "Bassinthegrass 2027 lineup features The Veronicas, Amy Shark",
+   "artists": [
+    "The Veronicas",
+    "Amy Shark",
+    "Violent Soho"
+   ],
+   "genre": "POP",
+   "kind": "festival",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-30T01:59:18+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "The Veronicas, Amy Shark and Violent Soho Lead BASSINTHEGRASS 2027 Lineup",
+     "link": "https://www.billboard.com/music/concerts/bassinthegrass-2027-lineup-veronicas-amy-shark-violent-soho-1236390715/",
+     "published": "2026-11-30T01:59:18+00:00",
+     "summary": "Australia’s northernmost major festival returns to Darwin’s Mindil Beach for a 24th year, with U.K. house producer Patrick Topping among the international bookings."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s31",
+   "label": "Jessie Ware brings James Norton onstage to recreate 'Ride' video",
+   "artists": [
+    "Jessie Ware"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-30T01:35:29+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Jessie Ware Brings James Norton Onstage at Her Biggest-Ever Show to Recreate the ‘Ride’ Video",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNamNsalZDS2p4NEpnT2tYOXI1SDJ0dlkzSGFjd0pJRDB1LUV6SlYyNGV4R0NuQ0NYQ1VvU05Vd1ZLQTlpdDRpc3RjN1ROU3ZRTW05YmF0cHZiVTBpMVRuZnluNVpqa0V5cFRBNm91SUFQYUhqRGFqdnFkLV9SRmhfQXgwWjI0MUMwN0c1LUl0MFZ2ZTRhWDdhQy1Ual90UQ?oc=5",
+     "published": "2026-11-30T01:35:29+00:00",
+     "summary": "Jessie Ware Brings James Norton Onstage at Her Biggest-Ever Show to Recreate the ‘Ride’ Video Billboard"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s34",
+   "label": "GOT7's Mark Tuan announces relationship",
+   "artists": [
+    "GOT7"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-29T21:16:34+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "GOT7's Mark Tuan Announces Relationship, Says He'll 'Spend the Rest of My Life Together With Her'",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWEFLdlJEQ2N3Mkg5V2pzSFNDNkc1UnlyRTR4UUFiY3JicEc2amRIcHIxRjJSSHJWdXJiS0dEYm81eUNwRTRxR0dSQTVqZG05c1NsZUVrdkxhZjlPMWRsQXlmak5qazI1bFdzNUJYU1FydURBM1pySGdGbnl1dDBrcE4yOGg?oc=5",
+     "published": "2026-11-29T21:16:34+00:00",
+     "summary": "GOT7's Mark Tuan Announces Relationship, Says He'll 'Spend the Rest of My Life Together With Her' Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s35",
+   "label": "Katseye postpone Mexico City show due to illness",
+   "artists": [
+    "Katseye"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Rolling Stone"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-29T15:41:53+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Katseye Postpone Mexico City Show Due to Illness",
+     "link": "https://www.rollingstone.com/music/music-news/katseye-postpone-mexico-city-show-illness-1235665715/",
+     "published": "2026-11-29T15:41:53+00:00",
+     "summary": "Girl group's Wildworld Tour ends its ill-fated 2026 run with another postponement"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "Qq02GIBsths",
+    "title": "KATSEYE’s Mexico City Night 2 show was postponed last night due to illness. My thoughts.",
+    "channel": "Brian Le",
+    "published": "2026-11-29T18:15:12Z",
+    "hours_since": 18,
+    "views": 25881,
+    "url": "https://www.youtube.com/watch?v=Qq02GIBsths",
+    "views_per_hour": 1438
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s18",
+   "label": "TOMORROW X TOGETHER Tokyo Dome concert live streamed",
+   "artists": [
+    "TOMORROW X TOGETHER"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Yahoo!ニュース",
+    "ナタリー",
+    "海外ドラマNAVI"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "Yahoo!ニュース",
+    "ナタリー",
+    "海外ドラマNAVI"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-30T08:27:36+00:00",
+   "articles": [
+    {
+     "outlet": "海外ドラマNAVI",
+     "title": "TOMORROW X TOGETHER東京ドーム公演が生中継決定！",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LbWwyS1FBdVRhSmFmTy1GT2duLUYyZUhRbTBYVzR6OWNPLUNZalV5SF9sRDBUeDBWVXFzN3ZTSUs4SzR4bE1law?oc=5",
+     "published": "2026-11-30T08:27:36+00:00",
+     "summary": "TOMORROW X TOGETHER東京ドーム公演が生中継決定！ 海外ドラマNAVI"
+    },
+    {
+     "outlet": "ナタリー",
+     "title": "TOMORROW X TOGETHER、年明けの東京ドーム公演を生中継",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IUGhDZEVvc21yZlczUnZOX2ZJZ05oQVM0aGx4Qk5ZdGdpOURuNzE0Rk9fVmRGcU8yU1d2MEh5Yl9HQ1hiQlFhbGl6bk4?oc=5",
+     "published": "2026-11-30T08:00:00+00:00",
+     "summary": "TOMORROW X TOGETHER、年明けの東京ドーム公演を生中継 ナタリー"
+    },
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "TOMORROW X TOGETHER、東京ドーム公演2日目生配信決定 5度目のワールドツアー（オリコン）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91NnlxMnZDc0ZJQmZlcHJpNmdndHBBTnRsY05EM3hhMk1JRGluRFhWTVk4aTk4TG1xY2p6bktrVFhlU2d2d3cwRm1PT293NDRvU3pLWnpuM1ExQkZDUU5RWV9NSERMNWthYXhNR1lNQ2M4TVRzdVFDS0JweFY2LVE?oc=5",
+     "published": "2026-11-30T08:00:00+00:00",
+     "summary": "TOMORROW X TOGETHER、東京ドーム公演2日目生配信決定 5度目のワールドツアー（オリコン） Yahoo!ニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s1",
+   "label": "Taeyeon releases 4th album 'Unspecial', announces Japan tour",
+   "artists": [
+    "Taeyeon"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Billboard JAPAN",
+    "KPOP monster"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "Billboard JAPAN",
+    "KPOP monster"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-30T18:50:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "テヨン（少女時代）、4thアルバム『Unspecial』をリリース＆タイトル曲「Unspecial」のMV公開",
+     "link": "https://www.billboard-japan.com/d_news/detail/167915",
+     "published": "2026-11-30T18:50:00+09:00",
+     "summary": "少女時代のテヨンが、本日11月30日に4thアルバム『Unspecial』をリリースし、タイトル曲「Unspecia…"
+    },
+    {
+     "outlet": "KPOP monster",
+     "title": "少女時代 テヨン、約４年９か月ぶりのフルアルバム『Unspecial』をリリース！ 本人が語る新作への思い、2027年４月には日本公演も",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Jc0xNbGo2VHZxcnVTb01abWk1MDU1Umt2MVV0TUlNTVZKZE5PZ0lHcTN2XzFRNWdlbUhhLWFNRUdvcVU4TG5hN1VUeDA?oc=5",
+     "published": "2026-11-30T10:34:21+00:00",
+     "summary": "少女時代 テヨン、約４年９か月ぶりのフルアルバム『Unspecial』をリリース！ 本人が語る新作への思い、2027年４月には日本公演も KPOP monster"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s9",
+   "label": "December Ten releases karaoke video for 'Everybody's Leaving'",
+   "artists": [
+    "December Ten"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Billboard JAPAN",
+    "ガジェット通信"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "Billboard JAPAN",
+    "ガジェット通信"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-30T09:40:00+00:00",
+   "articles": [
+    {
+     "outlet": "ガジェット通信",
+     "title": "ディセンバー・テン、来日時の未公開シーンを含む「Everybody’s Leaving」カラオケ動画を公開",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xT19qVGlkbjV2ZmpVdWlzd0RXcEloTU9LZmU5REZmcHdEMDExdHR5dUhxZmlTY1RGUkI4UC1MUU5VUW9MallzWDdDZw?oc=5",
+     "published": "2026-11-30T09:40:00+00:00",
+     "summary": "ディセンバー・テン、来日時の未公開シーンを含む「Everybody’s Leaving」カラオケ動画を公開 ガジェット通信"
+    },
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "ディセンバー・テン、来日時の未公開シーンを含む「Everybody’s Leaving」カラオケ動画を公開",
+     "link": "https://www.billboard-japan.com/d_news/detail/167888",
+     "published": "2026-11-30T09:00:00+09:00",
+     "summary": "D10ことディセンバー・テンが、最新曲「Everybody’s Leaving」のカラオケ動画を公開した。8月の来日…"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s17",
+   "label": "Lewis Cole discusses 76-person orchestra Japan tour",
+   "artists": [
+    "Lewis Cole"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 1,
+   "outlets": [
+    "Rolling Stone Japan(ローリングストーン ジャパン）",
+    "Yahoo!ニュース"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "Rolling Stone Japan(ローリングストーン ジャパン）",
+    "Yahoo!ニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-30T08:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "ルイス・コールが語る、総勢76人で挑む壮大な来日公演 オーケストラでしか鳴らせない音楽とは？",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5S2VGbVRrMTkxZUF1SFg5cnVqWGw4MUdzanZoVGd1Sm9WV2k3VUNYSDdwYkhCb1NGVlFiSHp3cFBqUEVFM1NPMGp6QV90dGJvNERuU1VYWWY5eFFJTzA5Q0Q4VjZUeWRERnBwU0VkQmM3WHN1cngxaVltV1VaWWs?oc=5",
+     "published": "2026-11-30T08:30:00+00:00",
+     "summary": "ルイス・コールが語る、総勢76人で挑む壮大な来日公演 オーケストラでしか鳴らせない音楽とは？ Yahoo!ニュース"
+    },
+    {
+     "outlet": "Rolling Stone Japan(ローリングストーン ジャパン）",
+     "title": "ルイス・コールが語る、総勢76人で挑む壮大な来日公演 オーケストラでしか鳴らせない音楽とは？",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LeTVnSndTQWFpQjNmSm1qMk1lM0wwUU5RaWtSZ1dHN0JPd0JacWFlVE1IRkh2LW9rSUY5WUxqU3l3LTZkbFRoMkFiZDVjQUNqbXIzZUE2QXZ1T1dVeTllNA?oc=5",
+     "published": "2026-11-30T08:30:00+00:00",
+     "summary": "ルイス・コールが語る、総勢76人で挑む壮大な来日公演 オーケストラでしか鳴らせない音楽とは？ Rolling Stone Japan(ローリングストーン ジャパン）"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s27",
+   "label": "BIGBANG launches first Japan dome tour in 9 years",
+   "artists": [
+    "BIGBANG"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Yahoo!ニュース"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Yahoo!ニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-30T03:43:33+00:00",
+   "articles": [
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "BIGBANG、約9年ぶりの日本ドームツアー開幕 “始まりの場所”京セラドーム大阪で3公演15万人熱狂 (オリコン)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNblQ0Z2o0VnVHSFRoNjB5YS1XUkI3RHFpWm9YVUN1MDhrbnBHTDNWWDhXVVhJUFl0RWtWT3dBZWZibW16Y243bksxc19SX2FnZlhtSXZfNURBSGwtT2lsYWJmLUpXQ2V6aVN1MEY1VWdJVzhFV0YxSElHRThQa3lGQ3VhcnJJNk95Tlo1ZlZB?oc=5",
+     "published": "2026-11-30T03:43:33+00:00",
+     "summary": "BIGBANG、約9年ぶりの日本ドームツアー開幕 “始まりの場所”京セラドーム大阪で3公演15万人熱狂 (オリコン) Yahoo!ニュース"
+    },
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "BIGBANG、約9年ぶりの日本ドームツアー開幕 “始まりの場所”京セラドーム大阪で3公演15万人熱狂（オリコン）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90eTBrZDRqb0FQUnI1VlZ2YU9SVTJFbVZ2NkNzR2hOYzJCRGlnX2FwS3BLX1kwejZYcWZKRUk4dmdIa3R6WmlBVjBPb0hTZ2pPa1ZLS3c5U2dDVnl4TE9WbXdUUWE1ZEJvUVNYWWZwbWdJUGVhOTc5bUdubXdVcE0?oc=5",
+     "published": "2026-11-30T03:30:00+00:00",
+     "summary": "BIGBANG、約9年ぶりの日本ドームツアー開幕 “始まりの場所”京セラドーム大阪で3公演15万人熱狂（オリコン） Yahoo!ニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s28",
+   "label": "5 Seconds of Summer Japan shows reviewed",
+   "artists": [
+    "5 Seconds of Summer"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "UNIVERSAL MUSIC JAPAN"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "UNIVERSAL MUSIC JAPAN"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-30T03:40:56+00:00",
+   "articles": [
+    {
+     "outlet": "UNIVERSAL MUSIC JAPAN",
+     "title": "5 Seconds of Summer来日公演、uDiscoverMusicにてライブレポートが公開！",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1cFl1VXdjdnZJMlZZaUdkU3RZQk10VnRjUUt6ZHpGdEZQMmZLUVZHY3ZnQ3JubzBlMjVSZkV3YzNjbko3LUl3eU1jeWtYZDc1d0wzZFE1SjJHYWtoVVo0RVh1UGVoQQ?oc=5",
+     "published": "2026-11-30T03:40:56+00:00",
+     "summary": "5 Seconds of Summer来日公演、uDiscoverMusicにてライブレポートが公開！ UNIVERSAL MUSIC JAPAN"
+    },
+    {
+     "outlet": "UNIVERSAL MUSIC JAPAN",
+     "title": "5 Seconds of Summer来日公演、IN ROCKにてライブレポートが公開！",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PNkVaTmpjQlZYUktYcThTRHRNSTJJX1lyLUpJWjJsU2FNUUhqR1Z5NEJmckJFNVRpSU41bmFnMTk1aHVMNHkzS05tS3hLb0hIeXRDVVp1em1oVWw2dUVkVVBLNlVlQ3lP?oc=5",
+     "published": "2026-11-30T03:40:56+00:00",
+     "summary": "5 Seconds of Summer来日公演、IN ROCKにてライブレポートが公開！ UNIVERSAL MUSIC JAPAN"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s20",
+   "label": "Cancer Bats announce Japan return shows",
+   "artists": [
+    "Cancer Bats"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "note"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "note"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-30T08:10:52+00:00",
+   "articles": [
+    {
+     "outlet": "note",
+     "title": "CANCER BATS 再来日公演が決定｜DARK HORSES",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RMmVid1lRWm1Ub1hac200MFFySUljdWd2NnJNSVFDSEpGTGpkNlFIWWpjSWdwa19HTGE4Rm9XZzgzR1d1azQ0SDNSbDdfbHFGcmFyRGNLZ2RXZw?oc=5",
+     "published": "2026-11-30T08:10:52+00:00",
+     "summary": "CANCER BATS 再来日公演が決定｜DARK HORSES note"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s39",
+   "label": "NuNew announces first solo Japan concert in February 2027",
+   "artists": [
+    "NuNew"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "タイニュース・クロスボンバー"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "タイニュース・クロスボンバー"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-29T06:21:47+00:00",
+   "articles": [
+    {
+     "outlet": "タイニュース・クロスボンバー",
+     "title": "タイの人気アーティストNuNew（ヌニュー）、待望の日本初単独公演決定！2027年2月開催！",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lc2hoRHRIYmxTRFZmcExPWkZxRmUzTlR2Q3lWczlTR21pUERWZEk0TGEtUEdCc25PcTZDR2F6eU1hd2NqVGFjVnN4eUZUQQ?oc=5",
+     "published": "2026-11-29T06:21:47+00:00",
+     "summary": "タイの人気アーティストNuNew（ヌニュー）、待望の日本初単独公演決定！2027年2月開催！ タイニュース・クロスボンバー"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s7",
+   "label": "BBC Sound of 2027 longlist revealed",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "BBC",
+    "NME"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-11-30T11:11:54+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "BBC Sound Of 2027 longlist revealed",
+     "link": "https://www.nme.com/news/music/bbc-sound-of-2027-longlist-revealed-3977276",
+     "published": "2026-11-30T11:11:54+00:00",
+     "summary": "“All of these artists deserve to be heard,” said Jack Saunders, and the winner will be announced in early January The post BBC Sound Of 2027 longlist revealed appeared first on NME ."
+    },
+    {
+     "outlet": "BBC",
+     "title": "BBC Sound of 2027: Meet your new favourite artists",
+     "link": "https://www.bbc.co.uk/news/articles/ck1wr39prelgo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-11-30T09:29:47+00:00",
+     "summary": "The annual list tips the musicians who could become household names in the next 12 months."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s22",
+   "label": "Mustang Sally: 60 years of colonial song to soul classic",
+   "artists": [],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 2,
+   "outlets": [
+    "The Guardian"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-11-30T08:00:32+00:00",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "title": "From colonial counting song to the soundtrack to the first American woman in space: the strange, tangled history of Mustang Sally",
+     "link": "https://www.theguardian.com/music/2026/nov/30/history-mustang-sally-wilson-pickett-commitments-mack-rice-music-soul",
+     "published": "2026-11-30T08:00:32+00:00",
+     "summary": "As Wilson Pickett’s classic hit turns 60, musicians, folklorists and fans explain how a popular children’s rhyme came to be a soul staple performed by everyone from Lead Belly to Patti Smith October 1966, and in the warmth of a deep south a"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s29",
+   "label": "Jack Johnson SURFILMUSIC tour Australia show report",
+   "artists": [
+    "Jack Johnson"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic",
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "uDiscoverMusic",
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-30T02:10:54+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic",
+     "title": "ジャック・ジョンソン、映画『SURFILMUSIC』ツアー豪州公演レポ：変わらない容姿と声、進化する演奏",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWtOWU9FcXAyV04wMVlYV3hyR3Z2MEh5RlVpc0g0RlJsWXowMU5BXy1CWlVWNVZVZHBHdzRGVFd3dU4yM21Dc3l4VFRRMnNIejZxQ0h4aTZNb0JpUUlrcEpWTzVoejRmR0lHdlJkNGF4eWRLdF9NX19GX0p5d3pCVXBuY1dXR21YNllydU5qa2tzZUVLQ3pjcWEtNDlpUmVhbUsxU3hrRnA?oc=5",
+     "published": "2026-11-30T02:10:54+00:00",
+     "summary": "ジャック・ジョンソン、映画『SURFILMUSIC』ツアー豪州公演レポ：変わらない容姿と声、進化する演奏 uDiscoverMusic"
+    },
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "ジャック・ジョンソン、映画『SURFILMUSIC』ツアー豪州公演レポ：変わらない容姿と声、進化する演奏",
+     "link": "https://www.udiscovermusic.jp/columns/jack-johnson-a-report-on-the-australian-leg-of-the-surfilmusic-tour",
+     "published": "2026-11-30T02:05:19+00:00",
+     "summary": "ジャック・ジョンソン（Jack Johnson）についての新作ドキュメンタリー『SURFILMUSIC』が北米で2026年6月から劇場公開された（日本公開は未定）。この公開にあわせてワールドツアーを実施。たオーストラリア・メルボルン公演のレポートが到着しました。 The post ジャック・ジョンソン、映画『SURFILMUSIC』ツアー豪州公演レポ：変わらない容姿と声、進化する演奏 appeared first on uDiscoverMusic | 洋楽についての音楽サイ"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s10",
+   "label": "Carly Rae Jepsen's 'Run Away With Me' streams surge via GTA VI",
+   "artists": [
+    "Carly Rae Jepsen"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "NME Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-30T09:30:08+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "カーリー・レイ・ジェプセン、ゲーム『GTA6』の影響で“Run Away With Me”の再生回数が急増",
+     "link": "https://nme-jp.com/news/174802/",
+     "published": "2026-11-30T09:30:08+00:00",
+     "summary": "カーリー・レイ・ジェプセンはゲーム『グランド・セフト・オート6』の影響で2015年にリリースされた“Run Away With Me”の再生回数が急増したことが明らかになっている。"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s36",
+   "label": "University of Illinois Marching Band covers Sufjan Stevens' Chicago",
+   "artists": [
+    "Sufjan Stevens"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Pitchfork"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-29T15:41:01+00:00",
+   "articles": [
+    {
+     "outlet": "Pitchfork",
+     "title": "Watch the University of Illinois Marching Band Cover Sufjan Stevens’ “Chicago”",
+     "link": "https://pitchfork.com/story/watch-the-university-of-illinois-marching-band-cover-sufjan-stevens-chicago/",
+     "published": "2026-11-29T15:41:01+00:00",
+     "summary": "A rescheduled Macy’s Thanksgiving Day Parade couldn’t stop the Marching Illini from feeling the Illinoise"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s37",
+   "label": "Meek Mill, Drake feud aftermath: collaboration goes diamond",
+   "artists": [
+    "Meek Mill",
+    "Drake"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 2,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-11-29T09:07:02+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Meek Mill Reflects on Drake Feud After Collab Goes Diamond: ‘I Took That With No Bitter Feelings’",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVWw0RHMyd0NTNnZhOF95NnQ0LWN2bGRqZ2p3MVdBVUNncnJaRDlna0FDWmZnSmZFNE9KT3hkY1dxRHFHbFFNX09ZcGRoQ2tTQVhJemxJeWNqWlNkLUtsNURDdUFFODBaemw1YkJLREV5akR3bXpaTjM0TUtFeU1JZ29fWnpkaHBmR2Fj?oc=5",
+     "published": "2026-11-29T09:07:02+00:00",
+     "summary": "Meek Mill Reflects on Drake Feud After Collab Goes Diamond: ‘I Took That With No Bitter Feelings’ Complex"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s7",
+   "label": "BBC Sound of 2027 longlist revealed",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "BBC",
+    "NME"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-11-30T11:11:54+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "BBC Sound Of 2027 longlist revealed",
+     "link": "https://www.nme.com/news/music/bbc-sound-of-2027-longlist-revealed-3977276",
+     "published": "2026-11-30T11:11:54+00:00",
+     "summary": "“All of these artists deserve to be heard,” said Jack Saunders, and the winner will be announced in early January The post BBC Sound Of 2027 longlist revealed appeared first on NME ."
+    },
+    {
+     "outlet": "BBC",
+     "title": "BBC Sound of 2027: Meet your new favourite artists",
+     "link": "https://www.bbc.co.uk/news/articles/ck1wr39prelgo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-11-30T09:29:47+00:00",
+     "summary": "The annual list tips the musicians who could become household names in the next 12 months."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s13",
+   "label": "Damon Albarn and Ian McKellen curate London Museum audio guides",
+   "artists": [
+    "Damon Albarn"
+   ],
+   "genre": "Other",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "NME",
+    "NME Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-11-30T09:00:09+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "デーモン・アルバーンら、移転したロンドン博物館で音声ガイドを担当することに",
+     "link": "https://nme-jp.com/news/174795/",
+     "published": "2026-11-30T09:00:09+00:00",
+     "summary": "デーモン・アルバーンや俳優のイアン・マッケランは新たなロンドン博物館の無料音声ガイドのキュレーションとナレーションを担当することが明らかになっている。"
+    },
+    {
+     "outlet": "NME",
+     "title": "Damon Albarn and Ian McKellen among stars for free audio tours of must-see objects at London Museum",
+     "link": "https://www.nme.com/news/music/damon-albarn-ian-mckellen-free-audio-tours-london-museum-3977218",
+     "published": "2026-11-29T11:40:37+00:00",
+     "summary": "Six public figures have each selected 10 objects to celebrate the opening of the museum’s new home in Smithfield The post Damon Albarn and Ian McKellen among stars for free audio tours of must-see objects at London Museum appeared first on "
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s29",
+   "label": "Jack Johnson SURFILMUSIC tour Australia show report",
+   "artists": [
+    "Jack Johnson"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic",
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "uDiscoverMusic",
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-11-30T02:10:54+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic",
+     "title": "ジャック・ジョンソン、映画『SURFILMUSIC』ツアー豪州公演レポ：変わらない容姿と声、進化する演奏",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWtOWU9FcXAyV04wMVlYV3hyR3Z2MEh5RlVpc0g0RlJsWXowMU5BXy1CWlVWNVZVZHBHdzRGVFd3dU4yM21Dc3l4VFRRMnNIejZxQ0h4aTZNb0JpUUlrcEpWTzVoejRmR0lHdlJkNGF4eWRLdF9NX19GX0p5d3pCVXBuY1dXR21YNllydU5qa2tzZUVLQ3pjcWEtNDlpUmVhbUsxU3hrRnA?oc=5",
+     "published": "2026-11-30T02:10:54+00:00",
+     "summary": "ジャック・ジョンソン、映画『SURFILMUSIC』ツアー豪州公演レポ：変わらない容姿と声、進化する演奏 uDiscoverMusic"
+    },
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "ジャック・ジョンソン、映画『SURFILMUSIC』ツアー豪州公演レポ：変わらない容姿と声、進化する演奏",
+     "link": "https://www.udiscovermusic.jp/columns/jack-johnson-a-report-on-the-australian-leg-of-the-surfilmusic-tour",
+     "published": "2026-11-30T02:05:19+00:00",
+     "summary": "ジャック・ジョンソン（Jack Johnson）についての新作ドキュメンタリー『SURFILMUSIC』が北米で2026年6月から劇場公開された（日本公開は未定）。この公開にあわせてワールドツアーを実施。たオーストラリア・メルボルン公演のレポートが到着しました。 The post ジャック・ジョンソン、映画『SURFILMUSIC』ツアー豪州公演レポ：変わらない容姿と声、進化する演奏 appeared first on uDiscoverMusic | 洋楽についての音楽サイ"
+    }
+   ],
+   "shortlisted": false
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 1
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 0
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 72,
+   "kept": 22
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ayouredm.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 1,
+   "kept": 1
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 15,
+   "kept": 2
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 5
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 7
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 4
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 5
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 30,
+   "kept": 2
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 4
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 0
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 14
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 0
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 5
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 23
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 1
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 19,
+   "kept": 7
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 24,
+   "kept": 4
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 26,
+   "kept": 5
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 29
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 1
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.creativeman.co.jp/feed/",
+   "fetched": 10,
+   "kept": 4
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 2,
+   "kept": 1
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 28,
+   "kept": 17
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索・該当なし",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 21,
+   "kept": 13
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 26,
+   "kept": 8
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 9,
+   "kept": 7
+  }
+ ],
+ "cost": {
+  "usd": 0.2449,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 18932,
+    "output_tokens": 5330
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 16005,
+    "output_tokens": 6767
+   }
+  ]
+ }
+}
