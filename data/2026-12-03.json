@@ -1,0 +1,2700 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T00:48:49.804832+00:00",
+ "article_count": 351,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "Spotify Wrapped 2026の発表で、Bad BunnyやDrakeの再生記録が話題の中心に。Taylor SwiftのAI発言など、音楽業界の仕組みを考えられるネタも目立つ一日。",
+  "top": [
+   {
+    "id": "s13",
+    "title_ja": "Taylor Swift、AIから自分の音楽を守る姿勢を語る",
+    "genre": "POP",
+    "summary_ja": "Taylor Swiftが、The Hollywood Reporterの数少ないカバーインタビューで、音楽業界のAIについて語った。自分の音楽を守るためなら必要なことは何でもすると述べ、ガードレールやゲートキーピングがまだ必要だと強調したと報じられている。AI音楽への対応を、もぐら叩きに例えたとも伝えられている。",
+    "why_ja": "Billboard・Rolling Stone・Consequenceの3媒体が報じた。CMA Awardsのライブ映像はYouTubeで約865万回再生され、米YouTube音楽チャートで20位に入るなど、本人への注目度も高い。",
+    "debate_ja": "AI音楽に門番は必要？自由に任せるべき？",
+    "line_point": "Taylor SwiftがAIについて発言。音楽を守るにはガードレールが必要と主張",
+    "reels": [
+     {
+      "hook": "Taylorの『AIにも門番を』、賛成？",
+      "angle": "THRでの発言を紹介→ゲートキーピングは必要かという論点→自分の見解→コメントで賛成か反対かを募る"
+     },
+     {
+      "hook": "言ってない言葉を歌わされる時代",
+      "angle": "本人が懸念した、言っていない言葉の問題を解説。最近報じられたShaggyのAI容認発言と並べ、アーティストの温度差を比べる"
+     }
+    ]
+   },
+   {
+    "id": "s38",
+    "title_ja": "Bad Bunny、Spotify年間で世界1位。通算5度目",
+    "genre": "POP",
+    "summary_ja": "Spotify Wrapped 2026で、Bad Bunnyが世界で最も再生されたアーティストになった。2年連続、通算5度目と報じられている。『Debí Tirar Más Fotos』が年間のグローバル1位アルバムに選ばれ、表題曲「DtMF」もグローバルトップソングに入った。",
+    "why_ja": "AP通信が報じ、Rolling Stone・Consequenceも記録として取り上げた。スペイン語の作品が世界のトップに立ち続ける理由を語れる。",
+    "debate_ja": "英語じゃない曲が世界1位を取り続けるのはなぜ？",
+    "line_point": "Bad BunnyがSpotify年間で世界1位。2年連続・通算5度目の記録",
+    "reels": [
+     {
+      "hook": "英語じゃない曲が世界一、なぜ？",
+      "angle": "5度目の世界1位という事実→言語の壁はもうないのかという論点→自分の見解→あなたのWrapped1位もコメントで募集"
+     },
+     {
+      "hook": "Spotify年間、今年の勢力図は？",
+      "angle": "Bad Bunnyが世界1位、Drakeが世界2位で米国1位、上位6組のうち3組がカナダ勢という数字を並べて読み解く"
+     }
+    ]
+   },
+   {
+    "id": "s24",
+    "title_ja": "Bruno Mars、初の初登場1位曲は異例の速さで誕生",
+    "genre": "POP",
+    "summary_ja": "Varietyによると、Bruno Marsの「I Just Might」は、普段は時間をかけて曲を練る彼にしては異例の速さで書かれた曲だという。頻繁に共作するD’Mileも驚いたと伝えられている。同曲は、彼にとって初めて初登場1位を記録した曲と報じられている。",
+    "why_ja": "Varietyが制作の裏側を特集した。日本でも6都市12公演のドームツアーが発表されたばかりで、関心が高まっているタイミング。",
+    "debate_ja": "名曲は時間をかけて作るべき？勢いで書くべき？",
+    "line_point": "Bruno Mars「I Just Might」、異例の速さで制作され自身初の初登場1位に",
+    "reels": [
+     {
+      "hook": "ヒット曲って、早く書いた方がいい？",
+      "angle": "制作の裏話→時間をかけるか勢いで書くかという論点→自分の見解→コメントであなたはどっち派かを募る"
+     },
+     {
+      "hook": "Bruno Marsで初登場1位が初めて？",
+      "angle": "初登場1位が初めてという意外な事実を軸に、異例の速さで書かれたという制作の背景をたどる"
+     }
+    ]
+   },
+   {
+    "id": "s19",
+    "title_ja": "Drake、「Janice STFU」で招待制パーティー開催",
+    "genre": "Hip-Hop",
+    "summary_ja": "Drakeが「Janice STFU」に関連して、世界中のJaniceたちに謝罪する形で、SNS投稿だけでなく5か所で招待制パーティーを開いたとVarietyが報じた。Varietyは、不満をポップカルチャーの話題に変える彼のいつもの手法として分析している。",
+    "why_ja": "Varietyが、不満を話題に変えるDrakeの手法を改めて特集した。Spotifyで2026年に最も再生されたラッパーになったとも報じられ、注目が続いている。",
+    "debate_ja": "謝罪をパーティーにするのは粋？それとも話題作り？",
+    "line_point": "Drake、Janiceたちへの謝罪として招待制パーティーを開催。宣伝の手法に注目",
+    "reels": [
+     {
+      "hook": "この謝罪の仕方、アリだと思う？",
+      "angle": "パーティーでの謝罪という事実→粋な対応か話題作りかという論点→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "Drakeは不満すら話題に変える",
+      "angle": "Varietyの分析をもとに、曲の題材をSNSやイベントに広げて話題を大きくする宣伝の手法を解説"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title_ja": "ファンクの名サックス奏者Maceo Parkerが83歳で死去",
+    "genre": "Other",
+    "summary_ja": "James Brownのファンクを形作ったサックス奏者、Maceo Parkerが83歳で亡くなった。George Clinton率いるParliament、Prince、De La Soulとも共演してきた。George Clintonは、彼をグルーヴの心臓と呼んで追悼した。",
+    "why_ja": "CNN・The Guardianなど一般メディアを含む10媒体が報じ、日本でもBillboard JAPANが伝えた。",
+    "debate_ja": "なぜ彼のサックスは今もファンクの象徴なのか？",
+    "line_point": "James Brownらと共演したサックス奏者Maceo Parkerが83歳で死去",
+    "reels": [
+     {
+      "hook": "この音が時代を超えた理由とは？",
+      "angle": "訃報を事実として落ち着いて伝える→なぜ彼の音が時代を超えたかという論点→自分の見解→好きな参加曲をコメントで募る"
+     },
+     {
+      "hook": "James BrownからDe La Soulまで",
+      "angle": "共演の歴史をたどり、ファンクからヒップホップへ受け継がれたサックスの音の流れを解説"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [
+    {
+     "id": "s69",
+     "title_ja": "James Hype、1000曲を2時間でかける企画を配信へ",
+     "note": "16台のCDJと4台のミキサーで1000曲を流す企画を今週配信。"
+    },
+    {
+     "id": "s92",
+     "title_ja": "Love Island出身のBryce Alakai、EDMで躍進",
+     "note": "バイラルしたリミックスから完売公演までの歩みをBillboardが紹介。"
+    }
+   ],
+   "POP": [
+    {
+     "id": "s45",
+     "title_ja": "Lana Del Rey、新曲「Calico Christmas」発表",
+     "note": "12月4日リリース。次の2作『Stove』『Spyda』（仮題）も完成と明かした。"
+    },
+    {
+     "id": "s10",
+     "title_ja": "Alicia KeysとSwizz Beatz、夫婦で共作アルバム",
+     "note": "『Lovers Rose』を2027年2月5日に発売。直後にSuper Bowl開会式に出演予定。"
+    }
+   ],
+   "Hip-Hop": [
+    {
+     "id": "s22",
+     "title_ja": "Drake、2026年にSpotifyで最も再生されたラッパーに",
+     "note": "世界2位・米国1位。上位6組のうち3組がカナダ勢と報じられた。"
+    },
+    {
+     "id": "s4",
+     "title_ja": "Angie Martinez、2Pacの2時間インタビュー全編公開へ",
+     "note": "2Pacが亡くなる4か月前までに収録した1996年の全編を今週公開予定。"
+    }
+   ],
+   "Other": [
+    {
+     "id": "s42",
+     "title_ja": "U2とBob Dylanの未完成曲が倉庫に眠る",
+     "note": "The Edgeが、80年代にDylanと作った未完成曲の存在を明かした裏話。"
+    },
+    {
+     "id": "s88",
+     "title_ja": "BowieとIggy PopのBerlin時代が絵本に",
+     "note": "2人のBerlin時代をBeatrix Potter風に描いた異色の絵本という話題。"
+    },
+    {
+     "id": "s72",
+     "title_ja": "Michael Caineのチルアウト選曲盤が再注目",
+     "note": "音楽知識にElton Johnが感心し、2007年に契約した俳優の選曲盤の裏話。"
+    }
+   ]
+  },
+  "japan_tours": [
+   {
+    "id": "s62",
+    "title_ja": "Bruno Mars、全国6都市12公演のドームツアー決定",
+    "note": "『THE MUSIC DAY』での初歌唱も決定と報じられた。"
+   },
+   {
+    "id": "s60",
+    "title_ja": "Evanescence、約14年ぶりの単独来日ツアー開催中",
+    "note": "全公演でAve Mujicaがサポート。大阪公演の2Fスタンディング追加販売が決定。"
+   },
+   {
+    "id": "s59",
+    "title_ja": "Iron Maiden、来日公演のレポートが公開",
+    "note": "Rolling Stone Japanが、半世紀の歴史をアップデートする圧巻の公演と報じた。"
+   },
+   {
+    "id": "s61",
+    "title_ja": "Michael Monroe、東京公演初日のレポートが到着",
+    "note": "A CELEBRATION OF HANOI ROCKSと題した東京2公演の初日。完売公演。"
+   },
+   {
+    "id": "s80",
+    "title_ja": "Alan Walker、来日インタビューが公開",
+    "note": "『餓狼伝説』コラボの裏側や、ゲーム音楽からの影響を語った（EDM MAXX）。"
+   }
+  ],
+  "tour_candidates": 8
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s2",
+   "label": "Maceo Parker, funk saxophonist, dies at 83",
+   "artists": [
+    "Maceo Parker"
+   ],
+   "genre": "Other",
+   "kind": "death",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop",
+    "Billboard",
+    "Billboard JAPAN",
+    "CNN",
+    "Pitchfork",
+    "Rolling Stone",
+    "The Guardian",
+    "Variety",
+    "Vibe",
+    "XXL"
+   ],
+   "n_outlets": 10,
+   "jp_outlets": [
+    "Billboard JAPAN"
+   ],
+   "mainstream_outlets": [
+    "CNN",
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 9,
+   "score": 12,
+   "latest": "2026-12-03T09:00:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "メイシオ・パーカー、J・ブラウン／プリンス／パーラメントと共演したサックスの巨人が83歳で死去",
+     "link": "https://www.billboard-japan.com/d_news/detail/168010",
+     "published": "2026-12-03T09:00:00+09:00",
+     "summary": "ジェームス・ブラウンやジョージ・クリントン率いるパーラメントの、時代を象徴するR&B／ファンクのヒット曲で演奏したサ…"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Maceo Parker, whose saxophone helped define James Brown’s funk, dies at 83",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jQUdyYzhxOUxuazB5TmtaYjZRbUJzcDhocGNDSE90NGtoNTVoc1Budll5SDBxRGFjTkZjTnZHWmgzc2F0MnlYaS1CcWJIemt5VlJMZ0U2VmI2VVpsUEk3d0R5ZEtIaXpKa2pqNDl1aGI?oc=5",
+     "published": "2026-12-02T21:29:28+00:00",
+     "summary": "Maceo Parker, whose saxophone helped define James Brown’s funk, dies at 83 CNN"
+    },
+    {
+     "outlet": "XXL",
+     "title": "Maceo Parker, Saxophonist Who Worked With De La Soul, Dead at 83",
+     "link": "https://www.xxlmag.com/maceo-parker-saxophonist-dead-at-83/",
+     "published": "2026-12-02T20:53:09+00:00",
+     "summary": "R.I.P. Continue reading…"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "George Clinton Remembers ‘The Heartbeat of the Groove’ Maceo Parker",
+     "link": "https://www.rollingstone.com/music/music-news/george-clinton-maceo-parker-tribute-1235668278/",
+     "published": "2026-12-02T20:34:04+00:00",
+     "summary": "In a tribute to the late saxophonist, Clinton called Parker \"one of the sharpest, coolest musicians to ever pick up a saxophone\""
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Maceo Parker, Saxophone Giant Who Played With James Brown, Prince and George Clinton’s Parliament Dies at 83",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON3J6NEJEa2dHYXBGemR5N0VIUzBSY0h1S0pubmZ2OHFaRDMtbExqSWxkTENpYzJSSEJ1Y09ENFlpcC0zRFNJYWRzMWVBM0JkNGk1alItcVc1Si14T1M2ajRkQmNySVlpYkNKRWNVR3U0ckl6eG5TYjVFWklfdFdkMlNpLXZtRmMwUE9ZQ3BlQ0xTaVNObEl0YjM4bElXeHF1eGpnNmZZemtlNXRXeHdyaQ?oc=5",
+     "published": "2026-12-02T18:54:57+00:00",
+     "summary": "Maceo Parker, Saxophone Giant Who Played With James Brown, Prince and George Clinton’s Parliament Dies at 83 Billboard"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Maceo Parker, Saxophonist Who Served as James Brown’s Longtime Foil and a Prince Sideman, Dies at 83",
+     "link": "https://variety.com/2026/music/obituaries-people-news/maceo-parker-dead-saxophone-player-james-brown-prince-1236963376/",
+     "published": "2026-12-02T18:48:07+00:00",
+     "summary": "Maceo Parker, the pioneering soul-funk saxophonist for James Brown and his JB Horns, as well as with Prince and several projects from the Parliament-Funkadelic universe, died Tuesday in Raleigh, N.C. at age 83. Parker’s Facebook page confir"
+    },
+    {
+     "outlet": "AllHipHop",
+     "title": "Maceo Parker Dies At 83, Leaving Behind An Amazing Hip-Hop Legacy",
+     "link": "https://allhiphop.com/news/maceo-parker-dies-at-83-after-bringing-james-browns-funk-to-de-la-soul/",
+     "published": "2026-12-02T18:06:33+00:00",
+     "summary": "Maceo Parker dies at 83, leaving records with Prince, Parliament and the De La Soul instrumental that put his sax up front."
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Maceo Parker, funk saxophonist for James Brown, Prince, Funkadelic and more, dies aged 83",
+     "link": "https://www.theguardian.com/music/2026/dec/02/maceo-parker-funk-saxophonist-for-james-brown-prince-funkadelic-and-more-dies-aged-83",
+     "published": "2026-12-02T16:57:15+00:00",
+     "summary": "The North Carolina-born musician was also courted by artists including Keith Richards, De La Soul and James Taylor Maceo Parker, the US saxophonist who enhanced the funk of James Brown, Parliament-Funkadelic, Prince and many more, has died "
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Maceo Parker, Funk-Soul Saxophonist, Dies at 83",
+     "link": "https://pitchfork.com/story/maceo-parker-funk-soul-saxophonist-dies-at-83/",
+     "published": "2026-12-02T15:59:13+00:00",
+     "summary": "The go-to brass musician played on James Brown’s iconic hits, Parliament-Funkadelic’s Mothership Connection, and more"
+    },
+    {
+     "outlet": "Vibe",
+     "title": "Maceo Parker, Saxophonist Who Funked Up James Brown, Parliament, and Prince, Dead at 83",
+     "link": "https://www.vibe.com/news/national/maceo-parker-james-brown-parliament-prince-dead-obituary-1235205295/",
+     "published": "2026-12-02T15:14:53+00:00",
+     "summary": "Funk-soul pioneer performed with De La Soul, Red Hot Chili Peppers, and Keith Richards alongside his own renowned jazz albums"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s13",
+   "label": "Taylor Swift speaks on AI protection for music",
+   "artists": [
+    "Taylor Swift"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "Billboard",
+    "Consequence",
+    "Rolling Stone"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2026-12-02T22:45:23+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Taylor Swift Weighs in on AI: ‘I’ll Do Whatever I Need to Protect My Music’",
+     "link": "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/",
+     "published": "2026-12-02T22:45:23+00:00",
+     "summary": "In a rare cover interview with The Hollywood Reporter , one of the world’s biggest artists voiced her position on AI in the music industry."
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Taylor Swift on Protecting Music from AI: “We Still Need Guardrails and Gatekeeping”",
+     "link": "https://consequence.net/2026/12/taylor-swift-ai-music-comments/",
+     "published": "2026-12-02T16:14:45+00:00",
+     "summary": "Swift emphasized the urgency of artists protecting their music and voices from \"words we never said.\" Taylor Swift on Protecting Music from AI: “We Still Need Guardrails and Gatekeeping” Eddie Fu"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Taylor Swift Is Playing ‘Whack-a-Mole’ Against AI Music and the Wedding Details She Won’t Share",
+     "link": "https://www.rollingstone.com/music/music-news/taylor-swift-on-ai-wedding-dress-criticism-1235667933/",
+     "published": "2026-12-02T15:36:58+00:00",
+     "summary": "The artist sat for an interview with Julia Roberts in which she spoke about protecting everything from her albums (even the less acclaimed ones) to images of her wedding dress"
+    }
+   ],
+   "chart": [
+    {
+     "id": "LJC7mgjp5FQ",
+     "title": "Taylor Swift - I Knew It, I Knew You x Our Song (Live From The 60th CMA Awards)",
+     "channel": "Taylor Swift",
+     "published": "2026-11-19T11:00:19Z",
+     "hours_since": 326,
+     "views": 8651271,
+     "url": "https://www.youtube.com/watch?v=LJC7mgjp5FQ",
+     "region": "US",
+     "rank": 20
+    }
+   ],
+   "video": {
+    "id": "LJC7mgjp5FQ",
+    "title": "Taylor Swift - I Knew It, I Knew You x Our Song (Live From The 60th CMA Awards)",
+    "channel": "Taylor Swift",
+    "published": "2026-11-19T11:00:19Z",
+    "hours_since": 326,
+    "views": 8651271,
+    "url": "https://www.youtube.com/watch?v=LJC7mgjp5FQ",
+    "region": "US",
+    "rank": 20
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s32",
+   "label": "Slayyyter announces Wor$t Man in the World tour",
+   "artists": [
+    "Slayyyter"
+   ],
+   "genre": "POP",
+   "kind": "tour",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "Consequence",
+    "Pitchfork",
+    "Rolling Stone",
+    "The Fader",
+    "Variety"
+   ],
+   "n_outlets": 6,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 6,
+   "score": 6,
+   "latest": "2026-12-02T19:54:31+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Slayyyter Announces North America & Europe Arena Dates for Wor$t Man in the World Tour",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVTdVOGJqWkNHWFFzV0RNVDBoUU5wQjladS1yczJvczdCZ181cVVUV3hucXdJOGpIa2tfck1HMHY1WF9obmFoMElMYUVZREpia0s5MXhrUGRGZW8yUjliV0RhazFJQmpfUnU3aG5MWWMtMTRPRzZQc2VRYlZrRWc4Z2dBQTBGU3VYSGJaS1cxTzVfR1c0d21j?oc=5",
+     "published": "2026-12-02T19:54:31+00:00",
+     "summary": "Slayyyter Announces North America & Europe Arena Dates for Wor$t Man in the World Tour Billboard"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Slayyyter Announces the Wor$t Man in the World Tour",
+     "link": "https://pitchfork.com/story/slayyyter-announces-the-wordollart-man-in-the-world-tour/",
+     "published": "2026-12-02T17:13:42+00:00",
+     "summary": "She’ll be taking her new album on the road across North America, South America, and Europe in 2027"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Slayyyter Announces Massive 2027 ‘Wor$t Man in the World’ Arena Tour Dates",
+     "link": "https://variety.com/2026/music/news/slayyyter-2027-worst-man-in-the-world-arena-tour-dates-1236963222/",
+     "published": "2026-12-02T16:35:51+00:00",
+     "summary": "Just three days before she is honored at Variety’s Hitmakers event with the Breakthrough of the Year Award, Slayyyter has announced dates for the “Wor$t Man in the World” headline arena tour for 2027. The tour spans over 39 dates with stops"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Slayyyter Will Bring ‘Wor$t Man in the World’ Tour to Arenas in 2027",
+     "link": "https://www.rollingstone.com/music/music-news/slayyyter-2027-arena-tour-dates-1235667973/",
+     "published": "2026-12-02T16:31:43+00:00",
+     "summary": "On Friday, the artist will tie up her breakout year with Wor$t Man in America , a connected follow-up album to this year’s Wor$t Girl in America"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Slayyyter Announces 2027 “wor$t man in the world tour”",
+     "link": "https://consequence.net/2026/12/slayyyter-2027-worst-man-in-the-world-arena-tour/",
+     "published": "2026-12-02T15:39:34+00:00",
+     "summary": "Slayyyter's biggest tour yet will see her performing arena shows across North America and Europe throughout 2027. Slayyyter Announces 2027 “wor$t man in the world tour” Paolo Ragusa"
+    },
+    {
+     "outlet": "The Fader",
+     "title": "Slayyyter announces 41-date arena tour with The Dare, Pretty Sick and Sextile",
+     "link": "https://www.thefader.com/2026/12/02/slayyyter-2027-arena-tour-the-dare-pretty-sick-sextile",
+     "published": "2026-12-02T11:10:59-05:00",
+     "summary": "The announcement comes as the St. Louis singer gears up to release wor$t man in america this Friday."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s21",
+   "label": "Blueface denies paternity of Chrisean Rock son",
+   "artists": [
+    "Blueface",
+    "Chrisean Rock"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-02T21:10:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Blueface Doubles Down On Denying Chrisean Rock’s Son, Rejects DJ Akademiks’ $20K DNA Test Offer",
+     "link": "https://www.hotnewhiphop.com/1017513-blueface-denies-paternity-chrisean-son-akademiks-dna-test-hip-hop-news",
+     "published": "2026-12-02T21:10:00+00:00",
+     "summary": "DJ Akademiks and Blueface got into a disrespectful livestream argument over Chrisean Jr., with Blueface saying of the 3-year-old, \"It'll never be mine.\" The post Blueface Doubles Down On Denying Chrisean Rock’s Son, Rejects DJ Akademiks’ $2"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "_-7wgMwdy2k",
+    "title": "BlueFace Disrespect Chrisean son worse than Adam 22",
+    "channel": "Nique at Nite",
+    "published": "2026-12-02T06:20:27Z",
+    "hours_since": 18,
+    "views": 49267,
+    "url": "https://www.youtube.com/watch?v=_-7wgMwdy2k",
+    "views_per_hour": 2737
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s38",
+   "label": "Bad Bunny tops Spotify global rankings for fifth time",
+   "artists": [
+    "Bad Bunny"
+   ],
+   "genre": "POP",
+   "kind": "chart",
+   "talk": 0,
+   "outlets": [
+    "AP通信",
+    "Consequence",
+    "Rolling Stone"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "AP通信"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 4,
+   "latest": "2026-12-02T16:42:49+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Bad Bunny Is Spotify Wrapped’s Global Top Artist for the Fifth Time",
+     "link": "https://www.rollingstone.com/music/music-news/bad-bunny-spotify-wrapped-global-top-artist-2026-1235667965/",
+     "published": "2026-12-02T16:42:49+00:00",
+     "summary": "“DtMF,” the title track from Debí Tirar Más Fotos , is named one of the Global Top Songs, while the album is the Number One Global Top Album of 2026"
+    },
+    {
+     "outlet": "AP通信",
+     "title": "Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMllkUVFDZG00czhSUmhhbkM3OWZ0M3dnZW1SUTZoTXZsd3NlNlZsZmd1LUR6RU5yWHI2Ym40X3ZZeTFTYXlqUmRpbG94eFNiTllsTGd0TTJsV2dTWGJtSGVNVGdab0I5aEt3N0FzNVhGVXhNSXZhNHpOUmxrZWJtZ2w2Z0VMTHc?oc=5",
+     "published": "2026-12-02T15:02:00+00:00",
+     "summary": "Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time AP News"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Bad Bunny Tops Spotify’s Global Streaming Rankings for Second Consecutive Year, Fifth Overall",
+     "link": "https://consequence.net/2026/12/bad-bunny-tops-spotify-global-fifth-time/",
+     "published": "2026-12-02T14:53:41+00:00",
+     "summary": "The Puerto Rican artist capped a historic year by topping both Spotify’s global artist and album rankings. Bad Bunny Tops Spotify’s Global Streaming Rankings for Second Consecutive Year, Fifth Overall Pedro Camacho"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s74",
+   "label": "Jose Chameleone dies before farewell concert",
+   "artists": [
+    "Jose Chameleone"
+   ],
+   "genre": "POP",
+   "kind": "death",
+   "talk": 0,
+   "outlets": [
+    "AP通信",
+    "BBC"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "AP通信",
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 4,
+   "latest": "2026-12-02T12:22:00+00:00",
+   "articles": [
+    {
+     "outlet": "AP通信",
+     "title": "Ugandan music icon Jose Chameleone dies days before farewell concert",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRVZ4ZUFvNXBkYXVmTGxObi1LaVpJMHNFN242NUNObTdtYlJCVE1MdmZVamZFOXYwTE0xdC1mVnMzdEtVeXM5WGJlUHJ0WnNsd2sxMlRqZ0FKRURiY0hyeUM4NWctY3kxRVNTRGNoYlcteFFlRG1QQmczVXowRW9JcjZIUHJOd1ZPX3MteXJWeERaQQ?oc=5",
+     "published": "2026-12-02T12:22:00+00:00",
+     "summary": "Ugandan music icon Jose Chameleone dies days before farewell concert AP News"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Ugandan music legend Jose Chameleone dies aged 47",
+     "link": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T09:25:26+00:00",
+     "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years."
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "UK-6HrdaQTQ",
+    "title": "Jose Chameleone predicted his death? ",
+    "channel": "Abraza Africana",
+    "published": "2026-12-02T03:44:46Z",
+    "hours_since": 21,
+    "views": 389669,
+    "url": "https://www.youtube.com/watch?v=UK-6HrdaQTQ",
+    "views_per_hour": 18556
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s4",
+   "label": "Angie Martinez releases full 2-hour Tupac interview",
+   "artists": [
+    "Tupac Shakur"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "release",
+   "talk": 1,
+   "outlets": [
+    "Billboard",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-03T00:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Angie Martinez Says She Is Releasing The Full Two-Hour Tupac Interview This Week",
+     "link": "https://www.hotnewhiphop.com/1017521-angie-martinez-full-tupac-interview-hip-hop-news",
+     "published": "2026-12-03T00:30:00+00:00",
+     "summary": "Angie Martinez says she is dropping the full two-hour 1996 Tupac interview this week. The post Angie Martinez Says She Is Releasing The Full Two-Hour Tupac Interview This Week appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Angie Martinez to Release Full 2-Hour Interview With 2Pac From ‘The Tupac Tapes’ This Week",
+     "link": "https://www.billboard.com/music/rb-hip-hop/angie-martinez-2pac-interview-full-tupac-tapes-1236393308/",
+     "published": "2026-12-02T22:02:27+00:00",
+     "summary": "The radio legend conducted the 1996 interview with Pac less than four months before his death."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s9",
+   "label": "Erykah Badu praises Kanye West Dallas performance",
+   "artists": [
+    "Erykah Badu",
+    "Kanye West"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-02T23:47:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Erykah Badu Says Kanye West Inviting Her Onstage In Dallas Was “Real Love”",
+     "link": "https://www.hotnewhiphop.com/1017511-erykah-badu-ye-inviting-her-dallas-love-hip-hop-news",
+     "published": "2026-12-02T23:47:00+00:00",
+     "summary": "Erykah Badu told The Breakfast Club that Ye inviting her to perform in Dallas last month was \"real love.\" The post Erykah Badu Says Kanye West Inviting Her Onstage In Dallas Was “Real Love” appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "Complex",
+     "title": "Erykah Badu Says Kanye West Inviting Her to Perform in Dallas Was 'Real Love'",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVmk0ODVFS3JmMDBTVUQ1SVR6QU5DZFNOYVY2X0tSLURGbDM4MW5sRHVHcDVjNTFPdk80MjBCSm94TUM1QUxMNVl2ck1TbktSOGdDNEtLQk1MbFUzbjdmaVdNZ0NBRHZJTUhKTHVyOTQ0WC0zRnh4OG1nU0Q4djFTNXhCUkV3U3lWVTVMS21JTFNoa0Z4OThMUDdmUEk?oc=5",
+     "published": "2026-12-02T13:37:25+00:00",
+     "summary": "Erykah Badu Says Kanye West Inviting Her to Perform in Dallas Was 'Real Love' Complex"
+    }
+   ],
+   "chart": [
+    {
+     "id": "xJy1bCLx_Kc",
+     "title": "OUT OF MY MIND",
+     "channel": "Kanye West - Topic",
+     "published": "2026-11-26T10:03:52Z",
+     "hours_since": 159,
+     "views": 1973947,
+     "url": "https://www.youtube.com/watch?v=xJy1bCLx_Kc",
+     "region": "US",
+     "rank": 13
+    }
+   ],
+   "video": {
+    "id": "xJy1bCLx_Kc",
+    "title": "OUT OF MY MIND",
+    "channel": "Kanye West - Topic",
+    "published": "2026-11-26T10:03:52Z",
+    "hours_since": 159,
+    "views": 1973947,
+    "url": "https://www.youtube.com/watch?v=xJy1bCLx_Kc",
+    "region": "US",
+    "rank": 13
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s10",
+   "label": "Alicia Keys and Swizz Beatz announce joint album",
+   "artists": [
+    "Alicia Keys",
+    "Swizz Beatz"
+   ],
+   "genre": "POP",
+   "kind": "announcement",
+   "talk": 1,
+   "outlets": [
+    "Rolling Stone",
+    "Variety"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-02T23:24:04+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Alicia Keys and Swizz Beatz Set Release Date for Joint Album ‘Lovers Rose’",
+     "link": "https://www.rollingstone.com/music/music-news/alicia-keys-swizz-beatz-joint-album-release-date-1235668371/",
+     "published": "2026-12-02T23:24:04+00:00",
+     "summary": "The record will arrive on Feb. 5, just over a week before Keys performs at the Super Bowl LXI opening ceremony"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Alicia Keys and Swizz Beatz Announce Collaborative Album ‘Lovers Rose’",
+     "link": "https://variety.com/2026/music/news/alicia-keys-swizz-beatz-collaborative-album-lovers-rose-1236963651/",
+     "published": "2026-12-02T21:58:37+00:00",
+     "summary": "Alicia Keys and Swizz Beatz have announced that they’re teaming up for a joint album “Lovers Rose,” releasing on February 5, 2027. The married couple revealed the collaborative project in a post on social media in which the famed producer o"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s14",
+   "label": "Taylor Swift accepts Sherry Lansing Leadership Award",
+   "artists": [
+    "Taylor Swift"
+   ],
+   "genre": "POP",
+   "kind": "award",
+   "talk": 1,
+   "outlets": [
+    "Billboard",
+    "Rolling Stone"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-02T22:54:33+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "What Taylor Swift Thinks It Takes to Be a Leader",
+     "link": "https://www.rollingstone.com/music/music-news/taylor-swift-sherry-lansing-women-leadership-award-speech-1235667913/",
+     "published": "2026-12-02T22:54:33+00:00",
+     "summary": "Superstar accepts Sherry Lansing Leadership Award at the Women in Entertainment Gala by imparting hard-earned wisdom"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Mary Beth Barone Pokes Fun at Taylor Swift’s Wedding, Says Her ‘Fans Scare the F–k Out of Me’ at THR Gala",
+     "link": "https://www.billboard.com/music/pop/mary-beth-barone-taylor-swift-wedding-scary-fans-thr-gala-1236393420/",
+     "published": "2026-12-02T22:40:48+00:00",
+     "summary": "The pop star was in attendance to accept the Sherry Lansing Leadership Award."
+    }
+   ],
+   "chart": [
+    {
+     "id": "LJC7mgjp5FQ",
+     "title": "Taylor Swift - I Knew It, I Knew You x Our Song (Live From The 60th CMA Awards)",
+     "channel": "Taylor Swift",
+     "published": "2026-11-19T11:00:19Z",
+     "hours_since": 326,
+     "views": 8651271,
+     "url": "https://www.youtube.com/watch?v=LJC7mgjp5FQ",
+     "region": "US",
+     "rank": 20
+    }
+   ],
+   "video": {
+    "id": "LJC7mgjp5FQ",
+    "title": "Taylor Swift - I Knew It, I Knew You x Our Song (Live From The 60th CMA Awards)",
+    "channel": "Taylor Swift",
+    "published": "2026-11-19T11:00:19Z",
+    "hours_since": 326,
+    "views": 8651271,
+    "url": "https://www.youtube.com/watch?v=LJC7mgjp5FQ",
+    "region": "US",
+    "rank": 20
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s17",
+   "label": "Sienna Spiro on writing Die on This Hill",
+   "artists": [
+    "Sienna Spiro"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Billboard",
+    "Variety"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-02T22:02:42+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "Sienna Spiro on Bringing a Brilliant Career to Life With ‘Die on This Hill’: ‘I Am Very, Very Passionate — Sometimes Too Passionate’",
+     "link": "https://variety.com/2026/music/news/sienna-spiro-hitmakers-interview-1236963243/",
+     "published": "2026-12-02T22:02:42+00:00",
+     "summary": "Sienna Spiro cherishes her song “Die on This Hill” so much that it is a hill she would’ve been willing to die on, when it comes to a tune she could stake a career on. Luckily, the tune that grabbed the U.S. and her native U.K. by the throat"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Sienna Spiro on Grammy Glory, Ignoring Haters & Her Rapid Rise: ‘I’m So Grateful & Shocked’",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVIxcVZIVDFhcFR6MVBVVzhVVmtrN2NkYldKMEpiSDRONlFyb3ozYjgzOWhmcU9meUtQLWFObE9wTmFZa0dCWjR4WXlSNjMyeWMteUxYdTdVb3o3aHItTVdscl83dlNZZ3pMZDdMVFFRaFBVamgyd2huN2xfWTNRek9WcXduYkp4Z241cVpYQmdtcFV5Q0JFZktOa0lyMWNiSmc?oc=5",
+     "published": "2026-12-02T15:01:15+00:00",
+     "summary": "Sienna Spiro on Grammy Glory, Ignoring Haters & Her Rapid Rise: ‘I’m So Grateful & Shocked’ Billboard"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s45",
+   "label": "Lana Del Rey announces Calico Christmas single",
+   "artists": [
+    "Lana Del Rey"
+   ],
+   "genre": "POP",
+   "kind": "announcement",
+   "talk": 1,
+   "outlets": [
+    "NME",
+    "NME Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-02T10:37:56+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Lana Del Rey confirms new albums are “finished” by announcing new festive single ‘Calico Christmas’",
+     "link": "https://www.nme.com/news/music/lana-del-rey-confirms-new-albums-are-finished-by-announcing-new-festive-single-calico-christmas-3977501",
+     "published": "2026-12-02T10:37:56+00:00",
+     "summary": "“This is the most festive way of celebrating our albums being finished” The post Lana Del Rey confirms new albums are “finished” by announcing new festive single ‘Calico Christmas’ appeared first on NME ."
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "ラナ・デル・レイ、クリスマス・ソング“Calico Christmas”をリリースすることを発表",
+     "link": "https://nme-jp.com/news/174877/",
+     "published": "2026-12-02T09:00:49+00:00",
+     "summary": "ラナ・デル・レイはクリスマス・ソング“Calico Christmas”を12月4日にリリースすることを発表している。"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "ZQVaMXQIQlg",
+    "title": "Lana TEASES New Christmas Single \"CALICO CHRISTMAS\" Coming Friday!",
+    "channel": "Lana Del Rey Updates & News (Fan Page)",
+    "published": "2026-12-01T16:00:59Z",
+    "hours_since": 33,
+    "views": 11332,
+    "url": "https://www.youtube.com/watch?v=ZQVaMXQIQlg",
+    "views_per_hour": 343
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s64",
+   "label": "DDG and Halle Bailey settle child support",
+   "artists": [
+    "DDG",
+    "Halle Bailey"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop",
+    "HotNewHipHop",
+    "XXL"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2026-12-02T21:03:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "DDG Agrees To Pay Halle Bailey $11K A Month In Child Support",
+     "link": "https://allhiphop.com/news/ddg-agrees-to-pay-halle-bailey-11k-a-month-in-child-support/",
+     "published": "2026-12-02T21:03:00+00:00",
+     "summary": "DDG agrees to $11,000 in monthly child support as he and Halle Bailey settle how they'll share custody and make decisions."
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "DDG Settles Custody Battle With Halle Bailey, Agrees To $11,000 A Month",
+     "link": "https://www.hotnewhiphop.com/1017496-ddg-settles-custody-battle-halle-bailey-hip-hop-news",
+     "published": "2026-12-02T19:03:00+00:00",
+     "summary": "DDG will pay Halle Bailey $11,000 a month in child support and a $225,000 lump sum after the former couple settled custody of their son, Halo, in court filings. The post DDG Settles Custody Battle With Halle Bailey, Agrees To $11,000 A Mont"
+    },
+    {
+     "outlet": "XXL",
+     "title": "DDG to Pay Halle Bailey $11,000 a Month in Child Support - Report",
+     "link": "https://www.xxlmag.com/ddg-agrees-to-pay-halle-bailey-11000-a-month-in-child-support-settlement-report/",
+     "published": "2026-12-02T17:01:27+00:00",
+     "summary": "DDG and Halle reached a settlement. Continue reading…"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s33",
+   "label": "Foo Fighters announce 2027 Take Cover tour",
+   "artists": [
+    "Foo Fighters"
+   ],
+   "genre": "Other",
+   "kind": "tour",
+   "talk": 0,
+   "outlets": [
+    "Consequence",
+    "Pitchfork",
+    "Rolling Stone"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2026-12-02T17:05:40+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Foo Fighters Unveil 2027 Take Cover World Tour Dates",
+     "link": "https://www.rollingstone.com/music/music-news/foo-fighters-2027-take-cover-world-tour-north-america-dates-1235668014/",
+     "published": "2026-12-02T17:05:40+00:00",
+     "summary": "The tour made stops in Europe earlier this year in support of Foo Fighters’ latest studio album, Your Favorite Toy"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Foo Fighters Announce 2027 North American Tour",
+     "link": "https://consequence.net/2026/12/foo-fighters-2027-north-american-take-cover-tour-dates/",
+     "published": "2026-12-02T15:35:31+00:00",
+     "summary": "Garbage, Public Enemy, Cage the Elephant, The Black Crowes, and St. Vincent will support on select dates. Foo Fighters Announce 2027 North American Tour Eddie Fu"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Foo Fighters Plot 2027 Tour",
+     "link": "https://pitchfork.com/story/foo-fighters-plot-2027-tour/",
+     "published": "2026-12-02T15:27:03+00:00",
+     "summary": "The Take Cover trek is coming to North America and Europe, with support from Garbage, Public Enemy, and more"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s44",
+   "label": "2 Chainz teams with Mary J. Blige for Special",
+   "artists": [
+    "2 Chainz",
+    "Mary J. Blige"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "collab",
+   "talk": 0,
+   "outlets": [
+    "NME Japan",
+    "Rolling Stone",
+    "Vibe"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-12-02T16:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "Vibe",
+     "title": "Watch 2 Chainz Team Up With Mary J. Blige for “Special” on ‘Fallon’",
+     "link": "https://www.vibe.com/music/music-news/2-chainz-mary-j-blige-special-performance-fallon-1235205306/",
+     "published": "2026-12-02T16:30:00+00:00",
+     "summary": "The rapper will release his 10th album, 'Playaz Only Live Once,' on Friday"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "2チェインズ、米TV番組でメアリー・J. ブライジと共に“Special”を披露した映像が公開",
+     "link": "https://nme-jp.com/news/174885/",
+     "published": "2026-12-02T10:30:23+00:00",
+     "summary": "2チェインズはアメリカのテレビ番組『ザ・トゥナイト・ショウ・スターリング・ジミー・ファロン』でメアリー・J. ブライジと共に“Special”を披露した映像が公開されている。"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Watch 2 Chainz Team Up With Mary J. Blige for ‘Special’ on ‘Fallon’",
+     "link": "https://www.rollingstone.com/music/music-news/2-chainz-mary-j-blige-special-performance-fallon-1235667879/",
+     "published": "2026-12-02T08:00:19+00:00",
+     "summary": "The rapper will release his 10th album, Playaz Only Live Once , on Friday"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s6",
+   "label": "Troye Sivan and Role Model prank Spotify Wrapped users",
+   "artists": [
+    "Troye Sivan",
+    "Role Model"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Rolling Stone"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-03T00:10:46+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Troye Sivan and Role Model Switch Places in Spotify Wrapped Video Troll",
+     "link": "https://www.rollingstone.com/music/music-news/role-model-troye-sivan-switch-places-spotify-wrapped-1235668460/",
+     "published": "2026-12-03T00:10:46+00:00",
+     "summary": "The artists' top fans got a surprise message from the streaming platform"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s7",
+   "label": "Don Toliver builds custom synth with Kevin Parker",
+   "artists": [
+    "Don Toliver",
+    "Kevin Parker"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "collab",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-03T00:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Don Toliver Builds His Own Synth With Tame Impala’s Kevin Parker",
+     "link": "https://allhiphop.com/news/don-toliver-builds-his-own-synth-with-tame-impalas-kevin-parker/",
+     "published": "2026-12-03T00:00:00+00:00",
+     "summary": "Don Toliver helped Kevin Parker build a purple Orchid keyboard with bass sounds, drums and patterns he shaped in the studio."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s24",
+   "label": "Bruno Mars' I Just Might debuts at number one",
+   "artists": [
+    "Bruno Mars"
+   ],
+   "genre": "POP",
+   "kind": "chart",
+   "talk": 1,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-02T21:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "Behind Bruno Mars’ ‘I Just Might’: How an Unusually Fast Writing Session Yielded His First Song to Debut at No. 1",
+     "link": "https://variety.com/2026/music/news/bruno-mars-i-just-might-dmile-fast-session-debut-no-1-1236958195/",
+     "published": "2026-12-02T21:00:00+00:00",
+     "summary": "Bruno Mars likes to take his time fleshing out a song idea, which is why his frequent collaborator, Dernst “D’Mile” Emile II, was surprised that his smash hit “I Just Might” came together so quickly last year. “[Bruno] always knew that he w"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s19",
+   "label": "Drake apologizes with invitation-only parties",
+   "artists": [
+    "Drake"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-02T20:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "How Drake Turned Grievance Into Pop-Culture Currency (Again) With ‘Janice STFU’",
+     "link": "https://variety.com/2026/music/news/how-drake-turned-grievance-into-pop-culture-currency-janice-stfu-1236958287/",
+     "published": "2026-12-02T20:00:00+00:00",
+     "summary": "When Drake apologized to the Janices of the world, he didn’t settle for a social media post. Instead, the Canadian rapper threw invitation-only parties in five North American cities, complete with lavish meals, cash prizes and one very spec"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s92",
+   "label": "Bryce Alakai shows EDM journey from viral to sold out",
+   "artists": [
+    "Bryce Alakai"
+   ],
+   "genre": "Dance",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-01T22:11:00+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Love Island’s Bryce Alakai Shows His EDM Journey From Viral Remix to Sold-Out Shows | Billboard All Access",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV2c0aHlQc2E5Z2dGVFFxaVRVT3laN3FCTmUxX3c4YzJqS29Rbkh5bkFlTGlWeGlUMVdlNFlaMWV0SmVtWGZRMkNJMm9pem02TURNQXRRS2lrZTJaWGpzLW83a2gydmRqcFU5WEZDaC1vVGRkVDJGTlJ5bUdYQUp3N0NJUUx6Vkk?oc=5",
+     "published": "2026-12-01T22:11:00+00:00",
+     "summary": "Love Island’s Bryce Alakai Shows His EDM Journey From Viral Remix to Sold-Out Shows | Billboard All Access Billboard"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s93",
+   "label": "Jack Harlow expects another Drake collaboration",
+   "artists": [
+    "Jack Harlow",
+    "Drake"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-01T22:04:03+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Jack Harlow Says Another Drake Collab Is ‘Inevitable’: ‘We’re Going to Have to Do It Again’",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWWFJZmxEWkk1amdTRDJqZ28wbV80N2ktMFJQY3NCRFhsUVJiWUlIXy1XNkMwZUFqSy1ZUGh5cTR1X0pMUUZjMkNzUGtfek40Wm5oZnp3LXlvUnVBYlFtNmRwNXR2aVFoR0dHODltMHlhNmpmOFZOdER6ZVRMa1lUSlNVWW1RSm5MMkYxOVQtakktZ1FB?oc=5",
+     "published": "2026-12-01T22:04:03+00:00",
+     "summary": "Jack Harlow Says Another Drake Collab Is ‘Inevitable’: ‘We’re Going to Have to Do It Again’ Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s46",
+   "label": "Lana Del Rey confirms two albums finished",
+   "artists": [
+    "Lana Del Rey"
+   ],
+   "genre": "POP",
+   "kind": "announcement",
+   "talk": 1,
+   "outlets": [
+    "The Fader"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-01T16:30:15-05:00",
+   "articles": [
+    {
+     "outlet": "The Fader",
+     "title": "Lana Del Rey announces new single “Calico Christmas” dropping on Friday",
+     "link": "https://www.thefader.com/2026/12/01/lana-del-rey-new-single-announce-calico-christmas-stove-album-done",
+     "published": "2026-12-01T16:30:15-05:00",
+     "summary": "And her next two albums, tentatively titled Stove and Spyda , are “finished.”"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s22",
+   "label": "Drake tops Spotify most-streamed rappers 2026",
+   "artists": [
+    "Drake"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "chart",
+   "talk": 0,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-02T19:37:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Drake Tops Spotify’s Most-Streamed Rappers And Leads All Artists In The U.S.",
+     "link": "https://www.hotnewhiphop.com/1017502-drake-tops-spotify-rappers-hip-hop-news",
+     "published": "2026-12-02T19:37:00+00:00",
+     "summary": "Drake finished as Spotify's most-streamed rapper of 2026, placing No. 2 in the world and No. 1 among all artists in the U.S. The post Drake Tops Spotify’s Most-Streamed Rappers And Leads All Artists In The U.S. appeared first on HotNewHipHo"
+    },
+    {
+     "outlet": "Complex",
+     "title": "Three Of Spotify’s Six Biggest Artists In 2026 Are Canadian",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYUVXUG9kTE9mMl95djNSa3NjcjNUTkJob3U5b2NST3ZlTnJCVk1sanZRenQ4SFNwdnVBX1lDRllBV2ZvdTl3Yjd4Zjd3N1JRS19mbmxXM3MzQksxTWRGMHFVb2RHWWxEYXlIa0FaRVJjLUlMNVM5cE1XMnFrcFNQQndNVVdMY3JjaWZN?oc=5",
+     "published": "2026-12-02T17:18:15+00:00",
+     "summary": "Three Of Spotify’s Six Biggest Artists In 2026 Are Canadian Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s69",
+   "label": "James Hype confirms Project 1000 livestream date",
+   "artists": [
+    "James Hype"
+   ],
+   "genre": "Dance",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "DJ Mag",
+    "Your EDM"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-02T19:16:16+00:00",
+   "articles": [
+    {
+     "outlet": "Your EDM",
+     "title": "James Hype Confirms December Date for Ambitious Project 1000",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaE1EOFJZRGVoNjB3UWd3c3luTjdpZjNpOTJTM3RXQWFpWVJwNTY4T1NaNG1iSHZkdmU4WW9KUWtZRWpSVXl6emUzbExMeEUzZkRqSXdhNXVFNmhVLWVYcE5jMXpBWGhNOUZYTURvZDZKcjZsTmFIS0RZWjVIR3hRTkN2LXZWa1c1TFRVVUpCdGZKbjVYQ0RUakV6U0E?oc=5",
+     "published": "2026-12-02T19:16:16+00:00",
+     "summary": "James Hype Confirms December Date for Ambitious Project 1000 Your EDM"
+    },
+    {
+     "outlet": "DJ Mag",
+     "title": "James Hype’s 1000-track DJ set to be live-streamed this week",
+     "link": "https://djmag.com/news/james-hypes-1000-track-dj-set-be-live-streamed-week",
+     "published": "2026-12-02T13:17:07+00:00",
+     "summary": "Project 1000 will see the English DJ play for two hours across 16 CDJs and four mixers"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s68",
+   "label": "RESISTANCE Miami announces Season 4 residency shows",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "festival",
+   "talk": 0,
+   "outlets": [
+    "Your EDM"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-02T19:16:16+00:00",
+   "articles": [
+    {
+     "outlet": "Your EDM",
+     "title": "RESISTANCE Miami Announces Five Major Shows for Season 4 Residency",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdkpHNUY2UUFLZlR6Q3FsUmQ5d3ZfUXJmRG9WMVIzd2kyVnI4T21KZGN1Qjc2MlFrR1RYakRLV0xuYlktOVBYNTBqaTNGZlNhRmN0clRWN1ZkMkZNV3ZVZlhHaVpnanFfaVFKSHI3NVBJS3ZOWWlGdno1ejV1eTNHbjZUQTFsMmxqcUptY3VJS0lXNGJFNGhPa1A1S2hDYTVYR2JTTA?oc=5",
+     "published": "2026-12-02T19:16:16+00:00",
+     "summary": "RESISTANCE Miami Announces Five Major Shows for Season 4 Residency Your EDM"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s28",
+   "label": "Teenage Engineering launches EP/BC-1 CD player",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "business",
+   "talk": 0,
+   "outlets": [
+    "DJ Mag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-02T18:32:50+00:00",
+   "articles": [
+    {
+     "outlet": "DJ Mag",
+     "title": "Teenage Engineering announces CD player with jog wheel, pitch control and cue markers, the EP/BC-1",
+     "link": "https://djmag.com/tech/teenage-engineering-announces-cd-player-jog-wheel-pitch-control-and-cue-markers-epbc-1",
+     "published": "2026-12-02T18:32:50+00:00",
+     "summary": "The first product in the company's new Broadcast Series, which \"brings classic audio formats into modern setups\""
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s43",
+   "label": "Fcukers announce deluxe album Ö.2 with Beck Uffie Cassius",
+   "artists": [
+    "Fcukers",
+    "Beck",
+    "Uffie",
+    "Cassius"
+   ],
+   "genre": "Dance",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "CDJournal.com",
+    "DJ Mag",
+    "NME Japan",
+    "Pointed",
+    "indienative"
+   ],
+   "n_outlets": 5,
+   "jp_outlets": [
+    "CDJournal.com",
+    "NME Japan",
+    "Pointed",
+    "indienative"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-02T15:12:28+00:00",
+   "articles": [
+    {
+     "outlet": "DJ Mag",
+     "title": "Fcukers announce ‘Ö.2’ deluxe album, featuring Baauer, Adult DVD, more",
+     "link": "https://djmag.com/news/fcukers-announce-o2-deluxe-album-featuring-baauer-adult-dvd-more",
+     "published": "2026-12-02T15:12:28+00:00",
+     "summary": "Ed Banger affiliate Uffie has also collaborated with the duo on new track ‘lucky2’"
+    },
+    {
+     "outlet": "indienative",
+     "title": "Fcukers、新たに Beck、Uffie、Cassius らをゲストに迎えたデビューアルバムの拡張版『Ö.2』を 12/18 リリース！",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iMjVHNFo3RkRob0FFa3h1WjVIQ0k3VmF1TEpleTM0cFFDd0RHa2JoM2F0enlRLTFQMFpneThsUjJTR2pXcEJzNmxKMjRGRE9wVEE?oc=5",
+     "published": "2026-12-02T06:23:20+00:00",
+     "summary": "Fcukers、新たに Beck、Uffie、Cassius らをゲストに迎えたデビューアルバムの拡張版『Ö.2』を 12/18 リリース！ indienative"
+    },
+    {
+     "outlet": "Pointed",
+     "title": "Fcukers、UffieとCassiusを迎えた新曲 「lucky2」をサプライズ・リリース！ 来日中に東京で撮影されたMVも公開！",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93ektTQVQxUUhkT2NzcFdRTE5MSkpFWEwyVklhekJZQ25aRUx5R2pJdS1uTjJRSDg5N0RzTHk3aXNBcUhiUHBpY2xZUTU0dXpIMTVjUzdqWWs?oc=5",
+     "published": "2026-12-02T04:20:48+00:00",
+     "summary": "Fcukers、UffieとCassiusを迎えた新曲 「lucky2」をサプライズ・リリース！ 来日中に東京で撮影されたMVも公開！ Pointed"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "ファッカーズ、アフィ＆カシアスとのコラボとなる新曲“lucky2”がビデオと共に公開",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBWSWFzcnJMcnZZR3Q3MWpfNTdDZUpFMnI0SDBZcXp5dFJLUkgzTmI4amYxS1VCNzFGd1RrNGFDdUU4UDQ0Qmc?oc=5",
+     "published": "2026-12-02T04:00:56+00:00",
+     "summary": "ファッカーズ、アフィ＆カシアスとのコラボとなる新曲“lucky2”がビデオと共に公開 NME Japan"
+    },
+    {
+     "outlet": "CDJournal.com",
+     "title": "ファッカーズ、来日ツアーにあわせて新曲をサプライズ・リリース 東京で撮影されたばかりのMVも公開",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kZF9tajBIRnlXeW5JMzZhR0NfMnhtdGJ1OEdFYWtESXRMRW9VRklqVmtoWmxqamFhVnZGQkg0R0t0cDEyY3pidExqNTdJTU9TbXFTTFRIQVExUVlSeE13?oc=5",
+     "published": "2026-12-02T03:53:00+00:00",
+     "summary": "ファッカーズ、来日ツアーにあわせて新曲をサプライズ・リリース 東京で撮影されたばかりのMVも公開 CDJournal.com"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s60",
+   "label": "Evanescence tours Japan with Ave Mujica support",
+   "artists": [
+    "Evanescence",
+    "Ave Mujica"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "クリエイティブマン",
+    "激ロック"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "クリエイティブマン",
+    "激ロック"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-02T08:26:53+00:00",
+   "articles": [
+    {
+     "outlet": "クリエイティブマン",
+     "title": "EVANESCENCE / Ave Mujica ライヴ写真が到着！",
+     "link": "https://www.creativeman.co.jp/2026/12/02/109887/",
+     "published": "2026-12-02T08:26:53+00:00",
+     "summary": "EVANESCENCE ジャパン・ツアー初日の模様を収めた写真が到着！ 今回全公演でサポート・アクトを務めるAve Mujicaの写真も！ とても親和性のある音楽性を持った両バンド。これ以上ない組み合わせでした！ Ave […] The post EVANESCENCE / Ave Mujica ライヴ写真が到着！ first appeared on CREATIVEMAN PRODUCTIONS ."
+    },
+    {
+     "outlet": "クリエイティブマン",
+     "title": "EVANESCENCE 大阪公演残りわずか！2Fスタンディングの追加販売が決定！",
+     "link": "https://www.creativeman.co.jp/2026/12/02/109884/",
+     "published": "2026-12-02T06:54:31+00:00",
+     "summary": "EVANESCENCE 12/4(金)大阪公演が残りわずかとなりました！これを受けて2Fスタンディングの追加販売が決定となりました！ 2Fスタンディングは準備が出来次第販売を開始いたします。 ◼️2Fスタンディング ￥1 […] The post EVANESCENCE 大阪公演残りわずか！2Fスタンディングの追加販売が決定！ first appeared on CREATIVEMAN PRODUCTIONS ."
+    },
+    {
+     "outlet": "激ロック",
+     "title": "約14年ぶりの単独来日ツアー開催中のEVANESCENCE、ゲキクロで公式バンド・マーチ予約受付開始！『The Bitter Truth』デザインなどのバンドTシャツがラインナップ、ご予約は12/15（火）23:59まで！",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQc1VHOHRCaUZTN25BZjFvekNHMzBwdHhQMWYxQi1iRVdfN2xscTlOZ1NDVFJxTFpnMzBJQnlPczlDeHUzbWpBN0I5RXFfamRaSVdjWDhLT2lvTlpaa1ZuVWYwWE5EOHAyaHdLdGEwV3VBRldIUnp6N2dET2VGQQ?oc=5",
+     "published": "2026-12-02T03:00:00+00:00",
+     "summary": "約14年ぶりの単独来日ツアー開催中のEVANESCENCE、ゲキクロで公式バンド・マーチ予約受付開始！『The Bitter Truth』デザインなどのバンドTシャツがラインナップ、ご予約は12/15（火）23:59まで！ 激ロック"
+    },
+    {
+     "outlet": "クリエイティブマン",
+     "title": "EVANESCENCE 東京公演初日の映像が到着！",
+     "link": "https://www.creativeman.co.jp/2026/12/02/109865/",
+     "published": "2026-12-02T02:50:07+00:00",
+     "summary": "バンドが最高に良い状態だと観て分かるほどの完成された楽曲と完璧なパフォーマンスにオーディンエスの熱狂も最高潮に！ 観て、そして聴くほどに味が出るメロディとサウンド！お見逃しなく！ 本日の東京公演２日目当日券販売あり！ T […] The post EVANESCENCE 東京公演初日の映像が到着！ first appeared on CREATIVEMAN PRODUCTIONS ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s59",
+   "label": "Iron Maiden performs powerful Japan shows",
+   "artists": [
+    "Iron Maiden"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Rolling Stone Japan(ローリングストーン ジャパン）",
+    "Yahoo!ニュース"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "Rolling Stone Japan(ローリングストーン ジャパン）",
+    "Yahoo!ニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-02T03:51:47+00:00",
+   "articles": [
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "アイアン・メイデン、半世紀の歴史をアップデートする圧巻の来日公演 (Rolling Stone Japan)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnloMG1DZlpBRTl6bGdnclQ4LV9lSzRKZWNKX1drQXBTVlo3T2lrck9XSDBUUlZQQ1RrVmNUaW00dGJNTWd3cVdpenVWdlFMYTViRGdfZUNzOWxDR0YtMExOdnlVN1BuZHhxbkpQVlI1RmhHOWQzb3JlWWRfTEowRE9XOWtOMDRqT0ZadWlB?oc=5",
+     "published": "2026-12-02T03:51:47+00:00",
+     "summary": "アイアン・メイデン、半世紀の歴史をアップデートする圧巻の来日公演 (Rolling Stone Japan) Yahoo!ニュース"
+    },
+    {
+     "outlet": "Rolling Stone Japan(ローリングストーン ジャパン）",
+     "title": "アイアン・メイデン、半世紀の歴史をアップデートする圧巻の来日公演",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNUS1pNVE4NnhsUDdXSEJoU3FhWjZRLW4wT0ppS085dHd0eUJiXzFDYjhxUU1fVnRMMGF3UWJiVHFQek91SGlJWlFiWjRwcG53bVJycFZPdWVLOGIzTWNFWQ?oc=5",
+     "published": "2026-12-02T03:00:00+00:00",
+     "summary": "アイアン・メイデン、半世紀の歴史をアップデートする圧巻の来日公演 Rolling Stone Japan(ローリングストーン ジャパン）"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s26",
+   "label": "SABLE HILLS announces Japan tour with Fear Loathing",
+   "artists": [
+    "SABLE HILLS",
+    "Fear, and Loathing in Las Vegas"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Billboard JAPAN"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Billboard JAPAN"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-02T19:00:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "SABLE HILLS、ジャパン・ツアー東京公演のゲストにFear, and Loathing in Las Vegas 1月には東南アジア・ツアーも開催",
+     "link": "https://www.billboard-japan.com/d_news/detail/167993",
+     "published": "2026-12-02T19:00:00+09:00",
+     "summary": "SABLE HILLSが、2027年1月に開催するジャパン・ツアーの東京・LIQUIDROOM公演のゲストとして、F…"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s58",
+   "label": "JET announces Japan tour after 9 years",
+   "artists": [
+    "JET"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "山陽新聞"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-02T18:54:23+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "JET、9年ぶり来日ツアー決定 代表曲「Are You Gonna Be My Girl」など名曲満載の特別公演に",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11NWQxOHUyZlkwUzhHdkFzanBYY0x1dUh6RDFPRXFIOXp3emJVVGVpUFp1dzlJckhsMHh2Q3BKS3lGU2Zod3VpQVp3THZkR0x6NWxham42V3g2ajB0UkVjMHdmcllwSERpc1QxOHZFRQ?oc=5",
+     "published": "2026-12-02T18:54:23+00:00",
+     "summary": "JET、9年ぶり来日ツアー決定 代表曲「Are You Gonna Be My Girl」など名曲満載の特別公演に 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s62",
+   "label": "Bruno Mars announces Japan dome tour",
+   "artists": [
+    "Bruno Mars"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "山陽新聞"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-02T16:22:40+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "ブルーノ・マーズ、『THE MUSIC DAY』初歌唱決定 全国6都市12公演ドームツアーも発表【出演アーティスト一覧】",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVmNXQWl0ZmQ0cWVIbWtncW5TQVFhTVd2RTRZX1d2NEt2ck1YZzVXeFRxX2hLTXl2Q2lzUm1vT05MQk9ubnA0UWxhWHJtU2V1enN1TnpWajUwVEZqdkNDckRiVUZ4YlR2MzFtQVgyRFpSbVZMZ1hDeEIzS1F1UzJKeVlUTkI3QkxPd2JoRk53V2VzRkRBMndReG5YeFJtUVNveF9EdE14VW0wQ2dWZGhUWUthclpWWW91NndoWkVxWUg?oc=5",
+     "published": "2026-12-02T16:22:40+00:00",
+     "summary": "ブルーノ・マーズ、『THE MUSIC DAY』初歌唱決定 全国6都市12公演ドームツアーも発表【出演アーティスト一覧】 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s80",
+   "label": "Alan Walker interview on Garou Legend collaboration",
+   "artists": [
+    "Alan Walker"
+   ],
+   "genre": "Dance",
+   "kind": "interview",
+   "talk": 0,
+   "outlets": [
+    "EDM MAXX"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "EDM MAXX"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-02T11:41:52+00:00",
+   "articles": [
+    {
+     "outlet": "EDM MAXX",
+     "title": "Alan Walker来日インタビュー：『餓狼伝説』コラボの裏側と、ゲーム音楽から受けた影響",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1jUGgxWU1nUWowSUJfeFhETnBOc1dnQlhSeVRvNUQ4aS0zdV9ZQzJRU2hwTHJBNlk3QUVMc080TEN0MEo3?oc=5",
+     "published": "2026-12-02T11:41:52+00:00",
+     "summary": "Alan Walker来日インタビュー：『餓狼伝説』コラボの裏側と、ゲーム音楽から受けた影響 EDM MAXX"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s61",
+   "label": "Michael Monroe celebrates Hanoi Rocks in Tokyo",
+   "artists": [
+    "Michael Monroe"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "クリエイティブマン"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "クリエイティブマン"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-02T06:28:23+00:00",
+   "articles": [
+    {
+     "outlet": "クリエイティブマン",
+     "title": "MICHAEL MONROE 東京公演NIGHT ONEの模様が到着！！",
+     "link": "https://www.creativeman.co.jp/2026/12/02/109874/",
+     "published": "2026-12-02T06:28:23+00:00",
+     "summary": "今回のジャパン・ツアー終盤にしてハイライトとなる東京の2公演のうちの初日！ “A CELEBRATION OF HANOI ROCKS”と題したSOLD OUT公演の模様を収めた写真が到着！！ まさかこんな日が訪れるとは […] The post MICHAEL MONROE 東京公演NIGHT ONEの模様が到着！！ first appeared on CREATIVEMAN PRODUCTIONS ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s42",
+   "label": "U2 The Edge reveals unfinished Bob Dylan collaboration",
+   "artists": [
+    "U2",
+    "Bob Dylan"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "NME",
+    "NME Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-02T12:00:34+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "U2のジ・エッジ、1980年代にボブ・ディランと共作した未発表曲があることを明かす",
+     "link": "https://nme-jp.com/news/174894/",
+     "published": "2026-12-02T12:00:34+00:00",
+     "summary": "U2は1980年代にボブ・ディランと制作した未完成の楽曲が「倉庫のどこかに」眠っていることを明かしている。"
+    },
+    {
+     "outlet": "NME",
+     "title": "U2 have an unfinished song with Bob Dylan from the 1980s “in the vault somewhere”",
+     "link": "https://www.nme.com/news/music/u2-have-unfinished-song-with-bob-dylan-1980s-in-the-vault-somewhere-3977489",
+     "published": "2026-12-02T09:36:49+00:00",
+     "summary": "Dylan also has songwriting credits on U2’s ‘Rattle And Hum’ album, and Bono also joined him on stage in Ireland in 1984 to sing ‘Blowin’ In The Wind’ The post U2 have an unfinished song with Bob Dylan from the 1980s “in the vault somewhere”"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s89",
+   "label": "Paul McGuinness made modern Irish music industry",
+   "artists": [
+    "U2"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "The Guardian"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-02T13:00:32+00:00",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "title": "Paul McGuinness didn’t just manage U2’s norm-defying global ascent, he invented the modern Irish music biz",
+     "link": "https://www.theguardian.com/music/2026/dec/02/paul-mcguinness-u2-bono",
+     "published": "2026-12-02T13:00:32+00:00",
+     "summary": "The man who made U2, in Bono’s words, ‘a corporation of five’, set about bringing them to global domination at a point when Ireland’s industry barely registered Paul McGuinness, whose death was announced on Monday, not only masterminded the"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s88",
+   "label": "David Bowie Iggy Pop Berlin children's book",
+   "artists": [
+    "David Bowie",
+    "Iggy Pop"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "The Guardian"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-02T08:00:25+00:00",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "title": "‘I haven’t drawn dogs doing heroin!’ The children’s book inspired by David Bowie and Iggy Pop’s Berlin debauchery",
+     "link": "https://www.theguardian.com/books/2026/dec/02/david-bowie-iggy-pop--berlin-years-walton-ford-dog-song-childrens-book",
+     "published": "2026-12-02T08:00:25+00:00",
+     "summary": "What do you get when you tell the story of Bowie and Iggy’s Berlin years in the style of Beatrix Potter? Perhaps the most beguiling and strangely moving book of the year … ‘There was a kind of magic in their relationship, and I tried to ima"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s86",
+   "label": "Guardian best songs of 2026",
+   "artists": [],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "The Guardian"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-02T06:00:24+00:00",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "title": "The 20 best songs of 2026",
+     "link": "https://www.theguardian.com/music/ng-interactive/2026/dec/02/the-20-best-songs-of-2026",
+     "published": "2026-12-02T06:00:24+00:00",
+     "summary": "In a list voted on by 34 Guardian writers, the Tubs precision-tool an indie-disco classic, Madonna rolls back the years and Olivia Rodrigo crafts a masterclass in new-wave pop *** 20 Continue reading..."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s1",
+   "label": "U2 releases album track-by-track explanation by The Edge",
+   "artists": [
+    "U2"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Billboard JAPAN",
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "Billboard JAPAN",
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-03T09:00:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "U2、ジ・エッジによる最新AL『光の祝祭～カルナバル・デ・ルス』全曲解説が公開",
+     "link": "https://www.billboard-japan.com/d_news/detail/168011",
+     "published": "2026-12-03T09:00:00+09:00",
+     "summary": "U2の最新アルバム『光の祝祭～カルナバル・デ・ルス』のギタリスト、ジ・エッジによる全曲解説が、U2日本公式ホームペー…"
+    },
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "ジ・エッジによるU2の新作『Carnaval De Luz（光の祝祭～カルナバル・デ・ルス）』全曲解説",
+     "link": "https://www.udiscovermusic.jp/columns/a-complete-track-by-track-u2s-new-album-by-the-edge",
+     "published": "2026-12-02T09:00:02+00:00",
+     "summary": "U2の16作目のスタジオ・アルバムにして、9年ぶりの全編新曲『Carnaval De Luz（邦題：光の祝祭～カルナバル・デ・ルス）について、ギタリストのジ・エッジによる全曲楽曲解説を掲載。 The post ジ・エッジによるU2の新作『Carnaval De Luz（光の祝祭～カルナバル・デ・ルス）』全曲解説 appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s3",
+   "label": "Frank Marshall reflects on Beach Boys documentary",
+   "artists": [
+    "The Beach Boys"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-03T00:40:15+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "Frank Marshall Remembers Mike Love: ‘He Wrote About a California the Whole World Wanted to Live In’",
+     "link": "https://variety.com/2026/music/news/mike-love-frank-marshall-appreciation-beach-boys-1236963773/",
+     "published": "2026-12-03T00:40:15+00:00",
+     "summary": "Oscar-nominated producer and music-documentary director Frank Marshall co-directed, along with Thom Zimny, the 2024 documentary “The Beach Boys.” Variety asked Marshall to share his memories from becoming close to Love, who died Saturday at"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s27",
+   "label": "Olivia Dean's breakthrough album The Art of Loving",
+   "artists": [
+    "Olivia Dean"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-02T19:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "Inside the Rise of Olivia Dean’s ‘So Easy (to Fall in Love)’ and ‘Man I Need’: ‘Approach Every Song Like It’s the Most Important Song in the World’",
+     "link": "https://variety.com/2026/music/news/olivia-dean-so-easy-to-fall-in-love-man-i-need-became-hits-1236958305/",
+     "published": "2026-12-02T19:00:00+00:00",
+     "summary": "By the time she began work on her breakthrough sophomore album, “The Art of Loving,” Olivia Dean had already set the stage for her next chapter. Her debut, 2023’s “Messy,” made her a hometown hero in her native England, where the record pea"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s90",
+   "label": "Dengue Dengue Dengue experimental album mix",
+   "artists": [
+    "Dengue Dengue Dengue"
+   ],
+   "genre": "Dance",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Mixmag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-02T17:25:00+00:00",
+   "articles": [
+    {
+     "outlet": "Mixmag",
+     "title": "The Mix 133: DNGDNGDNG",
+     "link": "https://mixmag.net/feature/the-mix-133-dngdngdng-peru-vestigio-album-cumbia-experimental-club",
+     "published": "2026-12-02T17:25:00+00:00",
+     "summary": "Otherwise known as Dengue Dengue Dengue, the Peruvian experimental duo step into more club-focused territory on their debut album under the DNGDNGDNG moniker. They speak about that shift, and the Peruvian mythology, instruments and rhythms "
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s72",
+   "label": "Michael Caine revisits cult music compilation",
+   "artists": [
+    "Michael Caine"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-02T17:13:14+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Fans are revisiting Michael Caine’s cult compilation of chill-out music",
+     "link": "https://www.nme.com/news/film/michael-caine-compilation-album-chill-out-music-cained-3977570",
+     "published": "2026-12-02T17:13:14+00:00",
+     "summary": "The late actor landed a record deal in 2007 after Elton John was impressed by his extensive music knowledge The post Fans are revisiting Michael Caine’s cult compilation of chill-out music appeared first on NME ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s91",
+   "label": "Funk Tribu mix on Recognise 122",
+   "artists": [
+    "Funk Tribu"
+   ],
+   "genre": "Dance",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "DJ Mag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-02T15:30:05+00:00",
+   "articles": [
+    {
+     "outlet": "DJ Mag",
+     "title": "Recognise 122: Funk Tribu",
+     "link": "https://djmag.com/features/recognise-122-funk-tribu",
+     "published": "2026-12-02T15:30:05+00:00",
+     "summary": "From learning to produce in his bedroom to DJing some of dance music's biggest stages, the ascent of Bogotá-born, Berlin-based Funk Tribu has been nothing short of meteoric. Here, alongside a mix demonstrating his retrofuturist techno-tranc"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s50",
+   "label": "Phoebe Bridgers O2 venue criticizes entry delays",
+   "artists": [
+    "Phoebe Bridgers"
+   ],
+   "genre": "Other",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "BBC",
+    "NME"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-12-02T16:08:50+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "The O2 apologises after fans complain of long queues and missing start of Phoebe Bridgers’ phone-free show",
+     "link": "https://www.nme.com/news/music/the-o2-apologises-after-fans-complain-of-long-queues-and-missing-start-of-phoebe-bridgers-phone-free-show-3977561",
+     "published": "2026-12-02T16:08:50+00:00",
+     "summary": "The venue said it was “working to ensure a smoother entry experience” for night two, after some called last night’s admission process a “disgrace” The post The O2 apologises after fans complain of long queues and missing start of Phoebe Bri"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Phoebe Bridgers' fans criticise huge delays to enter London's O2 concert",
+     "link": "https://www.bbc.co.uk/news/articles/ck1ew4vl5n1yo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T13:32:46+00:00",
+     "summary": "The US singer kicked off the UK leg of her tour last week and is due to play a second show at the O2 later."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s31",
+   "label": "U2 announces 2027 world tour dates",
+   "artists": [
+    "U2"
+   ],
+   "genre": "Other",
+   "kind": "tour",
+   "talk": 0,
+   "outlets": [
+    "Consequence",
+    "山陽新聞"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-02T17:14:11+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "U2’s 2027 World Tour: How to Get Tickets",
+     "link": "https://consequence.net/2026/12/u2-2027-the-greatest-show-on-earth-tour-how-to-get-tickets/",
+     "published": "2026-12-02T17:14:11+00:00",
+     "summary": "The band's first world tour in eight years features 53 stadium shows with support from Beck, Wolf Alice, Stephen Wilson Jr., and The War on Drugs. U2’s 2027 World Tour: How to Get Tickets Travis Bland"
+    },
+    {
+     "outlet": "山陽新聞",
+     "title": "世界初の「U2熊手」が酉の市に登場 結成50周年＆新作発売を記念した高さ190センチの特注品",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fanQtWkVpeWxYb0xlbkRpekdFa1RnQl85STVJaTRSTFZLMEZPMFVORWlzOHlvbWt1SnAwZWhfY1AtclhOcGNTak14bmhBZmtuakdLTjZqdTNWZkg0NHo1bVN2ckExQ0habndCQ25rNnRoUQ?oc=5",
+     "published": "2026-12-02T17:03:45+00:00",
+     "summary": "世界初の「U2熊手」が酉の市に登場 結成50周年＆新作発売を記念した高さ190センチの特注品 山陽新聞"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s49",
+   "label": "KATSEYE rank high on Billboard annual charts",
+   "artists": [
+    "KATSEYE"
+   ],
+   "genre": "POP",
+   "kind": "chart",
+   "talk": 0,
+   "outlets": [
+    "K-POP、韓国エンタメニュース、取材レポートならコレポ！",
+    "The Fader"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "K-POP、韓国エンタメニュース、取材レポートならコレポ！"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-02T13:48:29-05:00",
+   "articles": [
+    {
+     "outlet": "The Fader",
+     "title": "KATSEYE’s streams were bigger than ever in 2026",
+     "link": "https://www.thefader.com/2026/12/02/katseye-streams-2026-spotify-global-breakthrough-artist",
+     "published": "2026-12-02T13:48:29-05:00",
+     "summary": "Whether they were four members or six, KATSEYE popped off in 2026 from Brazil to Albania."
+    },
+    {
+     "outlet": "K-POP、韓国エンタメニュース、取材レポートならコレポ！",
+     "title": "KATSEYE、Billboard年間「トップ・アーティスト – デュオ／グループ」で3位にランクイン！全ジャンルのアーティストを対象とした「トップ・アーティスト」でも25位に - K-POP、韓国エンタメニュース、取材レポートならコレポ！",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FY1RxNkp5S3hHSkgtMTVnRm1oVEZoa0xUUXFlWDJLSnIxYnc4TEJYWWRrNlZOb183RUozeUFCb2dmZ3pMUm42dkZQaw?oc=5",
+     "published": "2026-12-02T04:54:05+00:00",
+     "summary": "KATSEYE、Billboard年間「トップ・アーティスト – デュオ／グループ」で3位にランクイン！全ジャンルのアーティストを対象とした「トップ・アーティスト」でも25位に K-POP、韓国エンタメニュース、取材レポートならコレポ！"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s42",
+   "label": "U2 The Edge reveals unfinished Bob Dylan collaboration",
+   "artists": [
+    "U2",
+    "Bob Dylan"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "NME",
+    "NME Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-02T12:00:34+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "U2のジ・エッジ、1980年代にボブ・ディランと共作した未発表曲があることを明かす",
+     "link": "https://nme-jp.com/news/174894/",
+     "published": "2026-12-02T12:00:34+00:00",
+     "summary": "U2は1980年代にボブ・ディランと制作した未完成の楽曲が「倉庫のどこかに」眠っていることを明かしている。"
+    },
+    {
+     "outlet": "NME",
+     "title": "U2 have an unfinished song with Bob Dylan from the 1980s “in the vault somewhere”",
+     "link": "https://www.nme.com/news/music/u2-have-unfinished-song-with-bob-dylan-1980s-in-the-vault-somewhere-3977489",
+     "published": "2026-12-02T09:36:49+00:00",
+     "summary": "Dylan also has songwriting credits on U2’s ‘Rattle And Hum’ album, and Bono also joined him on stage in Ireland in 1984 to sing ‘Blowin’ In The Wind’ The post U2 have an unfinished song with Bob Dylan from the 1980s “in the vault somewhere”"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s1",
+   "label": "U2 releases album track-by-track explanation by The Edge",
+   "artists": [
+    "U2"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Billboard JAPAN",
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "Billboard JAPAN",
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-03T09:00:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "U2、ジ・エッジによる最新AL『光の祝祭～カルナバル・デ・ルス』全曲解説が公開",
+     "link": "https://www.billboard-japan.com/d_news/detail/168011",
+     "published": "2026-12-03T09:00:00+09:00",
+     "summary": "U2の最新アルバム『光の祝祭～カルナバル・デ・ルス』のギタリスト、ジ・エッジによる全曲解説が、U2日本公式ホームペー…"
+    },
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "ジ・エッジによるU2の新作『Carnaval De Luz（光の祝祭～カルナバル・デ・ルス）』全曲解説",
+     "link": "https://www.udiscovermusic.jp/columns/a-complete-track-by-track-u2s-new-album-by-the-edge",
+     "published": "2026-12-02T09:00:02+00:00",
+     "summary": "U2の16作目のスタジオ・アルバムにして、9年ぶりの全編新曲『Carnaval De Luz（邦題：光の祝祭～カルナバル・デ・ルス）について、ギタリストのジ・エッジによる全曲楽曲解説を掲載。 The post ジ・エッジによるU2の新作『Carnaval De Luz（光の祝祭～カルナバル・デ・ルス）』全曲解説 appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s37",
+   "label": "Mariah Carey officially releases Last Night A DJ Saved My Life video",
+   "artists": [
+    "Mariah Carey"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic",
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "uDiscoverMusic",
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-02T15:08:10+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic",
+     "title": "マライア・キャリー「Last Night A DJ Saved My Life」MVが公式初公開。『Glitter』25周年記念",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb25zVm9CU0FybExBWk9KQ2FKcTJJX3pVRlNOZk1pNmZJeS1xOWhrTTVKV2otc3NVWm5kcTJHd2ZiQVNBQThvME1aYUc0YmZncW1JSkZGcUNLeW9TM09zRm14dlV4aWhEejlrczBJX2hUZ3BQaWNqZWRvV1RreVB2cmF1Zy1hbVk3eVdvVlhSbHpDMXJTeHlGakxjdGHSAZwBQVVfeXFMT29uc1ZvQlNBcmxMQVpPSkNhSnEySV96VUZTTmZNaTZmSXktcTloa001SldqLXNzVVpuZHEyR3dmYkFTQUE4bzBNWmFHNGJmZ3FtSUpGRnFDS3lvUzNPc0ZteHZVeGloRHo5a3MwSV9oVGdwUGljamVkb1dUa3lQdnJhdWctYW1ZN3lXb1ZYUmx6QzFyU3h5RmpMY3Rh?oc=5",
+     "published": "2026-12-02T15:08:10+00:00",
+     "summary": "マライア・キャリー「Last Night A DJ Saved My Life」MVが公式初公開。『Glitter』25周年記念 uDiscoverMusic"
+    },
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "マライア・キャリー「Last Night A DJ Saved My Life」MVが公式初公開。『Glitter』25周年記念",
+     "link": "https://www.udiscovermusic.jp/news/mariah-carey-last-night-a-dj-saved-my-life-video-debuts",
+     "published": "2026-12-02T15:03:36+00:00",
+     "summary": "マライア・キャリー「Last Night A DJ Saved My Life」の公式MVが、本人のYouTubeチャンネルで初公開。サナー・ハムリ監督の映像は『Glitter』時代を祝う内容となっている。 The post マライア・キャリー「Last Night A DJ Saved My Life」MVが公式初公開。『Glitter』25周年記念 appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": false
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 6
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 8
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 25
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ayouredm.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 8,
+   "kept": 5
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 70,
+   "kept": 17
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 8
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 29,
+   "kept": 8
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 15
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 5
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 25
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 5
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 4
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 30
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 3
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 30,
+   "kept": 12
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 24,
+   "kept": 17
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 26,
+   "kept": 5
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 34
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 2,
+   "kept": 2
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.creativeman.co.jp/feed/",
+   "fetched": 10,
+   "kept": 5
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 9,
+   "kept": 2
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 29,
+   "kept": 9
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 0
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 62,
+   "kept": 10
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 28,
+   "kept": 21
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 20,
+   "kept": 10
+  }
+ ],
+ "cost": {
+  "usd": 0.3679,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 28153,
+    "output_tokens": 10817
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 19663,
+    "output_tokens": 10348
+   }
+  ]
+ }
+}
