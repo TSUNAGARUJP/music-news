@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-05",
+ "start": "2026-11-29",
+ "intro": "今週はMike LoveやMaceo Parkerら、音楽史に名を残すミュージシャンの訃報が相次ぎました。AIをめぐる議論も大きな話題になりました。",
+ "cost_usd": 0.1986,
+ "news": [
+  {
+   "ref": "11-29:s3",
+   "title_ja": "The Beach Boysの共同創設者Mike Loveが85歳で死去",
+   "summary_ja": "The Beach Boysの共同創設者で、長年リード・シンガーを務めたMike Loveが85歳で亡くなりました。「Good Vibrations」「California Girls」などのヒットで知られ、Al Jardineらが追悼しています。",
+   "point_ja": "11媒体が報じ、AP通信やBBCも伝えました。3日にわたって続報が出た今週最大の話題です。"
+  },
+  {
+   "ref": "12-03:s2",
+   "title_ja": "ファンクの名サックス奏者Maceo Parkerが83歳で死去",
+   "summary_ja": "James BrownやParliamentの時代を象徴するヒット曲で演奏したサックス奏者、Maceo Parkerが83歳で亡くなりました。Princeとも共演し、ファンクの巨人として知られています。",
+   "point_ja": "10媒体が報じ、CNNやThe Guardianも伝えました。翌日も追悼記事が続きました。"
+  },
+  {
+   "ref": "12-03:s13",
+   "title_ja": "Taylor Swift、AIから音楽を守る姿勢を語る",
+   "summary_ja": "Taylor SwiftがThe Hollywood Reporterのカバー・インタビューで、AIについて「音楽を守るためなら何でもする」と語りました。アーティストを守る仕組みが今も必要だと訴えています。",
+   "point_ja": "関連動画は8,651,271回再生され、複数の媒体が2日にわたって報じました。"
+  }
+ ],
+ "dj": [
+  {
+   "ref": "12-04:s40",
+   "title_ja": "Justice、『GTA VI』のスコアから新曲を公開しパリでイベントも",
+   "summary_ja": "Justiceが、ゲーム『GTA VI』用に手がけた3時間のスコアから「Ambulance Ride」「Speedboat Sunset」を公開しました。スコアは12月11日に発売予定で、パリでは特別クラブ・イベントも開催されます。",
+   "dj_point_ja": "ゲーム音楽とクラブが結びつく動きです。話題作の関連曲として、選曲の候補にチェックしておきましょう。"
+  },
+  {
+   "ref": "12-03:s69",
+   "title_ja": "James Hype、1000曲をかけるDJセットを配信へ",
+   "summary_ja": "James Hypeが、1000曲を使う大がかりなDJセット「Project 1000」を12月に行うと発表しました。セットはライブ配信される予定と報じられています。",
+   "dj_point_ja": "1000曲をどうつなぐのか、選曲や展開の作り方を学ぶ教材として配信を見る価値があります。"
+  }
+ ]
+}
