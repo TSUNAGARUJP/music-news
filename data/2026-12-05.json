@@ -1,0 +1,2879 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T11:01:22.039137+00:00",
+ "article_count": 335,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "Drake対Kendrickの控訴審、Billie Holidayらへの恩赦など、法廷や政治が絡む話題が目立つ一日。YouTubeによるAI音楽の収益化停止という業界の大きな変化に加え、JennieやAlenoiseなど国境を越えてヒットが生まれる話題も日本の視聴者向けに語りやすい。",
+  "top": [
+   {
+    "id": "s17",
+    "title_ja": "Drake対Kendrick「Not Like Us」名誉毀損訴訟、控訴審で攻防",
+    "genre": "Hip-Hop",
+    "summary_ja": "Drakeが「Not Like Us」をめぐってUMGを相手に起こした名誉毀損訴訟の控訴審が進んでいる。Drake側の弁護士は、同曲が一線を越えたと主張したとAP通信が報じた。一方で、判事が名誉毀損の主張に疑問を示し、双方に厳しい質問をしたとも報じられている。",
+    "why_ja": "AP通信を含む5媒体が報道した。ディス曲の表現が法的にどこまで許されるかという、ヒップホップ全体に関わる論点が問われている。",
+    "debate_ja": "ディス曲を名誉毀損で訴えるのはアリ？ナシ？",
+    "line_point": "Drakeの「Not Like Us」訴訟が控訴審へ。判事は双方に厳しい質問をしたとAPなど5媒体が報道。",
+    "reels": [
+     {
+      "hook": "ディス曲で訴えるのって正直アリ？",
+      "angle": "控訴審の事実を説明→ディス曲は表現か名誉毀損かという論点→自分の見解→コメントで賛否を募る"
+     },
+     {
+      "hook": "ビーフが法廷に持ち込まれた理由",
+      "angle": "曲の発表から訴訟、控訴審までの流れを整理し、判事が双方に何を問うたかを報道をもとに解説する"
+     }
+    ]
+   },
+   {
+    "id": "s19",
+    "title_ja": "YouTube、AI生成音楽の収益化を停止し偽声検出ツールを導入",
+    "genre": "POP",
+    "summary_ja": "YouTubeが、完全にAIで生成された楽曲を、サブスク収益の分配やアルゴリズムによるおすすめの対象から外すと報じられている。あわせて、声のディープフェイクを検出する仕組みも導入するという。同じ時期に、配信代行大手のDistroKidは、UMGによるAI関連の訴訟について却下を求めている。",
+    "why_ja": "Billboard、Variety、Consequenceの3媒体が報道した。大手プラットフォームがAI音楽の扱いにルールを設けた、業界の仕組みの変化にあたる。",
+    "debate_ja": "AIで作った曲は収益化NG、あなたは賛成派？反対派？",
+    "line_point": "YouTubeが完全AI生成の音楽を収益分配とおすすめから除外へ。声の偽物を検出する仕組みも導入と報道。",
+    "reels": [
+     {
+      "hook": "AIで作った曲は稼いじゃダメ？",
+      "angle": "YouTubeの新ルールを説明→完全AI曲と人の作品をどう線引きするかという論点→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "偽物の歌声、見抜ける時代へ？",
+      "angle": "声のディープフェイク検出を軸に、Lil WayneのAI動画騒動など最近のAI関連の話題と並べて業界の流れを解説する"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title_ja": "Billie Holiday、1947年の薬物有罪判決に死後の恩赦",
+    "genre": "Other",
+    "summary_ja": "米司法省は、Billie Holidayの1947年のフィラデルフィアでの連邦薬物事件について、トランプ大統領が死後の恩赦を与えたことを明らかにした。同じタイミングで、ラッパーのAnuel AAも恩赦を受けたと報じられている。",
+    "why_ja": "AP通信やBBCに加え、BillboardやRolling Stoneなど計6媒体が報道した。音楽ファン以外にも届く大きな話題になっている。",
+    "debate_ja": "亡くなった人への恩赦、どんな意味があると思う？",
+    "line_point": "Billie Holidayに1947年の薬物事件で死後の恩赦。AP・BBCなど6媒体が報道。",
+    "reels": [
+     {
+      "hook": "死後の恩赦、意味あると思う？",
+      "angle": "事実を説明→名誉回復と捉える見方と、政治的な判断に注目する見方を並べる→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "約80年前の判決がいま動いた",
+      "angle": "Billie Holidayを知らない世代に向けて、1947年の事件から今回の恩赦までの経緯を報道をもとに整理する"
+     }
+    ]
+   },
+   {
+    "id": "s92",
+    "title_ja": "Jennie、Tame Impala「Dracula」に第二の人生をもたらす",
+    "genre": "POP",
+    "summary_ja": "2025年9月にTame Impalaのアルバムからの3枚目のシングルとして発表された「Dracula」が、BLACKPINKのJennieをきっかけに新たな注目を集めているとVarietyが報じた。関連して、「VOGUE (feat. Tame Impala & FKA Twigs)」がYouTube音楽チャートで米国17位に入っている。",
+    "why_ja": "「VOGUE (feat. Tame Impala & FKA Twigs)」は公開から30時間で約34万回再生され、YouTube米チャートで17位に入った。",
+    "debate_ja": "K-POPスターが関わると曲が再ヒットするのはなぜ？",
+    "line_point": "JennieがTame Impala「Dracula」に再ブームをもたらしたとVariety。関連曲はYouTube米17位。",
+    "reels": [
+     {
+      "hook": "曲のヒットって誰が決めるの？",
+      "angle": "「Dracula」が再び注目された事実→別のアーティストの力で曲がよみがえる現象をどう見るか→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "「Dracula」が二度ヒットした理由",
+      "angle": "発表時期と再注目の流れ、30時間で約34万回再生という数字を読み解き、GTA VIで再ブームの曲など似た事例と比べる"
+     }
+    ]
+   },
+   {
+    "id": "s35",
+    "title_ja": "Alenoise、J-Popとラテン音楽をつなぐ東京在住プロデューサー",
+    "genre": "POP",
+    "summary_ja": "東京を拠点にするコロンビア出身のプロデューサー兼ソングライター、AlenoiseがBillboardの企画「Unbound Japan」に登場した。幾田りらとPablo Alboránの組み合わせを仕掛けた人物として、日本の音楽が「アニメの先」へ行く方法を語った。",
+    "why_ja": "BillboardとBillboard JAPANの両方が報道した。日本人アーティストと海外アーティストをつなぐ話題で、日本の視聴者にとって身近。",
+    "debate_ja": "日本の音楽が世界に届くには、アニメ以外に何が必要？",
+    "line_point": "幾田りら×Pablo Alboránを仕掛けたAlenoiseが、J-Popとラテン音楽の橋渡しを語る。",
+    "reels": [
+     {
+      "hook": "J-Popの海外進出、アニメ頼みでいい？",
+      "angle": "Alenoiseのインタビュー内容を説明→アニメ以外で日本の音楽が海外に届く道はあるかという論点→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "幾田りら×ラテン、意外な組み合わせの裏側",
+      "angle": "コロンビア出身で東京在住という経歴に注目し、日本とラテン音楽をつなぐ仕掛け人の視点を背景から解説する"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [
+    {
+     "id": "s93",
+     "title_ja": "AdriatiqueのAdrian Shala、命に関わる緊急事態から回復",
+     "note": "病院から投稿し、命のはかなさと医師への感謝をファンに伝えた。"
+    },
+    {
+     "id": "s1",
+     "title_ja": "Malibu、Oklou出演の短編フィルムを公開",
+     "note": "MalibuがOklou出演の新作短編フィルムを公開したとRAが報道。"
+    }
+   ],
+   "POP": [
+    {
+     "id": "s11",
+     "title_ja": "Carly Rae Jepsen、GTA VIで話題の場面を自らプレイ",
+     "note": "GTA VIで再ブームの「Run Away With Me」、Hot 100入りの可能性も。"
+    },
+    {
+     "id": "s109",
+     "title_ja": "Spotifyの音楽の双子、実際に会いたいユーザーも",
+     "note": "遠く離れた音楽の双子に、現実で会いたがる人がいるとAP通信が報道。"
+    }
+   ],
+   "Hip-Hop": [
+    {
+     "id": "s9",
+     "title_ja": "Anuel AA、トランプ大統領から銃所持罪で恩赦",
+     "note": "30か月の服役につながった銃所持の有罪判決が恩赦の対象に。"
+    },
+    {
+     "id": "s29",
+     "title_ja": "Rihanna、産後の体をありのまま受け入れようと呼びかけ",
+     "note": "Closerの取材で、自身の経験から産後の体を受け入れることを語った。"
+    }
+   ],
+   "Other": [
+    {
+     "id": "s91",
+     "title_ja": "Cliff Richard、全英1位アルバムの最年長男性に",
+     "note": "48作目『Only Number Ones』で記録を達成。長いキャリアが生んだ記録の豆知識。"
+    },
+    {
+     "id": "s25",
+     "title_ja": "Malcolm Todd「Earrings」、2年越しで世界的ヒット",
+     "note": "2024年のミックステープ収録曲が、2年後にヒットした理由を探る裏話。"
+    },
+    {
+     "id": "s37",
+     "title_ja": "Noel Gallagher直筆のOasis歌詞メモが販売へ",
+     "note": "「Don't Look Back In Anger」などの直筆歌詞が最高1万8500ポンドで販売。"
+    }
+   ]
+  },
+  "japan_tours": [
+   {
+    "id": "s71",
+    "title_ja": "Swim Deep、2027年3月に13年ぶりの来日公演決定",
+    "note": "3/23東京・新代田FEVER、3/24大阪・心斎橋Pangea。"
+   },
+   {
+    "id": "s34",
+    "title_ja": "Evanescence、来日公演をWOWOWで独占放送・配信へ",
+    "note": "14年ぶりの単独来日公演をWOWOWで放送・配信。大阪公演は当日券の案内あり。"
+   },
+   {
+    "id": "s77",
+    "title_ja": "Pete Losin Trio、2027年3月に来日公演決定",
+    "note": "Bill Brufordが参加するトリオ。"
+   },
+   {
+    "id": "s108",
+    "title_ja": "Chi Chanuok、日本公演の完全版を放送へ",
+    "note": "尾崎豊やback numberをカバーした日本公演を、独占インタビュー付きで放送。"
+   },
+   {
+    "id": "s8",
+    "title_ja": "Diana Krall、来日ツアー初日のライブレポート到着",
+    "note": "ウドー音楽事務所がツアー初日のレポートを公開。"
+   },
+   {
+    "id": "s3",
+    "title_ja": "YES、延期の来日公演が2027年5〜6月に振替",
+    "note": "今年9月に予定されていた来日公演の振替日程が決定。"
+   },
+   {
+    "id": "s4",
+    "title_ja": "Wendy Wander、新作を携えた来日ツアーを完走",
+    "note": "新作『The House Of』のツアー。渋谷公演では即興のアンコールがあったと報道。"
+   },
+   {
+    "id": "s98",
+    "title_ja": "MAIDEN UNITED、Dennis Stratton参加で初来日",
+    "note": "BURRN! ONLINEが報道。"
+   },
+   {
+    "id": "s72",
+    "title_ja": "UNB、日本ファンミーティングの開催決定",
+    "note": "『UNB JAPAN FAN MEETING - Reunion Episode 0 -』。最速プレイガイド先行を受付中。"
+   }
+  ],
+  "tour_candidates": 15
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s2",
+   "label": "ビリー・ホリデイ、1947年の薬物所持罪で恩赦",
+   "artists": [
+    "ビリー・ホリデイ"
+   ],
+   "genre": "Other",
+   "kind": "legal",
+   "talk": 1,
+   "outlets": [
+    "AP通信",
+    "AllHipHop",
+    "BBC",
+    "Billboard",
+    "Rolling Stone",
+    "Variety"
+   ],
+   "n_outlets": 6,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "AP通信",
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 6,
+   "score": 8,
+   "latest": "2026-12-05T09:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Billie Holiday Gets Posthumous Pardon For 1947 Drug Conviction",
+     "link": "https://allhiphop.com/news/billie-holiday-gets-posthumous-pardon-for-1947-drug-conviction/",
+     "published": "2026-12-05T09:00:00+00:00",
+     "summary": "Billie Holiday's 1947 Philadelphia drug case is the subject of a presidential pardon newly disclosed by the Justice Department."
+    },
+    {
+     "outlet": "AP通信",
+     "title": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSlZlZlBEREtaa2tua0h6QzFDYndZcVVVcHl3NThMLU9wSlZobHZEZ0NKSWp4ZkFSVk5mMlNWanVhOGNndlFYel9SbFBCT084MlJjTktVamVRbUdYbFY3YWpzR1BaREdFcklfWDM5bklGZllneWVIVmdJcnpIRXBhblh4THhwS1RBV0dQS3N5ZXBQQQ?oc=5",
+     "published": "2026-12-05T02:33:00+00:00",
+     "summary": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction AP News"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
+     "link": "https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361/",
+     "published": "2026-12-05T01:19:47+00:00",
+     "summary": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday, whose legal name was Eleanora Fagan, was added to the J"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Billie Holiday and Anuel AA Pardoned by President Trump",
+     "link": "https://www.billboard.com/pro/billie-holiday-anuel-aa-pardoned-president-donald-trump/",
+     "published": "2026-12-05T00:20:40+00:00",
+     "summary": "The two artists were included on a list of more than 60 clemency grants issued by the president this week."
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Trump Posthumously Pardons Billie Holiday for Drug Conviction Nearly 70 Years After Singer’s Death",
+     "link": "https://www.rollingstone.com/music/music-news/trump-pardons-billie-holiday-posthumously-1235670412/",
+     "published": "2026-12-04T23:33:51+00:00",
+     "summary": "Holiday was performing in Philadelphia in 1947 when federal authorities burst through her hotel room in a raid"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Trump posthumously pardons jazz legend Billie Holiday",
+     "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T21:55:57+00:00",
+     "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s17",
+   "label": "Drake vs Kendrick Lamar、「Not Like Us」訴訟で控訴審進行中",
+   "artists": [
+    "Drake",
+    "Kendrick Lamar"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "AP通信",
+    "Complex",
+    "HotNewHipHop",
+    "Rolling Stone",
+    "XXL"
+   ],
+   "n_outlets": 5,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "AP通信"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 5,
+   "score": 6,
+   "latest": "2026-12-04T20:59:00+00:00",
+   "articles": [
+    {
+     "outlet": "AP通信",
+     "title": "Drake’s lawyer argues Kendrick Lamar’s ‘Not Like Us’ crossed a line",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdC1wRXpaWEFVNXkyeGsxVDBLNmVFRDl5Y3hZWHRwQzk3b2xya2dkdVBfZUFFc0ktc2tybnpSWks5b1lpVHRvbmp3cjJ4S3RIOFFJVk9jNEJpQThvN19FSFFsSjgwUEVFb3ZEd1E5M2hOOHJpYWZtTFhRZWNoYzlVSGtvamprQzFuWWhXNk9kZFVYRHJuZkhZ?oc=5",
+     "published": "2026-12-04T20:59:00+00:00",
+     "summary": "Drake’s lawyer argues Kendrick Lamar’s ‘Not Like Us’ crossed a line AP News"
+    },
+    {
+     "outlet": "XXL",
+     "title": "Drake's 'Not Like Us' Lawsuit Judge Challenges Defamation Claim",
+     "link": "https://www.xxlmag.com/drake-not-like-us-defamation-lawsuit-pushback/",
+     "published": "2026-12-04T20:57:15+00:00",
+     "summary": "Drake battle over Kendrick Lamar's \"Not Like Us\" continues. Continue reading…"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Judges Scrutinize Both Sides In Drake’s UMG & “Not Like Us” Appeal During Hearing",
+     "link": "https://www.hotnewhiphop.com/1017710-judge-drake-umg-kendrick-lamar-appeal-hearing",
+     "published": "2026-12-04T17:45:17+00:00",
+     "summary": "Lawyers for Drake and UMG responded to the \"Not Like Us\" lawsuit appeal during a court hearing on Friday, December 4. The post Judges Scrutinize Both Sides In Drake’s UMG & “Not Like Us” Appeal During Hearing appeared first on HotNewHipHop "
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Drake’s Bid to Revive ‘Not Like Us’ Defamation Suit Faces Tough Questions From Appeals Judge",
+     "link": "https://www.rollingstone.com/music/music-news/drake-kendrick-lamar-umg-not-like-us-defamation-appeal-1235670106/",
+     "published": "2026-12-04T17:11:59+00:00",
+     "summary": "“It would be crazy to just look at this song alone and not look at what preceded it,\" an appellate judge said during oral arguments on Friday"
+    },
+    {
+     "outlet": "Complex",
+     "title": "Drake Lawyer Says \"Not Like Us\" 'Myopically Focused' on Painting Him as Pedophile in Appeal Hearing",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNjdjTi14TW5VaTY0MGVUX1RpR1F3Ti1iSFJCNVZ1WkVTVUF6NUtZengzdGlVdTNPd2tEeFFscVl2aDRyUllXeVRFNHI2SURGN2V5NVN3M3U0RVBuYmNwREZXdmZhLWNzR3NHdkhlOWJTeFp3R3JCTUpScTVBbTlCR2RYcG01NGRGdGh2SktMcV9WNXl3b2Zj?oc=5",
+     "published": "2026-12-04T16:54:11+00:00",
+     "summary": "Drake Lawyer Says \"Not Like Us\" 'Myopically Focused' on Painting Him as Pedophile in Appeal Hearing Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s14",
+   "label": "Tupac Tapes、ヒップホップ関係者から議論を呼ぶ",
+   "artists": [
+    "Tupac",
+    "Biggie",
+    "Diddy"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "Billboard",
+    "HotNewHipHop",
+    "Vibe",
+    "XXL"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 4,
+   "score": 4,
+   "latest": "2026-12-05T01:06:45+00:00",
+   "articles": [
+    {
+     "outlet": "XXL",
+     "title": "Suge Claims Tupac Tapes Would've Led to Biggie, Diddy Peace Talk",
+     "link": "https://www.xxlmag.com/suge-knight-biggie-diddy-peace-talk-tupac-tapes/",
+     "published": "2026-12-05T01:06:45+00:00",
+     "summary": "What if? Continue reading…"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Suge Knight Says ‘Hip-Hop Would’ve Been Better as a Whole’ If ‘Tupac Tapes’ Aired in 1996: ‘It Would’ve Forced Us to Sit Down as Men’",
+     "link": "https://www.billboard.com/music/rb-hip-hop/suge-knight-tupac-tapes-angie-martinez-diddy-biggie-1236396124/",
+     "published": "2026-12-05T01:06:25+00:00",
+     "summary": "The former Death Row boss claims he would've been open to meeting with Diddy and Biggie."
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Suge Knight Would’ve Met With Biggie & Diddy If Tupac Tapes Had Come Out In 1996",
+     "link": "https://www.hotnewhiphop.com/1017733-suge-knight-met-biggie-diddy-if-tupac-tapes-came-out",
+     "published": "2026-12-04T23:00:00+00:00",
+     "summary": "Suge Knight reacted to \"The Tupac Tapes with Angie Martinez\" from behind bars on a \"TMZ Live\" segment with Big Boy. The post Suge Knight Would’ve Met With Biggie & Diddy If Tupac Tapes Had Come Out In 1996 appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "E.D.I. Mean & Erica Ford Reflect On Tupac & Angie Martinez Interview Fallout",
+     "link": "https://www.hotnewhiphop.com/1017730-edi-mean-erica-ford-tupac-angie-martinez-interview-fallout",
+     "published": "2026-12-04T22:00:00+00:00",
+     "summary": "Both E.D.I. Mean and Erica Ford participated in \"The Tupac Tapes with Angie Martinez,\" yet Mean said he still opposes the interview's release. The post E.D.I. Mean & Erica Ford Reflect On Tupac & Angie Martinez Interview Fallout appeared fi"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Mase Believes Tupac & Biggie’s Story Is Much “Darker” Than People Think",
+     "link": "https://www.hotnewhiphop.com/1017722-mase-tupac-biggie-story-darker",
+     "published": "2026-12-04T20:01:58+00:00",
+     "summary": "Mase and Cam'ron had previously walked off their \"It Is What It Is\" show after getting a question about \"The Tupac Tapes with Angie Martinez.\" The post Mase Believes Tupac & Biggie’s Story Is Much “Darker” Than People Think appeared first o"
+    },
+    {
+     "outlet": "Vibe",
+     "title": "11 More Things We Learned From Angie Martinez’s Full ‘Tupac Tapes ‘Interview",
+     "link": "https://www.vibe.com/lists/full-tupac-tapes-with-angie-martinez-things-we-learned/",
+     "published": "2026-12-04T12:00:00+00:00",
+     "summary": "Pac gets candid on his incarceration, coastal beefs, marital affairs, and his mission to restore order in hip-hop"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s19",
+   "label": "YouTube、AI生成音楽の収益化廃止と偽声検出ツール導入",
+   "artists": [],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 2,
+   "outlets": [
+    "Billboard",
+    "Consequence",
+    "Variety"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2026-12-05T02:49:39+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "YouTube Demonetizes AI-Generated Music",
+     "link": "https://consequence.net/2026/12/youtube-demonetizes-ai-generated-music/",
+     "published": "2026-12-05T02:49:39+00:00",
+     "summary": "YouTube Music is cracking down on AI-generated music, excluding fully AI-generated tracks from subscription payouts and algorithmic recommendations. YouTube Demonetizes AI-Generated Music Alex Young"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
+     "link": "https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/",
+     "published": "2026-12-04T23:57:15+00:00",
+     "summary": "The world's largest DIY music distributor is asking to dismiss the case as legally baseless."
+    },
+    {
+     "outlet": "Billboard",
+     "title": "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
+     "link": "https://www.billboard.com/pro/youtube-demonetizes-ai-music-track-ai-deepfakes/",
+     "published": "2026-12-04T23:47:09+00:00",
+     "summary": "In a new interview, YouTube's Waleed Diab explains the company's new push to regulate harmful uses of AI on its platform."
+    },
+    {
+     "outlet": "Variety",
+     "title": "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
+     "link": "https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/",
+     "published": "2026-12-04T21:43:11+00:00",
+     "summary": "YouTube plans to demonetize AI-generated music across much of its platform, Variety has learned, dealing a blow to a wave of AI-powered tracks as record labels and platforms seek to curb the risk of revenue loss from the rise of “slop” tune"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s26",
+   "label": "Damon Albarn、『Artificial』サウンドトラック2曲発表",
+   "artists": [
+    "Damon Albarn"
+   ],
+   "genre": "Other",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Consequence",
+    "NME",
+    "NME Japan",
+    "Pitchfork",
+    "Rolling Stone"
+   ],
+   "n_outlets": 5,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 4,
+   "score": 5,
+   "latest": "2026-12-04T18:52:21+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Damon Albarn Previews ‘Artificial’ Soundtrack With Two New Songs",
+     "link": "https://www.rollingstone.com/music/music-news/damon-albarn-artificial-soundtrack-hear-two-new-songs-1235670128/",
+     "published": "2026-12-04T18:52:21+00:00",
+     "summary": "Musician’s original songs and score features in the Luca Guadagnino-directed film, which arrives in theaters worldwide on Jan. 8"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Damon Albarn Shares Two Songs From the Artificial Soundtrack",
+     "link": "https://pitchfork.com/story/damon-albarn-shares-two-songs-from-the-artificial-soundtrack/",
+     "published": "2026-12-04T17:23:52+00:00",
+     "summary": "The full project for Luca Guadagnino’s next film is out in January"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Damon Albarn Reveals “The Saddest Song” and “Panphallic” From Artificial Soundtrack: Stream",
+     "link": "https://consequence.net/2026/12/damon-albarn-artifical-soundtrack-new-songs-the-saddest-song-panphallic-stream/",
+     "published": "2026-12-04T15:43:55+00:00",
+     "summary": "Albarn composed both the original score and 11 new vocal songs for the film, which will be released in theaters everywhere on January 8th. Damon Albarn Reveals “The Saddest Song” and “Panphallic” From Artificial Soundtrack: Stream Paolo Rag"
+    },
+    {
+     "outlet": "NME",
+     "title": "Damon Albarn shares “unorthodox” new tracks ‘The Saddest Song’ and ‘Panphallic’ from “soaringly beautiful” ‘Artificial’ soundtrack",
+     "link": "https://www.nme.com/news/music/damon-albarn-shares-unorthodox-new-tracks-the-saddest-song-and-panphallic-from-soaringly-beautiful-artificial-soundtrack-3977776",
+     "published": "2026-12-04T12:56:04+00:00",
+     "summary": "The film will mark the first time that Albarn has worked with director Luca Guadagnino The post Damon Albarn shares “unorthodox” new tracks ‘The Saddest Song’ and ‘Panphallic’ from “soaringly beautiful” ‘Artificial’ soundtrack appeared firs"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "デーモン・アルバーン、ルカ・グァダニーノ監督作に提供した2曲の新曲が公開",
+     "link": "https://nme-jp.com/news/175009/",
+     "published": "2026-12-04T10:00:18+00:00",
+     "summary": "デーモン・アルバーンはルカ・グァダニーノ監督作『アーティフィシャル（原題）』に2曲の新曲“The Saddest Song”と“Panphallic”が公開されている。"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s54",
+   "label": "Slayyyter、グラミー4ノミネートで『wor$t man in america』リリース",
+   "artists": [
+    "Slayyyter"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 1,
+   "outlets": [
+    "Consequence",
+    "EDM.com",
+    "The Fader"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2026-12-04T14:51:42+00:00",
+   "articles": [
+    {
+     "outlet": "EDM.com",
+     "title": "Slayyyter Rewrites Her Own Story in New Album, ‘wor$t man in america’",
+     "link": "https://edm.com/music-releases/slayyyter-new-album-wort-man-in-america/",
+     "published": "2026-12-04T14:51:42+00:00",
+     "summary": "Fresh from four Grammy nominations, the Y2K pop provocateur has followed March's breakthrough album, 'WOR$T GIRL IN AMERICA,' with a scintillating sequel. The post Slayyyter Rewrites Her Own Story in New Album, ‘wor$t man in america’ appear"
+    },
+    {
+     "outlet": "The Fader",
+     "title": "Slayyyter was always a superstar, but now the world sees it",
+     "link": "https://www.thefader.com/2026/12/04/slayyyter-worst-man-in-america-superstar-essay",
+     "published": "2026-12-04T14:29:33-05:00",
+     "summary": "Been here since “Candy.”"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Slayyyter Relases New Album wor$t man in america: Stream",
+     "link": "https://consequence.net/2026/12/slayyyter-new-album-worst-man-in-america/",
+     "published": "2026-12-04T05:00:09+00:00",
+     "summary": "The nine-track album sets the stage for her \"wor$t man in the world\" arena tour in 2027. Slayyyter Relases New Album wor$t man in america: Stream Karan Singh"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s28",
+   "label": "DistroKid、Universal Music Groupの著作権訴訟の却下を求める",
+   "artists": [],
+   "genre": "POP",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-04T18:15:59+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "DistroKid Seeks Dismissal of Universal Music Copyright Lawsuit, Accusing It of Trying to Kill Rival With ‘Superior Value’",
+     "link": "https://variety.com/2026/music/news/distrokid-seeks-dismissal-universal-music-group-ai-lawsuit-1236965866/",
+     "published": "2026-12-04T18:15:59+00:00",
+     "summary": "DistroKid claimed Universal Music Group is trying to use a lawsuit to hurt a competitor in a bid to dismiss the music label’s lawsuit against the independent distributor, arguing UMG is trying to “hobble” the distributor’s “superior value p"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s9",
+   "label": "Anuel AA、トランプ大統領から銃所持罪で恩赦",
+   "artists": [
+    "Anuel AA"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop",
+    "Rolling Stone"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-05T02:01:19+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months",
+     "link": "https://www.rollingstone.com/music/music-news/trump-pardons-anuel-aa-gun-possession-charge-1235670431/",
+     "published": "2026-12-05T02:01:19+00:00",
+     "summary": "The Puerto Rican artist previously appeared at a rally for Trump and supported his run for a second term"
+    },
+    {
+     "outlet": "AllHipHop",
+     "title": "Anuel AA Gets Trump Pardon For Federal Gun Conviction",
+     "link": "https://allhiphop.com/news/anuel-aa-gets-trump-pardon-for-federal-gun-conviction/",
+     "published": "2026-12-05T01:11:13+00:00",
+     "summary": "Anuel AA receives clemency in the Puerto Rico case that carried a 30-month prison sentence before his debut album."
+    }
+   ],
+   "chart": [
+    {
+     "id": "j9zK2cWrDKE",
+     "title": "Anuel AA ft Cosculluela, Chris Jedi | LOS DIABLOS ( Visualizer ) | R.H.L.M 2",
+     "channel": "Anuel AA",
+     "published": "2026-11-27T00:01:09Z",
+     "hours_since": 203,
+     "views": 13706213,
+     "url": "https://www.youtube.com/watch?v=j9zK2cWrDKE",
+     "region": "US",
+     "rank": 1
+    }
+   ],
+   "video": {
+    "id": "j9zK2cWrDKE",
+    "title": "Anuel AA ft Cosculluela, Chris Jedi | LOS DIABLOS ( Visualizer ) | R.H.L.M 2",
+    "channel": "Anuel AA",
+    "published": "2026-11-27T00:01:09Z",
+    "hours_since": 203,
+    "views": 13706213,
+    "url": "https://www.youtube.com/watch?v=j9zK2cWrDKE",
+    "region": "US",
+    "rank": 1
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s35",
+   "label": "Alenoise、J-Popとラテン音楽をブリッジするプロデューサーに聞く",
+   "artists": [
+    "Alenoise"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Billboard",
+    "Billboard JAPAN"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "Billboard JAPAN"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-05T01:56:47+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview",
+     "link": "https://www.billboard.com/music/music-news/alenoise-interview-bridging-j-pop-latin-music-unbound-japan-1236396171/",
+     "published": "2026-12-05T01:56:47+00:00",
+     "summary": "This installment of Unbound Japan features Alenoise, a Colombian producer and songwriter based in Tokyo."
+    },
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "＜Unbound Japan vol.5＞Alenoise 幾田りら×パブロ・アルボランの仕掛け人が語る、日本の音楽が「アニメの先」へ行く方法",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqdm1lSVA0dV9wWDY1ZTRhU01FNkdiSU1yZGdOS01nZEJDWFUwM0E1d0VONjBkS3NfU0xOTXV0eUhaQmpURjlFQnluRXI1VUI2SXh4Z0VCdFFOeDAyZ21OOQ?oc=5",
+     "published": "2026-12-04T09:08:51+00:00",
+     "summary": "＜Unbound Japan vol.5＞Alenoise 幾田りら×パブロ・アルボランの仕掛け人が語る、日本の音楽が「アニメの先」へ行く方法 Billboard JAPAN"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s109",
+   "label": "Spotify、音楽双子機能で遠方のユーザーが実生活で出会うことを望む",
+   "artists": [],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "AP通信"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "AP通信"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-04T17:05:00+00:00",
+   "articles": [
+    {
+     "outlet": "AP通信",
+     "title": "Spotify found your faraway musical twin. Users want to find them in real life",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbks3WDZza0FDcGVlb2cxY2hjbzJla2pkUG9CSzJxdGZXUzUyeUVpWDJrUTVhTlZYelRic2FsOXpGOC05clR4Z3FOQmtEN0U3U0F4VmpLQVg3LWt4RVNzNmJlekJJV3Vxc1ZMaEVHX2M0aDh5V0NXRWNjMDNVanczMFFuOVZwWWgtZXdqcjVsdDlDRzJfdEZV?oc=5",
+     "published": "2026-12-04T17:05:00+00:00",
+     "summary": "Spotify found your faraway musical twin. Users want to find them in real life AP News"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s87",
+   "label": "Fred again..＆Brian Eno、パレスチナ支援のためのライブセッション公開",
+   "artists": [
+    "Fred again..",
+    "Brian Eno"
+   ],
+   "genre": "POP",
+   "kind": "collab",
+   "talk": 1,
+   "outlets": [
+    "NME Japan",
+    "The Fader",
+    "indienative"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "NME Japan",
+    "indienative"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-04T15:21:35-05:00",
+   "articles": [
+    {
+     "outlet": "The Fader",
+     "title": "Watch Fred again.. go back-to-back with his India tour openers",
+     "link": "https://www.thefader.com/2026/12/04/watch-fred-again-go-back-to-back-with-his-india-tour-openers",
+     "published": "2026-12-04T15:21:35-05:00",
+     "summary": "BAALTI, Kampai, KHXDEEJ, Lush Lata, Parimal Shais, and Rasa all take turns on the decks."
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "ブライアン・イーノ＆フレッド・アゲイン、トゥギャザー・フォー・パレスチナのためにライヴ映像を公開",
+     "link": "https://nme-jp.com/news/175004/",
+     "published": "2026-12-04T09:00:20+00:00",
+     "summary": "ブライアン・イーノとフレッド・アゲインは「トゥギャザー・フォー・パレスチナ」のためにコラボレーション・ライヴ映像が公開されている。"
+    },
+    {
+     "outlet": "indienative",
+     "title": "Fred again.. と Brian Eno、パレスチナ支援のための約1時間に及ぶライブセッションを公開！",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWMUhwT3NSYXpKV0dtb0lpa1M2NGZXLXVEeGtheGY3SHJMcGh2TVI4LWV6UENndkxMTmtBU0RMQkZYbWhoSkxLMmhrczE5OUVFOEN3d0pyOGhGXzRBLU01c2d2cDNvRkFZbUZv?oc=5",
+     "published": "2026-12-04T05:59:46+00:00",
+     "summary": "Fred again.. と Brian Eno、パレスチナ支援のための約1時間に及ぶライブセッションを公開！ indienative"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s64",
+   "label": "Celine Dion、8年ぶりのUKコンサート開催を発表",
+   "artists": [
+    "Celine Dion"
+   ],
+   "genre": "POP",
+   "kind": "tour",
+   "talk": 1,
+   "outlets": [
+    "BBC"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-04T12:01:14+00:00",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "title": "Celine Dion announces first UK concerts in eight years",
+     "link": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T12:01:14+00:00",
+     "summary": "The Canadian superstar recently made an acclaimed comeback after health problems."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s11",
+   "label": "Carly Rae Jepsen、GTA VIの「Run Away With Me」ミッションプレイ映像",
+   "artists": [
+    "Carly Rae Jepsen"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "Consequence",
+    "Pitchfork"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2026-12-05T00:19:01+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Watch Carly Rae Jepsen Play the ‘Grand Theft Auto VI’ Mission That Has ‘Run Away With Me’ Blowing Up: ‘A New Life for a Song I Love So Dearly’",
+     "link": "https://www.billboard.com/music/pop/carly-rae-jepsen-grand-theft-auto-vi-run-away-with-me-1236396075/",
+     "published": "2026-12-05T00:19:01+00:00",
+     "summary": "Could the 2015 cult-classic debut on next week's Billboard Hot 100?"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Carly Rae Jepsen Finally Played Her GTA 6 “Run Away With Me” Scene: Watch",
+     "link": "https://consequence.net/2026/12/carly-rae-jepsen-plays-gta-6-scene-run-away-with-me/",
+     "published": "2026-12-04T20:32:37+00:00",
+     "summary": "The singer finally experienced the joyous scene for herself after it went viral. Carly Rae Jepsen Finally Played Her GTA 6 “Run Away With Me” Scene: Watch Eddie Fu"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Watch Carly Rae Jepsen Attempt to Play GTA VI",
+     "link": "https://pitchfork.com/story/watch-carly-rae-jepsen-attempt-to-play-gta-vi/",
+     "published": "2026-12-04T19:35:02+00:00",
+     "summary": "“I only killed one person!”"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s88",
+   "label": "Drake、Fortnite『Out of Time』ライブイベントをヘッドライン",
+   "artists": [
+    "Drake"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop",
+    "The Fader"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2026-12-04T21:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "How To Watch Drake’s Fortnite Concert",
+     "link": "https://www.hotnewhiphop.com/1017726-how-to-watch-drake-fortnite-concert",
+     "published": "2026-12-04T21:00:00+00:00",
+     "summary": "Drake is hosting a virtual concert via the video game Fortnite this Saturday, and the announcement comes after lots of speculation. The post How To Watch Drake’s Fortnite Concert appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "The Fader",
+     "title": "How to watch Drake’s concert in Fortnite",
+     "link": "https://www.thefader.com/2026/12/04/drake-fortnite-concert-how-to-watch",
+     "published": "2026-12-04T12:45:13-05:00",
+     "summary": "Tune in Saturday, December 5, at 2 p.m. EST to watch the 6ix God emote, because why not?"
+    },
+    {
+     "outlet": "Complex",
+     "title": "Drake Confirms He Will Headline Fortnite 'Out of Time' Live Event",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcks0amxkcVdaZlozUDFheS1iVEc4M0l4dGROSzNHWXlqTlJjbUN3cUcwMU9VV2hMcF9ZNXk5RnVqWDNhZnpGcnV1WUNSUjJsRnNSeVI5VUlSdHQtenRvWUZIMFdFQ0xKcmk0SHN3Vl96dzRzeWIyWERBMGplWEg1cXBkaWFrcHpLT2t3RF8wY0w?oc=5",
+     "published": "2026-12-04T05:05:51+00:00",
+     "summary": "Drake Confirms He Will Headline Fortnite 'Out of Time' Live Event Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s59",
+   "label": "Lana Del Rey、初のクリスマス・シングル「Calico Christmas」配信",
+   "artists": [
+    "Lana Del Rey"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Billboard JAPAN",
+    "Consequence",
+    "Pitchfork",
+    "indienative"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [
+    "Billboard JAPAN",
+    "indienative"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-12-04T15:30:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "ラナ・デル・レイ、自身初のクリスマス・ソング「Calico Christmas」配信",
+     "link": "https://www.billboard-japan.com/d_news/detail/168090",
+     "published": "2026-12-04T15:30:00+09:00",
+     "summary": "ラナ・デル・レイが、新曲「Calico Christmas」をリリースした。彼女にとって初のクリスマス・シングルで、…"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Lana Del Rey Unwraps New Holiday Single “Calico Christmas”: Stream",
+     "link": "https://consequence.net/2026/12/lana-del-rey-calico-christmas-release/",
+     "published": "2026-12-04T13:41:26+00:00",
+     "summary": "A festive treat to tide fans over until her next albums arrive. Lana Del Rey Unwraps New Holiday Single “Calico Christmas”: Stream Karan Singh"
+    },
+    {
+     "outlet": "indienative",
+     "title": "Lana Del Rey、自身初となるクリスマス・シングル「Calico Christmas」をリリース！",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EaFFQOVE2QzFac3dJV3d2NHN2QlNXcG1RM1hwcHVEWlU1MnNwZjFnNzNKS1NjRmU1ckxqSnA5T2pGcjdmUkRLZi16dTF0RF9RSThwNGI2WEZSQmxfVVhsM3M0cw?oc=5",
+     "published": "2026-12-04T05:34:03+00:00",
+     "summary": "Lana Del Rey、自身初となるクリスマス・シングル「Calico Christmas」をリリース！ indienative"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Lana Del Rey Presents “Calico Christmas”",
+     "link": "https://pitchfork.com/story/lana-del-rey-presents-calico-christmas/",
+     "published": "2026-12-04T05:02:53+00:00",
+     "summary": "“This is the most festive way of celebrating our albums being finished!”"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s7",
+   "label": "Gracie Abrams、テイラー・スウィフトのアイデア元に「サプライズソング」実施",
+   "artists": [
+    "Gracie Abrams",
+    "Taylor Swift"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-05T06:31:14+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Gracie Abrams Credits Taylor Swift for ‘Surprise Song’ Idea",
+     "link": "https://www.billboard.com/music/pop/gracie-abrams-taylor-swift-surprise-song-look-at-my-life-tour-1236396189/",
+     "published": "2026-12-05T06:31:14+00:00",
+     "summary": "The singer-songwriter played fan favorite “21” as her first surprise song of the tour in Denver."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s12",
+   "label": "Bad Bunny、レゲトンソングめぐる訴訟で判決確定",
+   "artists": [
+    "Bad Bunny"
+   ],
+   "genre": "POP",
+   "kind": "legal",
+   "talk": 1,
+   "outlets": [
+    "Rolling Stone"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-04T22:11:35+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Bad Bunny Wins Again, Judge Upholds Ruling to Gut Lawsuit Targeting Reggaeton Songs",
+     "link": "https://www.rollingstone.com/music/music-news/bad-bunny-drake-daddy-yankee-fish-market-reggaeton-ruling-1235670265/",
+     "published": "2026-12-04T22:11:35+00:00",
+     "summary": "\"We're just very relieved the judge saw it our way,\" Bad Bunny's lawyer Kenneth D. Freundlich told Rolling Stone as he left the hearing Friday"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s95",
+   "label": "BESTie、10年ぶりのカムバックと新作アルバム『It's Now Or Never』",
+   "artists": [
+    "BESTie"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 1,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-04T21:21:52+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "After a Decade-Long Hiatus, BESTie Is Seizing on Viral Moment With Reunion & New Album: ‘It’s Now Or Never’",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWlk2NHBTLVhxNnVJU1lpSTh2OTl4am41OVRZTWJrdi1kQlRTT0VxVy13OVNfcWVtQ0tURzR0NGM1ejRvb0RLdThqTHdQZk0tc0lfeVBvUXBnUzlwQ0gydnVaOGxBUHR2bjBVbTYtUjlwT1VIMEJWa2xMLThxd2tGSnE2eFFmaGdVVWxn?oc=5",
+     "published": "2026-12-04T21:21:52+00:00",
+     "summary": "After a Decade-Long Hiatus, BESTie Is Seizing on Viral Moment With Reunion & New Album: ‘It’s Now Or Never’ Billboard"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s93",
+   "label": "Adriatique Adrian Shala、生命にかかわる医学的緊急事態から回復",
+   "artists": [
+    "Adriatique"
+   ],
+   "genre": "Dance",
+   "kind": "health",
+   "talk": 1,
+   "outlets": [
+    "EDM.com"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-04T21:16:13+00:00",
+   "articles": [
+    {
+     "outlet": "EDM.com",
+     "title": "Adriatique’s Adrian Shala Recovering After “Life-Threatening Medical Emergency”",
+     "link": "https://edm.com/news/adriatique-adrian-shala-recovering-life-threatening-medical-emergency/",
+     "published": "2026-12-04T21:16:13+00:00",
+     "summary": "Writing from the hospital, Shala reminded fans that life is fragile and thanked the doctors who treated him during a frightening few days. The post Adriatique’s Adrian Shala Recovering After “Life-Threatening Medical Emergency” appeared fir"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s92",
+   "label": "Blackpink Jennie、Tame Impalaの『Dracula』に第二の人生を与える",
+   "artists": [
+    "Jennie",
+    "Tame Impala"
+   ],
+   "genre": "POP",
+   "kind": "collab",
+   "talk": 1,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-04T20:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "How Blackpink’s Jennie Gave Tame Impala’s ‘Dracula’ a Second Life",
+     "link": "https://variety.com/2026/music/news/how-blackpink-jennie-gave-tame-impala-dracula-second-life-1236958228/",
+     "published": "2026-12-04T20:00:00+00:00",
+     "summary": "Without belaboring an obvious metaphor, “Dracula” has had quite the afterlife. Originally released in September 2025, it was the third single from Tame Impala’s “Deadbeat” album and was already a sizable global hit when a new version, featu"
+    }
+   ],
+   "chart": [
+    {
+     "id": "3WRzO0nFX4A",
+     "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
+     "channel": "Don Toliver - Topic",
+     "published": "2026-12-04T05:00:34Z",
+     "hours_since": 30,
+     "views": 338869,
+     "url": "https://www.youtube.com/watch?v=3WRzO0nFX4A",
+     "region": "US",
+     "rank": 17
+    }
+   ],
+   "video": {
+    "id": "3WRzO0nFX4A",
+    "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
+    "channel": "Don Toliver - Topic",
+    "published": "2026-12-04T05:00:34Z",
+    "hours_since": 30,
+    "views": 338869,
+    "url": "https://www.youtube.com/watch?v=3WRzO0nFX4A",
+    "region": "US",
+    "rank": 17
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s27",
+   "label": "Andrew Watt、ローリング・ストーンズやポール・マッカートニーなどの大物プロデュース",
+   "artists": [
+    "Andrew Watt"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-04T18:34:29+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "Super-Producer Andrew Watt Talks About How, Exactly, One Produces the Rolling Stones, Paul McCartney and Lady Gaga: ‘Music Is the Great Leveler’",
+     "link": "https://variety.com/2026/music/news/andrew-watt-rolling-stones-paul-mccartney-lady-gaga-1236965948/",
+     "published": "2026-12-04T18:34:29+00:00",
+     "summary": "There’s little question that Andrew Watt leads a charmed life. In the past year, he has produced or co-produced songs or albums by the Rolling Stones, Paul McCartney, Dua Lipa, Michael Stipe, Brandi Carlile, Lady Gaga and Doechii. His earli"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s29",
+   "label": "Rihanna、A$AP Rockyとの産後の体についてコメント",
+   "artists": [
+    "Rihanna"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-04T18:11:23+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Rihanna Calls For Embrace Of Postpartum Bodies After Her Own Experience",
+     "link": "https://www.hotnewhiphop.com/1017714-rihanna-embrace-postpartum-bodies",
+     "published": "2026-12-04T18:11:23+00:00",
+     "summary": "Rihanna recently spoke with Closer about life with A$AP Rocky and their three kids, tying her postpartum body comments into the Fenty brand. The post Rihanna Calls For Embrace Of Postpartum Bodies After Her Own Experience appeared first on "
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s96",
+   "label": "Madonna、『Confessions II』後の次のアルバムシークエル希望を明かす",
+   "artists": [
+    "Madonna"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-04T16:41:17+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Madonna reveals which of her other albums she’d make a sequel to after ‘Confessions II’",
+     "link": "https://www.nme.com/news/music/madonna-reveals-which-other-album-sequel-after-confessions-ii-3977814",
+     "published": "2026-12-04T16:41:17+00:00",
+     "summary": "“I couldn’t understand why people didn’t get it, but then they did” The post Madonna reveals which of her other albums she’d make a sequel to after ‘Confessions II’ appeared first on NME ."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s20",
+   "label": "LISA（BLACKPINK）、サプライズ新曲「Christmas Came Early」配信",
+   "artists": [
+    "LISA"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "Billboard JAPAN"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "Billboard JAPAN"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-04T19:05:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "BLACKPINKのリサ、新曲「Christmas Came Early」サプライズ配信＆ビジュアライザー公開",
+     "link": "https://www.billboard-japan.com/d_news/detail/168097",
+     "published": "2026-12-04T19:05:00+09:00",
+     "summary": "リサ（BLACKPINK）が、新曲「Christmas Came Early」をサプライズ配信リリースし、ビジュアラ…"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "LISA Releases Surprise Holiday Single ‘Christmas Came Early’: Stream It Now",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ3dmU2RTMlEzM3U2N0c2QnpjaDVTX1lFZW52S0V5SXlHWENjcTFIeGFTNzlyOXlENHpvcUhab3lkWE9IaEtBVVEwbnlJWTRZYVNCUjVrUzFyTFlNSzhrcDVfb3cxSFRuY2xtWnRIQ3ZIbzRnM3ZYYjRraTFNZ3hGWlJsa2tFSVZVdkxKMGdxVTlTWjRuaWlOTWlaTQ?oc=5",
+     "published": "2026-12-04T05:08:14+00:00",
+     "summary": "LISA Releases Surprise Holiday Single ‘Christmas Came Early’: Stream It Now Billboard"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s63",
+   "label": "Burial、Hyperdubに『Shy Occult/Laters』ダブルシングル発表",
+   "artists": [
+    "Burial"
+   ],
+   "genre": "Dance",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "DJ Mag",
+    "Mixmag"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-04T12:05:20+00:00",
+   "articles": [
+    {
+     "outlet": "DJ Mag",
+     "title": "Burial shares two new tracks, ‘Shy Occult/Laters’: Listen",
+     "link": "https://djmag.com/news/burial-shares-two-new-tracks-shy-occultlaters-listen",
+     "published": "2026-12-04T12:05:20+00:00",
+     "summary": "It follows 2025 singles ‘Comafields’ and ‘Imaginary Hospital’"
+    },
+    {
+     "outlet": "Mixmag",
+     "title": "Burial returns to Hyperdub with surprise double-single",
+     "link": "https://mixmag.net/read/burial-surprise-releases-two-new-tracks-hyperdub-news",
+     "published": "2026-12-04T11:30:00+00:00",
+     "summary": "‘Shy Occult' and 'Laters' are out now, with a vinyl release scheduled for March Continue reading..."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s1",
+   "label": "Malibu、Oklou出演の新作短編フィルム公開",
+   "artists": [
+    "Malibu",
+    "Oklou"
+   ],
+   "genre": "Dance",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Resident Advisor"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-05T09:03:18+00:00",
+   "articles": [
+    {
+     "outlet": "Resident Advisor",
+     "title": "Malibu unveils new short film featuring Oklou · News ⟋ RA",
+     "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE03OEcyNHltWW04NHZEaEFxczJnaDFFX1lQVHFyNTVLRHcwWUlZNkY3TWQ3dGxRcmJfZVlLZw?oc=5",
+     "published": "2026-12-05T09:03:18+00:00",
+     "summary": "Malibu unveils new short film featuring Oklou · News ⟋ RA Resident Advisor"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s117",
+   "label": "BABY MILK MAFIA w Tbili Orgia, Tbilisi",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Resident Advisor"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-05T08:43:34+00:00",
+   "articles": [
+    {
+     "outlet": "Resident Advisor",
+     "title": "BABY MILK MAFIA w Tbili Orgia, Tbilisi",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9qZ3hveFVRUkFXUmJjT3l1QjM0c2xhUUphVzdtbEc1eFdNdHgtU295aHhrdWNGS29xNkliR3VDWEd1MllRN2c?oc=5",
+     "published": "2026-12-05T08:43:34+00:00",
+     "summary": "BABY MILK MAFIA w Tbili Orgia, Tbilisi Resident Advisor"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s71",
+   "label": "Swim Deep、13年ぶりの来日ツアー決定（2027年3月）",
+   "artists": [
+    "Swim Deep"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "DIGLE MAGAZINE",
+    "NME Japan",
+    "Pointed",
+    "Skream!",
+    "amass"
+   ],
+   "n_outlets": 5,
+   "jp_outlets": [
+    "DIGLE MAGAZINE",
+    "NME Japan",
+    "Pointed",
+    "Skream!",
+    "amass"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-04T10:05:51+00:00",
+   "articles": [
+    {
+     "outlet": "DIGLE MAGAZINE",
+     "title": "Swim Deep、13年ぶりの来日ツアーが決定——3/23に東京・新代田FEVER、3/24に大阪・心斎橋Pangea",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lYU05TkhWT0xmczdyVTB6UWRjWkxNX25Dbm02Z1JkZ010bW00Nkh6cEJhQzEzUWZFNVNyMmppd0FORi1RcDlOMDZudw?oc=5",
+     "published": "2026-12-04T10:05:51+00:00",
+     "summary": "Swim Deep、13年ぶりの来日ツアーが決定——3/23に東京・新代田FEVER、3/24に大阪・心斎橋Pangea DIGLE MAGAZINE"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "スウィム・ディープ、2027年3月に来日公演が決定",
+     "link": "https://nme-jp.com/news/174995/",
+     "published": "2026-12-04T10:00:40+00:00",
+     "summary": "スウィム・ディープは2027年3月に来日公演を行うことが決定している。"
+    },
+    {
+     "outlet": "amass",
+     "title": "英インディーロック・バンド スウィム・ディープ、13年ぶりの来日公演決定",
+     "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9uZXk0OU5JVnU2LWJvQWYxbW1IOGxKZXJ1bjBoNGEydlBpNjNfQU5GWldxckxhMmVtNzZIVA?oc=5",
+     "published": "2026-12-04T10:00:00+00:00",
+     "summary": "英インディーロック・バンド スウィム・ディープ、13年ぶりの来日公演決定 amass"
+    },
+    {
+     "outlet": "Skream!",
+     "title": "UKバーミンガムのインディー・ロック／ドリーム・ポップ・バンド SWIM DEEP、13年ぶり来日ツアー決定。来年3月に東阪で開催",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAySGc4YTdXeTU0VUZzSHFsajVLWUZuTEl3VE1zb3ppN1F5WWg4LTdxLU5pVjlEa3NNTjAwOWlfN2x3d0NzSUl3SDFBMHpBYjhUQ2NEZk0ySGJ1UFlvOURkaXdldTN2WjA2LVdLWg?oc=5",
+     "published": "2026-12-04T10:00:00+00:00",
+     "summary": "UKバーミンガムのインディー・ロック／ドリーム・ポップ・バンド SWIM DEEP、13年ぶり来日ツアー決定。来年3月に東阪で開催 Skream!"
+    },
+    {
+     "outlet": "Pointed",
+     "title": "UKインディーロック・バンド、SWIM DEEPが13年ぶりに来日決定！ジャパンツアー2027開催",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81aFlhVGJ4V3RZa3h4SE04aDlPTWtrVnh0RlR3TllrOU1keWk3dEJEY1ZkRGRMZGhyUkl2NnZ1SnRCMkxKRTh0aU9LTFZEMlpmc3Q5WEU5WFVMcnhxV0ctakthOTVWelk?oc=5",
+     "published": "2026-12-04T10:00:00+00:00",
+     "summary": "UKインディーロック・バンド、SWIM DEEPが13年ぶりに来日決定！ジャパンツアー2027開催 Pointed"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s36",
+   "label": "Nirvana、日本プレスのカラー・ヴァイナル＆紙ジャケCDで1月リリース",
+   "artists": [
+    "Nirvana"
+   ],
+   "genre": "Other",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Billboard JAPAN",
+    "NME Japan",
+    "UNIVERSAL MUSIC JAPAN",
+    "フロントロウ"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [
+    "Billboard JAPAN",
+    "NME Japan",
+    "UNIVERSAL MUSIC JAPAN",
+    "フロントロウ"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-04T18:00:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "ニルヴァーナ、『ネヴァーマインド』など3作が日本プレスのカラー・ヴァイナル＆紙ジャケCDで1/8発売",
+     "link": "https://www.billboard-japan.com/d_news/detail/168063",
+     "published": "2026-12-04T18:00:00+09:00",
+     "summary": "ニルヴァーナの『ネヴァーマインド』『イン・ユーテロ』『ニルヴァーナ・ベスト』の3作が日本プレスのカラー・ヴァイナルと…"
+    },
+    {
+     "outlet": "UNIVERSAL MUSIC JAPAN",
+     "title": "Nirvana初来日35周年＆TVアニメ『気になってる人が男じゃなかった』オープニング主題歌決定記念！ 名盤が日本プレスのカラー・ヴァイナルと紙ジャケCDで発売決定",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jYU5lcVRCdThSYWo3WEhzVnVZQUhRS040cV80bkQtWUFnWGE1ZUxiblkxbmJNVGtFNHhWTTY1d2hTb2pROFVsbGdMWHllOGtkOWozNmlCZW9VNkFrV05CbERKbjlBS2NzdUE?oc=5",
+     "published": "2026-12-04T09:07:54+00:00",
+     "summary": "Nirvana初来日35周年＆TVアニメ『気になってる人が男じゃなかった』オープニング主題歌決定記念！ 名盤が日本プレスのカラー・ヴァイナルと紙ジャケCDで発売決定 UNIVERSAL MUSIC JAPAN"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "ニルヴァーナ、日本プレスのカラー・ヴァイナル＆紙ジャケCDの発売が決定",
+     "link": "https://nme-jp.com/news/174988/",
+     "published": "2026-12-04T09:00:04+00:00",
+     "summary": "ニルヴァーナは唯一の来日公演から2027年で35周年となることから、『ネヴァーマインド』『イン・ユーテロ』『ニルヴァーナ・ベスト』が日本プレスによるカラー・ヴァイナルと紙ジャケCDにて2027年1月8日に発売されることが決定している。"
+    },
+    {
+     "outlet": "フロントロウ",
+     "title": "ニルヴァーナ唯一の来日公演がCDに。『ネヴァーマインド』日本プレス盤",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlelhUNThJMnZkaVl6aVRtX29LcDZTcUdjcU01YlN6TXlxRXBtbndRYy1GT01nLUtNQ0psY0pLTGdjUWd2b1Rz?oc=5",
+     "published": "2026-12-04T09:00:00+00:00",
+     "summary": "ニルヴァーナ唯一の来日公演がCDに。『ネヴァーマインド』日本プレス盤 フロントロウ"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s34",
+   "label": "Evanescence、14年ぶりの単独来日公演",
+   "artists": [
+    "Evanescence"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "USENの音楽情報サイト",
+    "Yahoo!ニュース",
+    "クリエイティブマン"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "USENの音楽情報サイト",
+    "Yahoo!ニュース",
+    "クリエイティブマン"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-05T02:43:06+00:00",
+   "articles": [
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "エヴァネッセンス＞14年ぶりの単独来日公演 WOWOWで独占放送・配信 (MANTANWEB)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONUFqaE9SUjRYNjhkQ1hzeFRNcm5XakcyQVg4WU5LVnU2dE5DLWZEWGZ2Qmc0Z3k1bG85X2JCZ2dkalBGbFVPUzlxeDVDNkJUaGZ0ZWRIQUMxQzQyOTlSLS1oZmJpNDltUGk0UXZ0SWdaUGlRNDNSTXZYcXBJT296VlBlX3hPQWJPVkxqZjNR?oc=5",
+     "published": "2026-12-05T02:43:06+00:00",
+     "summary": "エヴァネッセンス＞14年ぶりの単独来日公演 WOWOWで独占放送・配信 (MANTANWEB) Yahoo!ニュース"
+    },
+    {
+     "outlet": "クリエイティブマン",
+     "title": "EVANESCENCE 大阪公演当日券のご案内",
+     "link": "https://www.creativeman.co.jp/2026/12/04/109961/",
+     "published": "2026-12-04T08:27:45+00:00",
+     "summary": "本日12/4(金)のEVANESCENCE大阪公演の当日券を若干数販売いたします。 18:00～会場当日券売場にて販売 2Fスタンディング 17,500円（税込/1ドリンク代別途） ※若干数のためお並びいただいてもお求め […] The post EVANESCENCE 大阪公演当日券のご案内 first appeared on CREATIVEMAN PRODUCTIONS ."
+    },
+    {
+     "outlet": "USENの音楽情報サイト",
+     "title": "エヴァネッセンス、１４年ぶりの単独来日公演となる熱狂の東京公演をレポート！",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xMFkxVnNheUVLTTF6NmhpQlA2TDlBcWEzOHhFQlAtdnVCbWJhSVJFUC0yMWRCdkZsZllybzQ1a0JDX3FkWnRnT1BEWWtydUN4akVmY1NKYllYc3VFb0E?oc=5",
+     "published": "2026-12-04T07:28:24+00:00",
+     "summary": "エヴァネッセンス、１４年ぶりの単独来日公演となる熱狂の東京公演をレポート！ USENの音楽情報サイト"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s77",
+   "label": "Pete Losin Trio、2027年3月に来日公演決定",
+   "artists": [
+    "Pete Losin Trio"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "NME Japan",
+    "amass"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan",
+    "amass"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-04T07:35:00+00:00",
+   "articles": [
+    {
+     "outlet": "amass",
+     "title": "ビル・ブルーフォード擁するピート・ロス・トリオ 来日公演決定",
+     "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1LTUYwMlZubmlDcTM0U2ptRWhDX2xjS3M0OVpjQUw2YXQyY2lkMVJFRldsNjhSaklLTTJxXw?oc=5",
+     "published": "2026-12-04T07:35:00+00:00",
+     "summary": "ビル・ブルーフォード擁するピート・ロス・トリオ 来日公演決定 amass"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "ピート・ロス・トリオ、2027年3月に来日公演が決定",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9VeVU0S0VSdjFPWFlMX1JJTWV2aHF6RFktOGYxVmp3b2FoMTlVR0lIczlRbFZfb2d1YlNZWHltZFJPOXp6NFE?oc=5",
+     "published": "2026-12-04T06:00:06+00:00",
+     "summary": "ピート・ロス・トリオ、2027年3月に来日公演が決定 NME Japan"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s108",
+   "label": "Chi Chanuok、日本公演で尾崎豊やback numberをカバー",
+   "artists": [
+    "Chi Chanuok"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "オリコンニュース"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "オリコンニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-04T07:07:00+00:00",
+   "articles": [
+    {
+     "outlet": "オリコンニュース",
+     "title": "チ・チャンウク、日本公演で尾崎豊やback numberをカバー 独占インタビュー付き完全版を放送",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KX0M2NjM4Q2tQeXIwMEtSSHU4TjIxMklZTFdrM2FVNEtVSWpJa1VZbEJhdVNYSjRUY1RTNS1fZGlLWGpVT083VXZqV3hxd1k?oc=5",
+     "published": "2026-12-04T07:07:00+00:00",
+     "summary": "チ・チャンウク、日本公演で尾崎豊やback numberをカバー 独占インタビュー付き完全版を放送 オリコンニュース"
+    },
+    {
+     "outlet": "オリコンニュース",
+     "title": "画像・写真 | チ・チャンウク、日本公演で尾崎豊やback numberをカバー 独占インタビュー付き完全版を放送 4枚目",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WNHNVZzJEUUp3bzJ1aGdrZXNydFR2akZ5bzRxeUEycWJyNnlpTC1zY3g3a3N3SnRCbFBPRjVnQzZKOEY4dDRURVk3OUY3WFp5dlN1VEZfVUlVdw?oc=5",
+     "published": "2026-12-04T07:07:00+00:00",
+     "summary": "画像・写真 | チ・チャンウク、日本公演で尾崎豊やback numberをカバー 独占インタビュー付き完全版を放送 4枚目 オリコンニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s8",
+   "label": "Diana Krall、ツアー初日のライブレポート",
+   "artists": [
+    "Diana Krall"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "ウドー音楽事務所"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "ウドー音楽事務所"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-05T05:09:13+00:00",
+   "articles": [
+    {
+     "outlet": "ウドー音楽事務所",
+     "title": "【DIANA KRALL / ダイアナ・クラール】ツアー初日のライブレポートが到着！",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90Yk40SlBzU19rb09WbFA5czQ3ZFBDWEtXLWpsbUdfSDhiUjVzZmFUV0QzNklPeW9GUUQ2MFpnZjY3bDNPRXBOTm40X283Y2pBNWJ5N25GV1hhbGc?oc=5",
+     "published": "2026-12-05T05:09:13+00:00",
+     "summary": "【DIANA KRALL / ダイアナ・クラール】ツアー初日のライブレポートが到着！ ウドー音楽事務所"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s3",
+   "label": "YES、来日公演の振替日程が2027年5月～6月に決定",
+   "artists": [
+    "YES"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "LMusic-音楽ニュース-"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "LMusic-音楽ニュース-"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-05T04:53:09+00:00",
+   "articles": [
+    {
+     "outlet": "LMusic-音楽ニュース-",
+     "title": "YES、今年9月に予定されていた来日公演の振替公演が2027年5月〜6月に開催決定 - LMusic-音楽ニュース-",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBma01oWV93VTQtQmVydm1Fek93OWE0VU1qcXlLYzdCZ3A1dWFJc241VEtoWFcyWVNNcFkwSWJGc2Nlb083Qktr?oc=5",
+     "published": "2026-12-05T04:53:09+00:00",
+     "summary": "YES、今年9月に予定されていた来日公演の振替公演が2027年5月〜6月に開催決定 LMusic-音楽ニュース-"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s4",
+   "label": "Wendy Wander、新作携えて来日ツアー完走",
+   "artists": [
+    "Wendy Wander"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "風傳媒"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "風傳媒"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-05T04:22:00+00:00",
+   "articles": [
+    {
+     "outlet": "風傳媒",
+     "title": "【単独】Wendy Wander、新作『The House Of』を携え来日ツアー完走 渋谷では観客の熱気に押され異例の即興アンコール",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ObW5YTk1FQ1BxLU5TMUltTXRDZ3NQUm1iU1ZuMVpWUzJyT2V5eFRCdW5xam5BRnNNcm1uNGRYdVFub3VRaFB1a3BTSXMxSllI?oc=5",
+     "published": "2026-12-05T04:22:00+00:00",
+     "summary": "【単独】Wendy Wander、新作『The House Of』を携え来日ツアー完走 渋谷では観客の熱気に押され異例の即興アンコール 風傳媒"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s98",
+   "label": "MAIDEN UNITED、デニス・ストラットン入りで初来日",
+   "artists": [
+    "MAIDEN UNITED"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "BURRN! ONLINE"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "BURRN! ONLINE"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-05T03:03:43+00:00",
+   "articles": [
+    {
+     "outlet": "BURRN! ONLINE",
+     "title": "MAIDEN UNITEDがデニス・ストラットン入りで初来日！",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yeUZqRHA2OTZocDlfQnZUWElBNjlQZ3kyOEJZRjcxQnhqejJ3bEFPNzd2bzlpUGVGOHNTWXhYNFNmWTFrUjBfMG9mMUVoLUpsaVhzUnBB?oc=5",
+     "published": "2026-12-05T03:03:43+00:00",
+     "summary": "MAIDEN UNITEDがデニス・ストラットン入りで初来日！ BURRN! ONLINE"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s33",
+   "label": "Tori Kelly、来日公演決定",
+   "artists": [
+    "Tori Kelly"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "千葉日報オンライン"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "千葉日報オンライン"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-04T19:11:31+00:00",
+   "articles": [
+    {
+     "outlet": "千葉日報オンライン",
+     "title": "TORI KELLY／GOD MUST REALLY LOVE ME WORLD TOUR あの歌声が再び日本へ グラミー賞に3度輝いた実力派シンガー 待望の来日公演が決定！",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YTzJaRU4tZC1yUVYtdDlvb0Zsd2F6MmpYdDk5c2EyOHFsdDdncWpVOXZ2ckJQU0puSEx3NUF5cjREZXN4dDdGWk1nQVlPejE1U2RyQ0hB?oc=5",
+     "published": "2026-12-04T19:11:31+00:00",
+     "summary": "TORI KELLY／GOD MUST REALLY LOVE ME WORLD TOUR あの歌声が再び日本へ グラミー賞に3度輝いた実力派シンガー 待望の来日公演が決定！ 千葉日報オンライン"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s32",
+   "label": "Sigur Rós、来日公演決定",
+   "artists": [
+    "Sigur Rós"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "indienative"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "indienative"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-04T11:54:53+00:00",
+   "articles": [
+    {
+     "outlet": "indienative",
+     "title": "MOGWAI 来日公演",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZREI4b0xQTjBsOGNZV0Jlc1VvVXdybXQ3UjF4V1FTNDFQSFZHb2hweng2MGJXaVg4UXpVVGxPb2NKN3J1ZVBSVTR3blJPYmU2ak4wdVhrUQ?oc=5",
+     "published": "2026-12-04T11:54:53+00:00",
+     "summary": "MOGWAI 来日公演 indienative"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s72",
+   "label": "UNB、日本公演『Reunion Episode 0』開催決定",
+   "artists": [
+    "UNB"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Kstyle"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Kstyle"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-04T09:46:45+00:00",
+   "articles": [
+    {
+     "outlet": "Kstyle",
+     "title": "UNB待望の日本公演『UNB JAPAN FAN MEETING - Reunion Episode 0 -』開催決定＆最速プレイガイド先行受付のご案内！",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tQU5BV0VtQjY3dk0tRGpXWlFjV3JfajZTdHgtbDZzbmVJdUhYbmRyemVTNXFqRkJaaFRacWgwRFJIQzhPM1YxSUhKdU9ENUZBbEtOTmRHcDRYUQ?oc=5",
+     "published": "2026-12-04T09:46:45+00:00",
+     "summary": "UNB待望の日本公演『UNB JAPAN FAN MEETING - Reunion Episode 0 -』開催決定＆最速プレイガイド先行受付のご案内！ Kstyle"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s78",
+   "label": "Chapterhouse、シューゲイザーの原点・名盤『Whirlpool』について語る",
+   "artists": [
+    "Chapterhouse"
+   ],
+   "genre": "Other",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Rolling Stone Japan(ローリングストーン ジャパン）"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Rolling Stone Japan(ローリングストーン ジャパン）"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-04T09:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone Japan(ローリングストーン ジャパン）",
+     "title": "Chapterhouseが語るシューゲイザーの原点、名盤『Whirlpool』誕生の舞台裏と来日公演への思い",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mdHRNVHFfTjZoc2NycGpteFVTamVqQ2NwN2l5WFd5Rks1akQtOEw3N3FkZmo0WG5fZ0F6RHRhMTFMZm9JWlM2VWZIUTFXTk5Zc2NzeWIxUnVTdUFVTEpJQQ?oc=5",
+     "published": "2026-12-04T09:00:00+00:00",
+     "summary": "Chapterhouseが語るシューゲイザーの原点、名盤『Whirlpool』誕生の舞台裏と来日公演への思い Rolling Stone Japan(ローリングストーン ジャパン）"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s79",
+   "label": "KIM WOOJIN、除隊後初の来日公演（2027年1月）",
+   "artists": [
+    "KIM WOOJIN"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Hwaiting!/ファイティン！"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Hwaiting!/ファイティン！"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-04T08:54:00+00:00",
+   "articles": [
+    {
+     "outlet": "Hwaiting!/ファイティン！",
+     "title": "KIM WOOJIN（キム・ウジン）、除隊後初の来日公演が2027年1月開催！東京でファンコンサート、3日間にわたり日本のファンと再会",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwR2xPZ3JNclRQMW9YbTg3alNsc2s1QVlfZGpjUUpfOG9HLVZLLS1rQUFYRkJ5aTAySFNfMGZ0S3VlQ3dvUDBBUUhQZENtUmJBWVpUZU9oZw?oc=5",
+     "published": "2026-12-04T08:54:00+00:00",
+     "summary": "KIM WOOJIN（キム・ウジン）、除隊後初の来日公演が2027年1月開催！東京でファンコンサート、3日間にわたり日本のファンと再会 Hwaiting!/ファイティン！"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s76",
+   "label": "MOGWAI、30年の軌跡刻む一夜限りの東京公演（2027年3月26日）",
+   "artists": [
+    "MOGWAI"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Excite エキサイト"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Excite エキサイト"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-04T06:33:00+00:00",
+   "articles": [
+    {
+     "outlet": "Excite エキサイト",
+     "title": "MOGWAI、30年の軌跡を刻む一夜限りの東京公演が3月26日に開催",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTXFDS0dOdGI5QUVWblkxRWxoZ1RGbFFjRDFPdkVDa3F3ODRQLThwTUZYSWRybkZiNUVrMlBYWllmTmwtYi1LZDc5TjdzQUVLcmRJck4yTnZ2c1UxbDMtTm9XR19wWmpqZjl5SEFrQjZLSFoyLW0w?oc=5",
+     "published": "2026-12-04T06:33:00+00:00",
+     "summary": "MOGWAI、30年の軌跡を刻む一夜限りの東京公演が3月26日に開催 Excite エキサイト"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s18",
+   "label": "Mac Miller、『The Divine Feminine Live』コンサート映画化",
+   "artists": [
+    "Mac Miller"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-04T20:40:15+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Mac Miller's 'The Divine Feminine Live' Concert Hits Streaming",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOFJVQ0hXU2hhd2xXczVfaW05ZVktd0UxRDd2VGZ6cTYzMDlENm1qZ3lPVzRpN2RHdkJiQzJnRWwzZF9RNTNoU1pxdUtZWkszdmRheWlfRng3bnd0dkgxQWNma2ktQzlfMEEyQmxKMGJqOXJrWHh6dVV5S2kxR2N0cnFvNU1qYVN6M04xOThrUWVVdVhvTi03UHNieElOQQ?oc=5",
+     "published": "2026-12-04T20:40:15+00:00",
+     "summary": "Mac Miller's 'The Divine Feminine Live' Concert Hits Streaming Complex"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "The Divine Feminine Live – Album by Mac Miller",
+     "link": "https://www.hotnewhiphop.com/1017718-the-divine-feminine-live-mac-miller",
+     "published": "2026-12-04T18:38:09+00:00",
+     "summary": "Amid the tenth anniversary of \"The Divine Feminine,\" the Mac Miller estate has released a live version of the album. The post The Divine Feminine Live – Album by Mac Miller appeared first on HotNewHipHop ."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s91",
+   "label": "Cliff Richard、65年の歴史を持つ68歳で英国No.1アルバム達成",
+   "artists": [
+    "Cliff Richard"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "The Guardian"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-04T18:00:03+00:00",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "title": "Cliff Richard becomes oldest man to have a UK No 1 album: ‘I’m definitely not stopping here’",
+     "link": "https://www.theguardian.com/music/2026/dec/04/cliff-richard-becomes-oldest-man-to-have-a-uk-no-1-album-im-definitely-not-stopping-here",
+     "published": "2026-12-04T18:00:03+00:00",
+     "summary": "Richard returns to the top with 48th studio album Only Number Ones, featuring covers of artists including the Beatles and Harry Styles Sixty-eight years since he first hit the UK charts, Cliff Richard has become the oldest male artist to ha"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s105",
+   "label": "Solana、ナイジェリア・ポップの定義を変えるYoruPopアーティスト",
+   "artists": [
+    "Solana"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "The Guardian"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-04T12:00:54+00:00",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "title": "The week’s best new tracks and the act you need to know: Solana’s boundary-stretching Nigerian pop",
+     "link": "https://www.theguardian.com/music/2026/dec/04/the-weeks-best-new-tracks-and-the-act-you-need-to-know-solanas-boundary-stretching-nigerian-pop",
+     "published": "2026-12-04T12:00:54+00:00",
+     "summary": "Initially rebuffed as uncommercial, her distinctive blend of chants and hooky synth riffs has seen her declared the mother of YoruPop, winning fans including SZA and Doechii From Lagos, Nigeria Recommended if you like Amaarae, Ibibio Sound "
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s74",
+   "label": "King Gizzard and the Lizard Wizard、ラブ・フォーレイへのアルバム『p(doom)』",
+   "artists": [
+    "King Gizzard and the Lizard Wizard"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "The Guardian"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-04T08:30:39+00:00",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "title": "King Gizzard and the Lizard Wizard are famously versatile – but they stumble on this foray into rave",
+     "link": "https://www.theguardian.com/music/2026/dec/04/king-gizzard-and-the-lizard-wizard-entropy-review",
+     "published": "2026-12-04T08:30:39+00:00",
+     "summary": "(p(doom)) The Australian six-piece have reinvented from psych to thrash, microtonal rock to jazz. Now, on their 29th album – and second this year – Gizz may have reached their limit You can rarely accuse King Gizzard and the Lizard Wizard o"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s5",
+   "label": "Sigur Rós、『Takk…』20周年リマスター版リリース",
+   "artists": [
+    "Sigur Rós"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "indienative"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "indienative"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-05T06:32:46+00:00",
+   "articles": [
+    {
+     "outlet": "indienative",
+     "title": "Sigur Rós、『Takk… 20th Anniversary Remaster (Blu-ray)』をリリース！",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNnB5dTJoRHdaX0FvZGFmLWRHT1V2Y1pWVVZ3WmRqdVBGS0Y4bDV1aEpEOFYtTFV3Z0s5cjB6eGdRdUE2c3VsMHcxdnhlSklteDJpd2NpTVJkd3BHOWxKX0VXSnpjc1hBWUFSY3ItalRyeC05UjBWZHZhVUt6NGJCUA?oc=5",
+     "published": "2026-12-05T06:32:46+00:00",
+     "summary": "Sigur Rós、『Takk… 20th Anniversary Remaster (Blu-ray)』をリリース！ indienative"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s6",
+   "label": "Nine Inch Nails、Coachella 2026ライブ映像公開",
+   "artists": [
+    "Nine Inch Nails"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "indienative"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "indienative"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-05T06:09:53+00:00",
+   "articles": [
+    {
+     "outlet": "indienative",
+     "title": "Nine Inch Noize、Coachella 2026 に出演したライブ映像を公開！",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EaktPMlZMcUhienBRRUdhT21Gd3ZfWTdTTldxQnlUZ1lMTTNGVFJYSTUtU1U4Q3pfTWcxZ2UzVGJHTlQxSXFiOUEtTFVPeVc4ZGVzRlFkMUpxM1hBUEZMam1B?oc=5",
+     "published": "2026-12-05T06:09:53+00:00",
+     "summary": "Nine Inch Noize、Coachella 2026 に出演したライブ映像を公開！ indienative"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s25",
+   "label": "Malcolm Todd、「Earrings」が2年後のグローバルヒット",
+   "artists": [
+    "Malcolm Todd"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-04T19:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "Malcolm Todd’s ‘Earrings’ Got a Second Wind — and Its Long-Game Success Was No Accident",
+     "link": "https://variety.com/2026/music/news/malcolm-todd-earrings-second-wind-hitmakers-1236958334/",
+     "published": "2026-12-04T19:00:00+00:00",
+     "summary": "When Malcolm Todd released “Earrings” on his 2024 mixtape “Sweet Boy,” few could have predicted that it would become a global sensation two years later. But thanks to TikTok virality, the emotionally charged track exploded in 2026, reaching"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s86",
+   "label": "Christoph Schneider、Drumeoでラムシュタインの13曲を演奏",
+   "artists": [
+    "Rammstein"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Consequence"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-04T18:41:52+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "Christoph Schneider Plays Through 13 Rammstein Songs for Drumeo: Watch",
+     "link": "https://consequence.net/2026/12/rammstein-christoph-schneider-drumeo/",
+     "published": "2026-12-04T18:41:52+00:00",
+     "summary": "The drummer shares early stories of the band between performances. Christoph Schneider Plays Through 13 Rammstein Songs for Drumeo: Watch Langdon Hickman"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s37",
+   "label": "Noel Gallagher、Oasisの手書きメモが販売へ",
+   "artists": [
+    "Noel Gallagher"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-04T17:43:07+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Noel Gallagher’s handwritten Oasis lyric sheets go up for sale",
+     "link": "https://www.nme.com/news/music/noel-gallaghers-handwritten-oasis-lyric-sheets-go-up-for-sale-3977829",
+     "published": "2026-12-04T17:43:07+00:00",
+     "summary": "Manuscripts for ‘Don’t Look Back In Anger’, ‘Champagne Supernova’ and more are available for up to £18,500 The post Noel Gallagher’s handwritten Oasis lyric sheets go up for sale appeared first on NME ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s46",
+   "label": "Infinite Machine、15周年で歴史的な15作リリース選集",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Mixmag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-04T15:44:00+00:00",
+   "articles": [
+    {
+     "outlet": "Mixmag",
+     "title": "15 key Infinite Machine releases selected by WOLF",
+     "link": "https://mixmag.net/feature/infinite-machine-15-years-key-releases-playlist",
+     "published": "2026-12-04T15:44:00+00:00",
+     "summary": "The pioneering label's founder. real name Charlie Juárez, marks 15 years with reflections on pivotal records from Infinite Machine's catalogue Continue reading..."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s18",
+   "label": "Mac Miller、『The Divine Feminine Live』コンサート映画化",
+   "artists": [
+    "Mac Miller"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-04T20:40:15+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Mac Miller's 'The Divine Feminine Live' Concert Hits Streaming",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOFJVQ0hXU2hhd2xXczVfaW05ZVktd0UxRDd2VGZ6cTYzMDlENm1qZ3lPVzRpN2RHdkJiQzJnRWwzZF9RNTNoU1pxdUtZWkszdmRheWlfRng3bnd0dkgxQWNma2ktQzlfMEEyQmxKMGJqOXJrWHh6dVV5S2kxR2N0cnFvNU1qYVN6M04xOThrUWVVdVhvTi03UHNieElOQQ?oc=5",
+     "published": "2026-12-04T20:40:15+00:00",
+     "summary": "Mac Miller's 'The Divine Feminine Live' Concert Hits Streaming Complex"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "The Divine Feminine Live – Album by Mac Miller",
+     "link": "https://www.hotnewhiphop.com/1017718-the-divine-feminine-live-mac-miller",
+     "published": "2026-12-04T18:38:09+00:00",
+     "summary": "Amid the tenth anniversary of \"The Divine Feminine,\" the Mac Miller estate has released a live version of the album. The post The Divine Feminine Live – Album by Mac Miller appeared first on HotNewHipHop ."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s45",
+   "label": "Afrika Bambaataa、児童性虐待訴訟で100万ドル支払い命じられる",
+   "artists": [
+    "Afrika Bambaataa"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 0,
+   "outlets": [
+    "Vibe",
+    "XXL"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-04T17:51:57+00:00",
+   "articles": [
+    {
+     "outlet": "XXL",
+     "title": "Man Awarded $10 Million After Suing Afrika Bambaataa for Abuse",
+     "link": "https://www.xxlmag.com/afrika-bambaataa-accuser-awarded-10-million-sexual-abuse/",
+     "published": "2026-12-04T17:51:57+00:00",
+     "summary": "Bambaataa's estate will have to pay up following his death. Continue reading…"
+    },
+    {
+     "outlet": "Vibe",
+     "title": "Afrika Bambaataa Accuser Awarded $10 Million in Child Sex Abuse Lawsuit",
+     "link": "https://www.vibe.com/news/national/afrika-bambaataa-child-sex-abuse-lawsuit-ten-million-1235205847/",
+     "published": "2026-12-04T15:45:00+00:00",
+     "summary": "A Bronx judge signed the ruling five months after the hip-hop pioneer's death"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s90",
+   "label": "Druski、『Collect & Praise』ゴスペルアルバムサプライズドロップ",
+   "artists": [
+    "Druski"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Complex",
+    "Vibe"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-04T17:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Vibe",
+     "title": "Druski Drops Soundtrack for Netflix Comedy Series ‘Collect and Praise’",
+     "link": "https://www.vibe.com/music/music-news/druski-collect-and-praise-comedy-soundtrack-1235205858/",
+     "published": "2026-12-04T17:00:00+00:00",
+     "summary": "The album features Kirk Franklin, Fridayy, Belly Gang Kushington, Jac Ross, Mike Epps, and more"
+    },
+    {
+     "outlet": "Complex",
+     "title": "Druski Surprise-Drops 'Collect & Praise' Gospel Album f/ Kirk Franklin After Netflix Series Debut",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQm5EOVF6bkFQTFJJbGlQSmpRdnRET0hyc3BzUjJYcDdpTzdnZmRNVF9HdmhGOUVfcndVZVVUMmdva0s3NzM1UzVWMGRWRVAyTm0yZlViSmV1TDh0ZDFSSXduM2QwNzEwaXpCaHBLT2N0TGliR3Y2ajc3Sm0wVFdnMGNLak1zWHFfNm84?oc=5",
+     "published": "2026-12-04T05:11:24+00:00",
+     "summary": "Druski Surprise-Drops 'Collect & Praise' Gospel Album f/ Kirk Franklin After Netflix Series Debut Complex"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s31",
+   "label": "Siena Spiro、映画『アベンジャーズ／ドゥームズデイ』劇中歌「The End Of The World」MV公開",
+   "artists": [
+    "Siena Spiro"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Billboard JAPAN",
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "Billboard JAPAN",
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-04T16:00:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "シエナ・スパイロ、映画『アベンジャーズ／ドゥームズデイ』劇中歌「The End Of The World」MV公開",
+     "link": "https://www.billboard-japan.com/d_news/detail/168091",
+     "published": "2026-12-04T16:00:00+09:00",
+     "summary": "2027年開催の【グラミー賞】で＜最優秀新人賞＞にノミネートされた、シエナ・スパイロが、映画『アベンジャーズ／ドゥー…"
+    },
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "シエナ・スパイロ、映画『アベンジャーズ／ドゥームズデイ』に提供した「The End Of The World」を公開",
+     "link": "https://www.udiscovermusic.jp/columns/siena-spiro-releases-the-end-of-the-world-which-she-contributed-to-the-movie-avengers-doomsday",
+     "published": "2026-12-04T08:12:05+00:00",
+     "summary": "英国出身のソングライター、シエナ・スパイロが、2026年12月18日日米同時公開のマーベル・スタジオ映画『アベンジャーズ／ドゥームズデイ』のために特別収録した「The End Of The World」をリリースし、ミュージック・ビデオも公開となった。 The post シエナ・スパイロ、映画『アベンジャーズ／ドゥームズデイ』に提供した「The End Of The World」を公開 appeared first on uDiscoverMusic | 洋楽についての音楽サ"
+    }
+   ],
+   "shortlisted": false
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 3
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 3
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 30
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 7
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "failed",
+   "method": "取得できず",
+   "url": "",
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 54,
+   "kept": 24
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 9
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 29,
+   "kept": 9
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 14
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 6
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 22
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 5
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 5
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 27
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 2
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 24,
+   "kept": 10
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 18,
+   "kept": 9
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 26,
+   "kept": 5
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 34
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 3,
+   "kept": 1
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.creativeman.co.jp/feed/",
+   "fetched": 10,
+   "kept": 2
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 12,
+   "kept": 5
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 32,
+   "kept": 14
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 0
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 44,
+   "kept": 15
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 52,
+   "kept": 14
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 8,
+   "kept": 0
+  }
+ ],
+ "cost": {
+  "usd": 0.3983,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 26222,
+    "output_tokens": 13662
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 20931,
+    "output_tokens": 11001
+   }
+  ]
+ }
+}
