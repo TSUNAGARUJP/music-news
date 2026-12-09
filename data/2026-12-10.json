@@ -1,0 +1,2727 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-09T15:12:04.512030+00:00",
+ "article_count": 319,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "今日はVevoの運営終了、スコットランド最大級のフェスTRNSMTの中止など、音楽業界の仕組みが揺らぐ話題が目立つ。Bad Bunnyの政権批判やBillie Eilishの10年の振り返りなど、アーティスト本人の声も注目を集めている。",
+  "top": [
+   {
+    "id": "s26",
+    "title_ja": "Vevo、17年で運営終了へ。MVはYouTubeに残る",
+    "genre": "POP",
+    "summary_ja": "MV配信会社のVevoが、3月30日で運営を終了すると報じられた。17年の歴史に幕を下ろす。MV自体はYouTube上に残ると伝えられている。",
+    "why_ja": "Billboard、Rolling Stone、Pitchfork、Variety、Consequenceの海外音楽メディア5媒体が報道。YouTubeでおなじみの「VEVO」の終了だけに、MVの見られ方の変化を語れる話題。",
+    "debate_ja": "MVを配信する専門の会社は、もう役目を終えたと思う？",
+    "line_point": "MV配信のVevoが3月30日に運営終了と報道。17年の歴史に幕。MVはYouTubeに残る見込み。",
+    "reels": [
+     {
+      "hook": "あの「VEVO」が終わるって知ってた？",
+      "angle": "Vevo終了の事実→MV専門の会社がなぜ続けられなくなったのかを論点に→自分の見解→MVをどこで見ているかをコメントで募る"
+     },
+     {
+      "hook": "MVの右下のVEVO、実は何だったのか",
+      "angle": "17年間MV配信を担ってきたVevoの役割を解説。運営が終わってもMVはYouTubeに残るとされる点を整理し、今後のMVの見られ方を考える"
+     }
+    ]
+   },
+   {
+    "id": "s18",
+    "title_ja": "Bad Bunny、移民当局の動画への楽曲使用で政権を批判",
+    "genre": "POP",
+    "summary_ja": "トランプ政権が米移民関税執行局（ICE）の宣伝に自身の楽曲を使ったことを受け、Bad Bunnyが政権を痛烈に批判したと報じられている。ホワイトハウスを「コメディ番組」と表現したという。",
+    "why_ja": "Rolling Stone、Variety、Consequenceに加えてNME Japanも報道。Super Bowlのハーフタイムショー以降、大統領との対立が続いていたと伝えられている。",
+    "debate_ja": "アーティストの曲を政府が宣伝に使うのは、アリ？ナシ？",
+    "line_point": "Bad Bunny、ICEの宣伝に自身の曲を使われ政権を批判。ホワイトハウスを「コメディ番組」と表現と報道。",
+    "reels": [
+     {
+      "hook": "自分の曲を政府の宣伝に使われたら？",
+      "angle": "楽曲使用と本人の批判という事実→曲の使い方を誰が決めるべきかを論点に、表現の自由や支持層の見方など複数の立場を紹介→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "Bad Bunnyと政権、対立の流れを整理",
+      "angle": "ICEに批判的だった姿勢、Super Bowlのハーフタイムショー後に大統領の反感を買ったと報じられた経緯、今回の楽曲使用までを時系列で、事実ベースで解説"
+     }
+    ]
+   },
+   {
+    "id": "s22",
+    "title_ja": "スコットランド最大級のフェスTRNSMT、2027年は開催せず",
+    "genre": "POP",
+    "summary_ja": "グラスゴーのTRNSMT Festivalが2027年は開催されないと、主催者が発表した。運営コストの高騰が理由とされている。NME Japanは、フェスが幕を閉じることになると報じている。",
+    "why_ja": "BBCとThe Guardianの一般メディアに加え、MixmagとNME Japanも報道。スコットランド最大級のフェスの中止で、フェスを続けることの難しさを語れる。",
+    "debate_ja": "チケット代の値上げと開催中止、あなたはどっちを選ぶ？",
+    "line_point": "スコットランド最大級のフェスTRNSMTが2027年は開催せず。運営コストの高騰が理由とされる。",
+    "reels": [
+     {
+      "hook": "大型フェスでも続けられない時代？",
+      "angle": "TRNSMT中止の事実→コストが上がったとき、値上げと中止のどちらを選ぶべきかを論点に→自分の見解→好きなフェスに置き換えてコメントで意見を募る"
+     },
+     {
+      "hook": "BBCも報じたフェス中止、何が起きた？",
+      "angle": "スコットランド最大級とされるTRNSMTの概要と、主催者が理由に挙げた運営コストの高騰を解説。フェスの運営にかかるお金の話を分かりやすく整理"
+     }
+    ]
+   },
+   {
+    "id": "s31",
+    "title_ja": "GTA VI効果でCarly Rae Jepsenの2015年曲がHot 100入り",
+    "genre": "POP",
+    "summary_ja": "GTA VIのジェットスキーの場面で使われたCarly Rae Jepsenの「Run Away With Me」が、Billboard Hot 100に初登場した。2015年のアルバム『E·MO·TION』の収録曲。The Guardianは、クリスマス1位も狙えると推している。",
+    "why_ja": "The Guardian、Pitchfork、Consequenceが報道。約10年前の曲がゲーム発でチャートに入った理由を考察できる。",
+    "debate_ja": "ゲームやドラマ発のヒットも、本物のヒットと言える？",
+    "line_point": "GTA VIで使われたCarly Rae Jepsen「Run Away With Me」が、2015年の曲ながらHot 100に初登場。",
+    "reels": [
+     {
+      "hook": "10年前の曲がゲームでチャート入り",
+      "angle": "GTA VIでの使用からHot 100初登場までの事実→タイアップ発のヒットを本物と呼べるかを論点に→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "時間差ヒット、最近また増えてない？",
+      "angle": "発売から約10年後にヒットしたDominic Fike「Babydoll」など過去の事例と比べ、昔の曲が再ヒットする流れを読み解く"
+     }
+    ]
+   },
+   {
+    "id": "s14",
+    "title_ja": "Billie Eilish、音楽活動10年と名声への不安を語る",
+    "genre": "POP",
+    "summary_ja": "Billie Eilishが、10回目となる恒例の「Time Capsule」インタビューで、この10年と名声について振り返った。何年も家からほとんど出られなかった時期を経て、名声への不安を乗り越えたと語ったと報じられている。「文字通り子どもの頃に始まったなんて信じられない」とも話した。",
+    "why_ja": "Vanity Fairの振り返り動画は、公開22時間で約299万回再生。日本でも人気の高いアーティスト本人の告白として注目されている。",
+    "debate_ja": "10代でのブレイクは、幸せ？それとも重荷？",
+    "line_point": "Billie Eilish、恒例インタビューで10年を回顧。家から出られない時期を経て名声への不安を克服と語る。",
+    "reels": [
+     {
+      "hook": "子どもで世界的スターになるって幸せ？",
+      "angle": "インタビューの内容という事実→若くしてブレイクすることの光と影を論点に→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "同じ質問に10年答えてきたBillie",
+      "angle": "毎年同じ質問に答える「Time Capsule」企画の面白さを紹介し、10年分の答えの変化から成長を読み解く"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [
+    {
+     "id": "s5",
+     "title_ja": "Thomas Bangalter、京都のフェスをキュレーション",
+     "note": "Daft PunkのThomas Bangalterが、京都のフェスKyotophonieのキュレーターに。"
+    },
+    {
+     "id": "s6",
+     "title_ja": "Marshmello、NBAオールスターの無料公演に出演",
+     "note": "Marshmelloが、フェニックスで行われるNBAオールスター週末の無料公演でヘッドライナーを務める。"
+    }
+   ],
+   "POP": [
+    {
+     "id": "s39",
+     "title_ja": "Mariah Carey、クリスマス曲の著作権訴訟で勝訴",
+     "note": "Mariah Careyが著作権訴訟に勝訴し、約60万ドルの弁護士費用を得たと報じられた。"
+    },
+    {
+     "id": "s21",
+     "title_ja": "Spotify、従業員約400人を削減",
+     "note": "Spotifyが従業員約400人、全体の約5%を削減。"
+    }
+   ],
+   "Hip-Hop": [
+    {
+     "id": "s37",
+     "title_ja": "Don Toliver、Spotify最多再生のラップアルバムに",
+     "note": "Don ToliverがDrakeを抑え、2026年にSpotifyで最も再生されたラップアルバムに。"
+    },
+    {
+     "id": "s60",
+     "title_ja": "2 Chainz、事故後にオバマ夫妻からメッセージ",
+     "note": "交通事故から回復中の2 Chainzに、オバマ夫妻からメッセージと花が届いた。"
+    }
+   ],
+   "Other": [
+    {
+     "id": "s19",
+     "title_ja": "オバマ元大統領、2026年のお気に入り曲を発表",
+     "note": "Beyoncé、Don Toliver、Tinashe、Bruce Springsteenらが入った、元大統領の選曲リストをネタにできる。"
+    },
+    {
+     "id": "s16",
+     "title_ja": "Fleetwood Mac、記録映画でスタジオ再会",
+     "note": "Lindsey Buckinghamの解雇から8年、存命メンバー3人がスタジオで再会した裏話をネタにできる。"
+    },
+    {
+     "id": "s64",
+     "title_ja": "Fyre Festival復活を追うドキュメンタリー",
+     "note": "悪名高いフェスの復活を目指すBilly McFarlandと、ホンジュラスでの新事業への転身という裏話。"
+    }
+   ]
+  },
+  "japan_tours": [
+   {
+    "id": "s81",
+    "title_ja": "ApolloRed1、2027年1月に初来日公演",
+    "note": "1月17日、渋谷HARLEM。MIKADO、kegøn、Hezron、Nust Bらが出演。HISPLINTERが開催。"
+   },
+   {
+    "id": "s76",
+    "title_ja": "Party Dozen、2027年2月に来日公演決定",
+    "note": "オーストラリアの即興ノイズ・ユニット。"
+   },
+   {
+    "id": "s7",
+    "title_ja": "Larry Carlton、ビルボードライブで来日公演",
+    "note": "ビルボードライブ横浜・大阪での公演。セットリストのまとめが公開された。"
+   },
+   {
+    "id": "s80",
+    "title_ja": "Fontaines D.C.、来日公演記念キャンペーン開催",
+    "note": "タワーレコードで開催。最新アルバムの購入者に先着で特典をプレゼント。"
+   },
+   {
+    "id": "s73",
+    "title_ja": "Kelly Lee Owens、12月にDJで来日公演決定",
+    "note": ""
+   },
+   {
+    "id": "s82",
+    "title_ja": "Steve Angello、12月に8年ぶりの単独来日",
+    "note": "12月18日、新宿ZEROTOKYOに出演。Swedish House Mafiaのメンバー。"
+   },
+   {
+    "id": "s83",
+    "title_ja": "Lee Hanbin、2027年1月に初の日本ソロ公演",
+    "note": "公演名「DIVE INTO YOU」。1月21日から3日間、渋谷で全6公演。FANTASY BOYS出身。"
+   },
+   {
+    "id": "s84",
+    "title_ja": "Radiohead、19年ぶりの単独来日公演が決定",
+    "note": "計5公演。チケットの種類なども発表された。"
+   }
+  ],
+  "tour_candidates": 14
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s22",
+   "label": "Glasgow's TRNSMT Festival will not return in 2027",
+   "artists": [],
+   "genre": "POP",
+   "kind": "festival",
+   "talk": 2,
+   "outlets": [
+    "BBC",
+    "Mixmag",
+    "NME Japan",
+    "The Guardian"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [
+    "BBC",
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 6,
+   "latest": "2026-12-09T14:21:00+00:00",
+   "articles": [
+    {
+     "outlet": "Mixmag",
+     "title": "Glasgow's TRNSMT Festival will not return in 2027",
+     "link": "https://mixmag.net/read/glasgow-trnsmt-cancelled-axed-2027-nine-years-news",
+     "published": "2026-12-09T14:21:00+00:00",
+     "summary": "Organisers have cited soaring operating costs behind their decision to axe one of Scotland's biggest music festivals Continue reading..."
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "トランスミット・フェスティバル、2027年は開催されず幕を閉じることに",
+     "link": "https://nme-jp.com/news/175117/",
+     "published": "2026-12-09T09:00:55+00:00",
+     "summary": "トランスミット・フェスティバルは今後は開催されず、幕を閉じることとなっている。"
+    },
+    {
+     "outlet": "BBC",
+     "title": "TRNSMT organisers axe Scotland's biggest music festival",
+     "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-08T17:51:37+00:00",
+     "summary": "DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event."
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Scotland’s biggest music festival axed, TRNSMT organisers announce",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/08/scotland-biggest-music-festival-trnsmt-axed-organisers-announce",
+     "published": "2026-12-08T16:34:41+00:00",
+     "summary": "More comes after Doof in the Park festival in Dundee and Womad in Glasgow were also cancelled over low ticket sales Scotland’s biggest music festival, TRNSMT, has been axed, its organisers have announced. The annual event was a fixture in S"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s42",
+   "label": "James Taylor's Berkshires home destroyed by fire",
+   "artists": [
+    "James Taylor"
+   ],
+   "genre": "Other",
+   "kind": "health",
+   "talk": 2,
+   "outlets": [
+    "AP通信",
+    "BBC",
+    "Rolling Stone"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "AP通信",
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 5,
+   "latest": "2026-12-08T22:02:35+00:00",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "title": "Grammy-winning singer James Taylor's Massachusetts home destroyed by fire",
+     "link": "https://www.bbc.co.uk/news/articles/crn80p69py9no?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-08T22:02:35+00:00",
+     "summary": "The musician was not home at the time of the blaze, according to his representatives."
+    },
+    {
+     "outlet": "AP通信",
+     "title": "Fire destroys Massachusetts home owned by singer James Taylor",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYnZFdEp3UTJrQ0MtNzJzRlJ3aEo3dUNKYmJKUnQ4MDdBOXNQa2hycTFOLTVzLU9aSnBLMFNpS1h2NG50aXpTWGlTY2Z5Zkc4dGk0Qko0SjNzeXgzOGxkRTl4emp3NmhSUi1FTTBWVDFkdmhDdk84WEZzUGpKNzltQzZaa2xKTTJqYlRNWVJZd0VNLTljY2dFVFYwQkZ4Zw?oc=5",
+     "published": "2026-12-08T19:55:00+00:00",
+     "summary": "Fire destroys Massachusetts home owned by singer James Taylor AP News"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "James Taylor’s Berkshires Home Burns Down in ‘Catastrophic’ Fire",
+     "link": "https://www.rollingstone.com/music/music-news/james-taylor-home-fire-1235671616/",
+     "published": "2026-12-08T15:18:21+00:00",
+     "summary": "A rep told Rolling Stone that the musician, his family, and their pugs are safe"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "hU0p5sTMA_0",
+    "title": "James Taylor's $3.7M Massachusetts Mansion a 'Total Loss' After Massive Fire Breaks Out",
+    "channel": "Entertainment Tonight",
+    "published": "2026-12-08T22:30:17Z",
+    "hours_since": 17,
+    "views": 79552,
+    "url": "https://www.youtube.com/watch?v=hU0p5sTMA_0",
+    "views_per_hour": 4680
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s26",
+   "label": "Vevo music video platform shutting down in March 2027",
+   "artists": [],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 2,
+   "outlets": [
+    "Billboard",
+    "Consequence",
+    "Pitchfork",
+    "Rolling Stone",
+    "Variety"
+   ],
+   "n_outlets": 5,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 5,
+   "score": 5,
+   "latest": "2026-12-08T21:16:22+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+     "link": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+     "published": "2026-12-08T21:16:22+00:00",
+     "summary": "That's right, on YouTube"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Vevo Is Shutting Down After 17 Years",
+     "link": "https://pitchfork.com/story/vevo-is-shutting-down-after-17-years/",
+     "published": "2026-12-08T19:47:39+00:00",
+     "summary": "The music video company will shutter on March 30"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Music Video Company Vevo Shutting Down in 2027",
+     "link": "https://consequence.net/2026/12/vevo-shutting-down-2027/",
+     "published": "2026-12-08T18:39:27+00:00",
+     "summary": "The digital video platform will close its operations by March 30th, though artists' videos will remain on YouTube. Music Video Company Vevo Shutting Down in 2027 Eddie Fu"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Vevo Shutting Down: Music Video Hosting Service to End Operations After 17 Years",
+     "link": "https://variety.com/2026/music/news/vevo-shutting-down-music-video-platform-closing-1236968966/",
+     "published": "2026-12-08T18:08:32+00:00",
+     "summary": "Vevo, a company that provided music videos and live performances to YouTube, announced that it is ceasing operations in 2027. The announcement came from a press release from Vevo’s Board of Directors on Dec. 8. “Vevo will wind down operatio"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Music Video Company VEVO to Shut Down",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jYUNlRFF3d0dDZzNYSjBPVE5tVzU4anl0NS0zbGpBUHJScFJwRXppYnJoNWJMMlFmTWNfS29PQ1QwRVV4TVVfMUZHaVBCZVFiT2dIaXFlSC01STJmMXJiMVpjMHhEdTBOcUs2aWZNd2FzUmR0RGFsMw?oc=5",
+     "published": "2026-12-08T17:26:39+00:00",
+     "summary": "Music Video Company VEVO to Shut Down Billboard"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s18",
+   "label": "Bad Bunny criticizes Trump administration for using his music in deportation video",
+   "artists": [
+    "Bad Bunny"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "Consequence",
+    "NME Japan",
+    "Rolling Stone",
+    "Variety"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 4,
+   "latest": "2026-12-09T10:00:49+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "バッド・バニー、自身の楽曲を米移民関税執行局の動画に使用したドナルド・トランプ政権を批判",
+     "link": "https://nme-jp.com/news/175137/",
+     "published": "2026-12-09T10:00:49+00:00",
+     "summary": "バッド・バニーはドナルド・トランプ政権がアメリカ移民関税執行局のプロモーションに自身の楽曲を使ったことを受けて痛烈に批判している。"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Bad Bunny Rips Trump Administration For Turning Government “Into a Fucking Comedy Show”",
+     "link": "https://consequence.net/2026/12/bad-bunny-rips-trump-administration/",
+     "published": "2026-12-09T02:43:03+00:00",
+     "summary": "Bad Bunny has been critical of ICE and drew the president's ire throughout the year, especially after the musician's Super Bowl Halftime Show. Bad Bunny Rips Trump Administration For Turning Government “Into a Fucking Comedy Show” Travis Bl"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Bad Bunny Blasts Donald Trump’s White House as a ‘F–ing Comedy Show’ for Using His Music to Promote ICE Deportations",
+     "link": "https://variety.com/2026/music/news/bad-bunny-donald-trump-white-house-comedy-show-1236969166/",
+     "published": "2026-12-08T21:37:03+00:00",
+     "summary": "Bad Bunny slammed Donald Trump’s White House during an interview with Time magazine, which named the music superstar its icon of 2026. Trump repeatedly targeted Bad Bunny in the early months of the year due to his performance at the Super B"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Bad Bunny Calls White House a ‘F-cking Comedy Show’ for Using His Music on Social Media",
+     "link": "https://www.rollingstone.com/music/music-news/bad-bunny-trump-white-house-music-social-media-video-1235671752/",
+     "published": "2026-12-08T17:08:51+00:00",
+     "summary": "The Puerto Rican star said he was unaware the administration put “La Mudanza” in a deportation video until after the song was removed"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s17",
+   "label": "NewJeans confirm 2027 album as duo, Hanni and Minji pursue solo/acting",
+   "artists": [
+    "NewJeans"
+   ],
+   "genre": "POP",
+   "kind": "announcement",
+   "talk": 2,
+   "outlets": [
+    "Complex",
+    "NME",
+    "Pitchfork",
+    "Rolling Stone"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 4,
+   "score": 4,
+   "latest": "2026-12-09T09:40:55+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "NewJeans confirm new album is coming in 2027",
+     "link": "https://www.nme.com/news/music/newjeans-confirm-new-album-is-coming-in-2027-3978283",
+     "published": "2026-12-09T09:40:55+00:00",
+     "summary": "Haerin and Hyein will release new music as NewJeans, while Hanni will embark on a solo career and Minji will pursue acting The post NewJeans confirm new album is coming in 2027 appeared first on NME ."
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "NewJeans to Return as a Duo With a New Album in 2027",
+     "link": "https://www.rollingstone.com/music/music-news/newjeans-duo-new-album-2027-1235672456/",
+     "published": "2026-12-08T23:03:15+00:00",
+     "summary": "The K-pop girl group, which began with five members, now comprises Haerin and Hyein"
+    },
+    {
+     "outlet": "Complex",
+     "title": "NewJeans' Minji and Hanni Reportedly Asked to Stay Involved Before Label Announced Duo Comeback",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTzlsaXQ0aDJqdDdUZU1teGRvNUU5cTVRLUI5cVprVmFldy1rTGgtYy16a0U0Q0p2a2oyT0hBTVR3TjNEQVZCb0JYMVh1Mkk4eF8zXzhaOFVOYjZXQklQbWllWmFZSUhQSVc1QmIydW1ocTg2U1FNa3hUMXpqendrRXdna2s?oc=5",
+     "published": "2026-12-08T22:15:56+00:00",
+     "summary": "NewJeans' Minji and Hanni Reportedly Asked to Stay Involved Before Label Announced Duo Comeback Complex"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "NewJeans to Continue as a Duo After Label Fallout",
+     "link": "https://pitchfork.com/story/newjeans-to-continue-as-a-duo-after-label-fallout/",
+     "published": "2026-12-08T15:29:11+00:00",
+     "summary": "The band’s label (and perpetual antagonist) ADOR says Haerin and Hyein will release an album in 2027"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s41",
+   "label": "Pink files for divorce from Carey Hart after 21 years",
+   "artists": [
+    "Pink"
+   ],
+   "genre": "POP",
+   "kind": "health",
+   "talk": 2,
+   "outlets": [
+    "AP通信",
+    "Rolling Stone"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "AP通信"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-12-08T20:24:00+00:00",
+   "articles": [
+    {
+     "outlet": "AP通信",
+     "title": "Pink files for divorce from Carey Hart after nearly 21 years of marriage",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPazk1S0xyQkNreFo5NXhQRWlVcUV1WGNfOGVTQ0JtdmFKYl9TQnVTazB5cmwtdzJLWWVmNlYzeHlReHdFd29uSlJhRU05SnNwVWVMRU4wbkpib2hnUUJubTJMQkxmNDJ5MUEtM2s2Xy1mUmpRTzVGVk1VbDVxU002akRfbTl2ZHNIcHp2Q2NzbkkwdTQ?oc=5",
+     "published": "2026-12-08T20:24:00+00:00",
+     "summary": "Pink files for divorce from Carey Hart after nearly 21 years of marriage AP News"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Pink Files for Divorce From Carey Hart After Nearly 21 Years of Marriage",
+     "link": "https://www.rollingstone.com/music/music-news/pink-carey-hart-divorce-filing-1235671979/",
+     "published": "2026-12-08T16:44:45+00:00",
+     "summary": "Singer denied the couple was separating in February"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "f7V6nnxrYcA",
+    "title": "Pink, Carey Hart Speak Out After She Files for Divorce | E! News",
+    "channel": "E! News",
+    "published": "2026-12-08T17:31:12Z",
+    "hours_since": 22,
+    "views": 46875,
+    "url": "https://www.youtube.com/watch?v=f7V6nnxrYcA",
+    "views_per_hour": 2131
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s31",
+   "label": "Carly Rae Jepsen's 'Run Away With Me' debuts on Hot 100 via GTA VI",
+   "artists": [
+    "Carly Rae Jepsen"
+   ],
+   "genre": "POP",
+   "kind": "chart",
+   "talk": 1,
+   "outlets": [
+    "Consequence",
+    "Pitchfork",
+    "The Guardian"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 4,
+   "latest": "2026-12-08T17:22:58+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut After GTA 6 Needle Drop",
+     "link": "https://consequence.net/2026/12/carly-rae-jepsen-run-away-with-me-hot-100-gta-6/",
+     "published": "2026-12-08T17:22:58+00:00",
+     "summary": "The E·MO·TION bop soundtracks a a joyous jet ski sequence. Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut After GTA 6 Needle Drop Eddie Fu"
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Grand Theft Auto VI has driven Carly Rae Jepsen’s lost 2015 banger into the charts. Now let’s get her to Christmas No 1!",
+     "link": "https://www.theguardian.com/music/2026/dec/08/grand-theft-auto-vi-has-driven-carly-rae-jepsens-lost-2015-banger-into-the-charts-now-lets-get-her-to-christmas-no-1",
+     "published": "2026-12-08T16:00:43+00:00",
+     "summary": "Soundtracking jetski fun in GTA has finally given Run Away With Me the success it deserves. Let’s not stop there: Jepsen’s sax-addled cult classic is the perfect festive chart-topper – especially once you realise it’s about eloping with San"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut Thanks to GTA VI",
+     "link": "https://pitchfork.com/story/carly-rae-jepsens-run-away-with-me-makes-hot-100-debut-thanks-to-gta-vi/",
+     "published": "2026-12-08T14:12:01+00:00",
+     "summary": "\"Take us to the feeling” —Vice City Council"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s60",
+   "label": "2 Chainz receives message from the Obamas after car accident",
+   "artists": [
+    "2 Chainz"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "health",
+   "talk": 2,
+   "outlets": [
+    "HotNewHipHop",
+    "XXL"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-08T23:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "2 Chainz Receives Special Message From The Obamas Following Car Accident",
+     "link": "https://www.hotnewhiphop.com/1017944-2-chainz-message-obamas",
+     "published": "2026-12-08T23:30:00+00:00",
+     "summary": "2 Chainz was recently in a car accident, and amidst his recovery, he got a special message from the Obamas. The post 2 Chainz Receives Special Message From The Obamas Following Car Accident appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "XXL",
+     "title": "2 Chainz Receives Heartfelt Message and Flowers From the Obamas",
+     "link": "https://www.xxlmag.com/2-chainz-barack-michelle-obama-message-cybertruck-crash/",
+     "published": "2026-12-08T20:56:59+00:00",
+     "summary": "The accident happened just over two weeks ago. Continue reading…"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s21",
+   "label": "Spotify lays off 400 employees amid cost restructuring",
+   "artists": [],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 2,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-09T11:56:52+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "Spotify Lays Off 400 Employees, Cutting 5% of Workforce",
+     "link": "https://variety.com/2026/music/news/spotify-layoffs-400-employees-1236969849/",
+     "published": "2026-12-09T11:56:52+00:00",
+     "summary": "Music and audio streaming giant Spotify is cutting 400 employees, or approximately 5% of its headcount, as the company looks to “better align operations with its strategic priorities.” The company, which made the disclosure in an SEC filing"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s59",
+   "label": "Jackson Wang donates $100,000 to slain NYC chef's family",
+   "artists": [
+    "Jackson Wang"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-09T02:01:54+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Jackson Wang Mourns Slain NYC Chef Jacky Liang, Donates $100,000 to Family’s Gofundme",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVoxYnRvd0dlT1JmMjVJZkQ0cm1Kd1ZXZ29CdVRlVjREU0RVbnZTRXE1N2oyTTVJUXBGQTBFd3hIWkswcGlod3V0Qzc0dUcwUGRnQVc3b3FvSWt5Rm55NkJGR1VsNmM1OENtcGg2OTE3V0lvdnR0bHB0eFh4aGhPODNTZl9Wd2UwYzlkWEh6QmdjZw?oc=5",
+     "published": "2026-12-09T02:01:54+00:00",
+     "summary": "Jackson Wang Mourns Slain NYC Chef Jacky Liang, Donates $100,000 to Family’s Gofundme Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s39",
+   "label": "Mariah Carey wins copyright case over 'All I Want for Christmas'",
+   "artists": [
+    "Mariah Carey"
+   ],
+   "genre": "POP",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "Vibe"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-08T16:20:01+00:00",
+   "articles": [
+    {
+     "outlet": "Vibe",
+     "title": "Mariah Carey Scores Nearly $600k in Legal Fees After “All I Want For Christmas Is You” Copyright Win",
+     "link": "https://www.vibe.com/music/music-news/mariah-carey-600k-legal-fees-win-1235206204/",
+     "published": "2026-12-08T16:20:01+00:00",
+     "summary": "Andy Stone unsuccessfully sued Carey for $20 million, claiming her holiday hit copied his 1980s song of the same name"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s55",
+   "label": "Carl Craig joins class action lawsuit against Suno AI",
+   "artists": [
+    "Carl Craig"
+   ],
+   "genre": "Dance",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "Mixmag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-08T14:59:00+00:00",
+   "articles": [
+    {
+     "outlet": "Mixmag",
+     "title": "Carl Craig joins class action image rights lawsuit against Suno",
+     "link": "https://mixmag.net/read/carl-craig-named-class-action-lawsuit-against-ai-music-firm-suno-news",
+     "published": "2026-12-08T14:59:00+00:00",
+     "summary": "Court documents claim that the AI music firm generates \"musician-based output\" when users search specific artists' names Continue reading..."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s48",
+   "label": "JADE speaks on going solo after Little Mix",
+   "artists": [
+    "JADE"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-09T14:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "JADE on Going Solo After Little Mix & ‘Angel of My Dreams’ Going Viral | On The Record",
+     "link": "https://www.billboard.com/video/jade-solo-after-little-mix-angel-my-dreams-on-the-record/",
+     "published": "2026-12-09T14:00:00+00:00",
+     "summary": "JADE opens up about going solo after Little Mix and how “Angel of My Dreams” exploded with a major second life after Kylie Jenner’s Victoria’s Secret Fashion Show moment. On this episode of Billboard’s On the Record, JADE gets real about bu"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s14",
+   "label": "Billie Eilish reflects on decade in music in Time Capsule interview",
+   "artists": [
+    "Billie Eilish"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-09T11:37:52+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Billie Eilish reflects on fame and a decade in music in 10th annual ‘Time Capsule’ interview: “It’s crazy that this all started when I was literally a child”",
+     "link": "https://www.nme.com/news/music/billie-eilish-fame-decade-in-music-time-capsule-interview-started-literally-child-3978324",
+     "published": "2026-12-09T11:37:52+00:00",
+     "summary": "The singer has spoken about overcoming her anxieties around fame after spending years barely leaving her house The post Billie Eilish reflects on fame and a decade in music in 10th annual ‘Time Capsule’ interview: “It’s crazy that this all "
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "KYTr1BAa9bU",
+    "title": "A Look Back at 10 Years of Billie Eilish | Vanity Fair",
+    "channel": "Vanity Fair",
+    "published": "2026-12-08T17:00:12Z",
+    "hours_since": 22,
+    "views": 2991938,
+    "url": "https://www.youtube.com/watch?v=KYTr1BAa9bU",
+    "views_per_hour": 135997
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s43",
+   "label": "Molly Santana announces 2027 BLACK PUNK tour",
+   "artists": [
+    "Molly Santana"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "tour",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop",
+    "The Fader"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-09T09:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Molly Santana Sets Black Punk Tour Dates After North West Run Falls Through",
+     "link": "https://allhiphop.com/news/molly-santana-black-punk-tour-dates/",
+     "published": "2026-12-09T09:00:00+00:00",
+     "summary": "Molly Santana maps a spring run from Arizona to Los Angeles after her planned summer dates with North West fell through."
+    },
+    {
+     "outlet": "The Fader",
+     "title": "Molly Santana announces 2027 BLACK PUNK tour",
+     "link": "https://www.thefader.com/2026/12/08/molly-santana-black-punk-2027-tour-dates-tickets",
+     "published": "2026-12-08T14:58:27-05:00",
+     "summary": "The rapper begins her 16-night North American run in March."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s37",
+   "label": "Don Toliver tops Spotify's most-streamed rap albums of 2026",
+   "artists": [
+    "Don Toliver"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "chart",
+   "talk": 0,
+   "outlets": [
+    "HotNewHipHop",
+    "XXL"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-08T22:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Don Toliver Beats Out Drake For Spotify’s Most-Streamed Rap Album",
+     "link": "https://www.hotnewhiphop.com/1017941-don-toliver-beats-drake-spotify-list",
+     "published": "2026-12-08T22:00:00+00:00",
+     "summary": "Spotify has revealed its 10 most-streamed rap albums of 2026, and Drake got outplayed by none other than Don Toliver. The post Don Toliver Beats Out Drake For Spotify’s Most-Streamed Rap Album appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "XXL",
+     "title": "Drake Named Most-Streamed Rapper, Don Toliver Most-Streamed Album",
+     "link": "https://www.xxlmag.com/drake-most-streamed-rapper-don-toliver-octane-album-2026/",
+     "published": "2026-12-08T21:52:39+00:00",
+     "summary": "Drizzy and Don earn year-end Spotify achievements. Continue reading…"
+    }
+   ],
+   "chart": [
+    {
+     "id": "OkWueN59pWM",
+     "title": "NEW LIFE (feat. Ye)",
+     "channel": "Don Toliver - Topic",
+     "published": "2026-12-04T05:00:17Z",
+     "hours_since": 130,
+     "views": 1286368,
+     "url": "https://www.youtube.com/watch?v=OkWueN59pWM",
+     "region": "US",
+     "rank": 13
+    },
+    {
+     "id": "GgyS2xBpSXg",
+     "title": "Don Toliver - VOGUE (feat. Tame Impala & FKA twigs) [Official Visualizer]",
+     "channel": "Don Toliver",
+     "published": "2026-12-04T05:00:16Z",
+     "hours_since": 130,
+     "views": 3678152,
+     "url": "https://www.youtube.com/watch?v=GgyS2xBpSXg",
+     "region": "GB",
+     "rank": 25
+    }
+   ],
+   "video": {
+    "id": "OkWueN59pWM",
+    "title": "NEW LIFE (feat. Ye)",
+    "channel": "Don Toliver - Topic",
+    "published": "2026-12-04T05:00:17Z",
+    "hours_since": 130,
+    "views": 1286368,
+    "url": "https://www.youtube.com/watch?v=OkWueN59pWM",
+    "region": "US",
+    "rank": 13
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s34",
+   "label": "Movement 2027 reveals phase-one lineup with genre icons",
+   "artists": [
+    "Amelie Lens",
+    "Richie Hawtin",
+    "Adam Beyer",
+    "Carl Craig"
+   ],
+   "genre": "Dance",
+   "kind": "festival",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "EDM.com"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-08T18:53:50+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Movement 2027 Reveals Phase-One Lineup Featuring Genre Titans & Festival First-Timers",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWVDSlpyRGZ0aVl0NHpXNlpOMDg3Y2p5bmdEMURGbmczOC1YSGFXNVlUNmhURnY3NWVEdHNUUzRZS255bnpoMUZRdWJuOS16NnpqZmdJa0hIYWVtTG5wVUJxaTJuamNJRjFDU1NqZm5KMTIxVU5DMElZd2hTRE55MkxGYkhERUxVTGpXd0JrSDk3WW5JQWdaVnNn?oc=5",
+     "published": "2026-12-08T18:53:50+00:00",
+     "summary": "Movement 2027 Reveals Phase-One Lineup Featuring Genre Titans & Festival First-Timers Billboard"
+    },
+    {
+     "outlet": "EDM.com",
+     "title": "Amelie Lens, Richie Hawtin and More Announced for 2027 Movement Festival Lineup",
+     "link": "https://edm.com/events/movement-festival-2027-lineup/",
+     "published": "2026-12-08T18:08:38+00:00",
+     "summary": "The Movement 2027 lineup also features performances from Interplanetary Criminal, Adam Beyer, Carl Craig, MK and more. The post Amelie Lens, Richie Hawtin and More Announced for 2027 Movement Festival Lineup appeared first on EDM ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s30",
+   "label": "Mariah Carey returns to Super Bowl stage after 25 years",
+   "artists": [
+    "Mariah Carey"
+   ],
+   "genre": "POP",
+   "kind": "announcement",
+   "talk": 0,
+   "outlets": [
+    "CNN"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "CNN"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-08T10:39:15+00:00",
+   "articles": [
+    {
+     "outlet": "CNN",
+     "title": "‘It’s time!’ Mariah Carey is returning to the Super Bowl stage after 25 years",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2NlT0s4V0I2U19uODgtUU1UUlJfVFVzbkstaDM1clU1UXcydUpiNkdHYWhXbFVoRkZWczYwaTVpcDBFSlFTMDM3N3AzTmJhbnJsVGhHdHhMbDBXNkNzZFJKRFBEc2pBWnBvSmdPelVzUjltb1Y3Z1NoMFhOZk9DTHF3aEgyVTN4cE95RHV6RTU2RWJLTmRJ?oc=5",
+     "published": "2026-12-08T10:39:15+00:00",
+     "summary": "‘It’s time!’ Mariah Carey is returning to the Super Bowl stage after 25 years CNN"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s3",
+   "label": "Chuyín announces first US headlining tour 2027",
+   "artists": [
+    "Chuyín"
+   ],
+   "genre": "POP",
+   "kind": "tour",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-09T15:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Chuyín Announces First U.S. Headlining Tour: Here Are the Dates",
+     "link": "https://www.billboard.com/music/latin/chuyin-announces-first-united-states-headlining-tour-dates-1236399982/",
+     "published": "2026-12-09T15:00:00+00:00",
+     "summary": "The masked música mexicana breakout star will embark on his 13-date Rehabilitado Tour in February 2027."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s49",
+   "label": "Position Music renews publishing pact with Tinashe",
+   "artists": [
+    "Tinashe"
+   ],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-09T15:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Position Music Renews Publishing Pact With ‘Popstar’ Tinashe",
+     "link": "https://www.billboard.com/pro/position-music-renews-publishing-pact-popstar-tinashe/",
+     "published": "2026-12-09T15:00:00+00:00",
+     "summary": "The singer-songwriter initially signed with the company in 2024."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s36",
+   "label": "Ludacris, Davido and Organized Noize added to 2027 Black Music Walk of Fame",
+   "artists": [
+    "Ludacris",
+    "Davido",
+    "Organized Noize"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "award",
+   "talk": 0,
+   "outlets": [
+    "Vibe"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-09T14:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Vibe",
+     "title": "Ludacris, Davido, and Organized Noize Join Black Music & Entertainment Walk of Fame’s 2027 Class",
+     "link": "https://www.vibe.com/music/music-news/ludacris-davido-organized-noize-bmewof-2027-class-1235206146/",
+     "published": "2026-12-09T14:00:00+00:00",
+     "summary": "The Atlanta landmark's Black History Month induction ceremony returns Feb. 11 after last year's event was postponed"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s50",
+   "label": "Dystinct becomes most-streamed artist performing in Arabic on Spotify",
+   "artists": [
+    "Dystinct"
+   ],
+   "genre": "POP",
+   "kind": "award",
+   "talk": 0,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-09T14:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "Moroccan-Belgian Singer Dystinct, the Most Streamed Artist Performing in Arabic on Spotify, Signs With WME (EXCLUSIVE)",
+     "link": "https://variety.com/2026/music/global/dystinct-signs-wme-1236969861/",
+     "published": "2026-12-09T14:00:00+00:00",
+     "summary": "Moroccan-Belgian singer Dystinct, who recently became the most streamed artist singing in Arabic on Spotify with 2 billion streams, has signed with WME for worldwide representation in all areas. Born Iliass Mansouri near Antwerp, Belgium to"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s5",
+   "label": "Daft Punk's Thomas Bangalter to curate Kyotophonie festival 2027",
+   "artists": [
+    "Thomas Bangalter"
+   ],
+   "genre": "Dance",
+   "kind": "festival",
+   "talk": 0,
+   "outlets": [
+    "Mixmag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-09T12:40:00+00:00",
+   "articles": [
+    {
+     "outlet": "Mixmag",
+     "title": "Daft Punk’s Thomas Bangalter to curate music festival in Japan",
+     "link": "https://mixmag.net/read/daft-punk-thomas-bangalter-curate-japanese-music-festival-news",
+     "published": "2026-12-09T12:40:00+00:00",
+     "summary": "He's set to curate a variety of musical experiences for biannual Kyoto festival Kyotophonie next year Continue reading..."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s6",
+   "label": "Marshmello to headline free NBA All-Star concert in Phoenix",
+   "artists": [
+    "Marshmello"
+   ],
+   "genre": "Dance",
+   "kind": "tour",
+   "talk": 0,
+   "outlets": [
+    "Your EDM"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-09T12:25:29+00:00",
+   "articles": [
+    {
+     "outlet": "Your EDM",
+     "title": "Marshmello to Headline Free NBA All-Star Weekend Concert in Phoenix",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONHRWb0Y2cU1lV3ZzX3F4S0YybjhpNF9hTUJaSUNnTjdoRmp0SksxcEUweU80aDM2aXMycnNTRVVMVUxfdWI4Qy11al8yMVlpQnFpOTBEbzhwcGs5M1NNT2xpYVhVU29UR3p4NXYwZzFlaU9wZ3lPWnhuNFE3MzhmRC1HWDdkUlFHc2thYzZxVGdDdXVsYXlIdEw5WF91WGFTWWpsdTBB?oc=5",
+     "published": "2026-12-09T12:25:29+00:00",
+     "summary": "Marshmello to Headline Free NBA All-Star Weekend Concert in Phoenix Your EDM"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s0",
+   "label": "TUIDE holds first Japan solo event in Ikebukuro",
+   "artists": [
+    "TUIDE"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Billboard JAPAN",
+    "Yahoo!ニュース",
+    "日刊スポーツ",
+    "ｄメニューニュース"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [
+    "Billboard JAPAN",
+    "Yahoo!ニュース",
+    "日刊スポーツ",
+    "ｄメニューニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-09T14:50:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "＜レポート＞TUIDE、初の日本単独イベント開催 日本での本格始動に期待高まる",
+     "link": "https://www.billboard-japan.com/d_news/detail/168219",
+     "published": "2026-12-09T14:50:00+09:00",
+     "summary": "7人組ガールグループのTUIDEが、12月8日に東京・池袋サンシャインシティ 噴水広場にて初の日本での単独イベント【…"
+    },
+    {
+     "outlet": "ｄメニューニュース",
+     "title": "TUIDE、来日初の単独イベントはファンで埋め尽くされた「皆さんを笑顔にできるよう頑張る」",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVkN0S2x5QmFINkUxTzhYYS1IV21mUV9iaXduaHhCOS0xem5KdUs2cFgwclBHdnNHd0VMRFRRb2c2Sk0taFo5dzRjSURjb0tacFEyUU9rOWJtX1JPQTVOSXJIcHpZR3ZCYXNiQThvRFRvM3VuRFRZVUlVdHk2cnJVYk1UT0kxcWhoRmlTeWpieTZUYUJQNzhlbG5pdklFeHNOZUwtSdIBpAFBVV95cUxNVkN0S2x5QmFINkUxTzhYYS1IV21mUV9iaXduaHhCOS0xem5KdUs2cFgwclBHdnNHd0VMRFRRb2c2Sk0taFo5dzRjSURjb0tacFEyUU9rOWJtX1JPQTVOSXJIcHpZR3ZCYXNiQThvRFRvM3VuRFRZVUlVdHk2cnJVYk1UT0kxcWhoRmlTeWpieTZUYUJQNzhlbG5pdklFeHNOZUwtSQ?oc=5",
+     "published": "2026-12-08T21:55:00+00:00",
+     "summary": "TUIDE、来日初の単独イベントはファンで埋め尽くされた「皆さんを笑顔にできるよう頑張る」 ｄメニューニュース"
+    },
+    {
+     "outlet": "日刊スポーツ",
+     "title": "TUIDE初来日イベントにファン殺到 日本人メンバーSAKIが故郷での夢語る",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSENwbVFIbUpZLXpuR1cwa3ZPdnBkQzFTOEQtX25NZC11dkJwS0llR3loOWxaMlZpbzY5bTIwd2xhVl9ncTkwSmUwOHBIaUs3blNBcmdhZlF5MzJXWUx5MkFSV1ZTdXZzck91YXp0dXdRQlRBaVRhczBIdjFfeVQ1QmRrbFJZX0dSOTEzYVdjTW1rZnJoVkE?oc=5",
+     "published": "2026-12-08T09:40:45+00:00",
+     "summary": "TUIDE初来日イベントにファン殺到 日本人メンバーSAKIが故郷での夢語る 日刊スポーツ"
+    },
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "TUIDE初来日イベントにファン殺到 日本人メンバーSAKIが故郷での夢語る (日刊スポーツ)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlR5dEJWellvVnNvRDdBejFTcFBEUWFEWFFwc3FqdTNUYTQtWnRvMFlYdHZsdVliQVVoVVl4NHl4aU9GVk5wbDJEVThFSEQ4U1dxUnR6WmNQUko0VFhTVmU5UGlfOFQyb1I5RkFZM0xkS2ZTZVZLLVFEanJaM01za2w0VjcwWncybXNKUHp3?oc=5",
+     "published": "2026-12-08T09:23:55+00:00",
+     "summary": "TUIDE初来日イベントにファン殺到 日本人メンバーSAKIが故郷での夢語る (日刊スポーツ) Yahoo!ニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s81",
+   "label": "ApolloRed1 holds first Japan performance in Shibuya",
+   "artists": [
+    "ApolloRed1"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Dellows News",
+    "PR TIMES",
+    "Spincoaster（スピンコースター）"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "Dellows News",
+    "PR TIMES",
+    "Spincoaster（スピンコースター）"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-09T03:06:14+00:00",
+   "articles": [
+    {
+     "outlet": "Spincoaster（スピンコースター）",
+     "title": "ラッパー・ApolloRed1、初来日公演が開催 MIKADO、kegøn、Hezron、Nust Bら出演",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpYjBVTElmV2t5SmhyQjJUQmY0YXJhdTd6Wl9tWkFjX2FoWGgtTkp6ZVJvM3NyS0tRV2hUdWVGcUotaEEwaWZNREhDOC1SU1RJQS1uanlEV0JtOFVyWHpaQVFjM2xuZGpJQUlkREIxY3o?oc=5",
+     "published": "2026-12-09T03:06:14+00:00",
+     "summary": "ラッパー・ApolloRed1、初来日公演が開催 MIKADO、kegøn、Hezron、Nust Bら出演 Spincoaster（スピンコースター）"
+    },
+    {
+     "outlet": "PR TIMES",
+     "title": "Playboi Carti率いるOPIUMのApolloRed1、待望の初来日公演が決定！MIKADOとの共演が実現、2027年1月17日（日）渋谷HARLEMにて開催",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80dG5KSmtZNUUxbEhtbTJpUTE1YllneVlFd2RsNkxVTjhHMTNXTGZ5NFZoVFJ0cXpCU1o5MTNWd1ozNnp5T3hfeXRnYUtTX0RzaW1SZmV0bWJ1SUd3Y3UxdXdfSnJrOVdENEE?oc=5",
+     "published": "2026-12-09T03:00:02+00:00",
+     "summary": "Playboi Carti率いるOPIUMのApolloRed1、待望の初来日公演が決定！MIKADOとの共演が実現、2027年1月17日（日）渋谷HARLEMにて開催 PR TIMES"
+    },
+    {
+     "outlet": "Dellows News",
+     "title": "HISPLINTER、ApolloRed1の初来日公演を渋谷HARLEMで開催へ",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoUWdRSnFMZUNKRGFCMjJjcXZLakpHSC0zSnpJbVVZZGRCU0tTNEJaallucDRZdVdvbUktblprNGJfMElKWndJ?oc=5",
+     "published": "2026-12-09T03:00:02+00:00",
+     "summary": "HISPLINTER、ApolloRed1の初来日公演を渋谷HARLEMで開催へ Dellows News"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s86",
+   "label": "Ena mori announces first solo Japan performance in February",
+   "artists": [
+    "Ena mori"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Billboard JAPAN",
+    "Yahoo!ニュース",
+    "千葉テレビ放送株式会社"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "Billboard JAPAN",
+    "Yahoo!ニュース",
+    "千葉テレビ放送株式会社"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-08T12:51:49+00:00",
+   "articles": [
+    {
+     "outlet": "千葉テレビ放送株式会社",
+     "title": "日本とフィリピンにルーツを持つena mori、2027年2月に初単独来日公演決定",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTTDBXYVhOZ3hVZXBhSDJSZ0Q4MmFzU0dJel9Sc3FkdjFjNjJLS1FFYms3b2RhXzZIbm1wM1FfeXRWVzVJM1hzU085dTN4QlVHNHVCeFd4ejJkWkRoZ2dRNXJoaGM?oc=5",
+     "published": "2026-12-08T12:51:49+00:00",
+     "summary": "日本とフィリピンにルーツを持つena mori、2027年2月に初単独来日公演決定 千葉テレビ放送株式会社"
+    },
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "日本とフィリピンにルーツを持つena mori、2027年2月に初単独来日公演決定 (Billboard JAPAN)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdUlraGJvUTRNc3NyTWxwbWkwZkFHc3ZWMWltSjJTYlFmVVpjd044d0VBYkN2U1pyR1NMa1pVejgzcEJISDgwSmtFWUl0c21xeGtwOVBnREZfQ3dTZEhyMzJsR3N6aVlqSFRCbFlVWkhqem1ObUlkQ3VtZWlBN1Z5ZzNXb1lYMHBURzY3aXVR?oc=5",
+     "published": "2026-12-08T12:20:03+00:00",
+     "summary": "日本とフィリピンにルーツを持つena mori、2027年2月に初単独来日公演決定 (Billboard JAPAN) Yahoo!ニュース"
+    },
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "日本とフィリピンにルーツを持つena mori、2027年2月に初単独来日公演決定",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVV0FkVVl5aXl2eGl0QXZzLVdvYmN2VFlnbjBsV2R4VTV3UVhwUVpTcHdsSllsbUN2UXZuT1JydldscVdZM19LYkV0dGRReGxoV1Y3VFZtd0h5Z2VrM3puMmJR?oc=5",
+     "published": "2026-12-08T12:15:00+00:00",
+     "summary": "日本とフィリピンにルーツを持つena mori、2027年2月に初単独来日公演決定 Billboard JAPAN"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s74",
+   "label": "KATSEYE Sophia returns to stage after concussion",
+   "artists": [
+    "KATSEYE"
+   ],
+   "genre": "POP",
+   "kind": "tour",
+   "talk": 0,
+   "outlets": [
+    "KPOP monster",
+    "山陽新聞"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "KPOP monster",
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-09T09:35:41+00:00",
+   "articles": [
+    {
+     "outlet": "KPOP monster",
+     "title": "KATSEYE ソフィア、約５カ月ぶりにステージ復帰へ！ すでにリハーサルにも合流！ 来年１月のインド公演を皮切りにアジアツアーに参加、日本公演にも期待",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1idTJ0T0owenJoV25wOU1kVjB5a1ZXMTFJSnZsU0F2M0lhX1h5SG9wMTR3YUw1UndrQ2xsVTYwR3NmR3FwaVljdWlEVFk?oc=5",
+     "published": "2026-12-09T09:35:41+00:00",
+     "summary": "KATSEYE ソフィア、約５カ月ぶりにステージ復帰へ！ すでにリハーサルにも合流！ 来年１月のインド公演を皮切りにアジアツアーに参加、日本公演にも期待 KPOP monster"
+    },
+    {
+     "outlet": "山陽新聞",
+     "title": "KATSEYE、メーガンの脳震とうで米国2公演を延期 デトロイト公演に続き",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80TG9uR1FEMHgzR1pnbnVEcS1oRk5NekxkZXZfSkF6b1ppMWlDYkI5OHZ3TEEwWjNMcFVIQ29CRlJDaXlxTWtiSUt5QUJzd3VITVAxWmphZHBYZXZJQVZCZ1ZIT1laSV9jaTllSF93aw?oc=5",
+     "published": "2026-12-08T16:45:44+00:00",
+     "summary": "KATSEYE、メーガンの脳震とうで米国2公演を延期 デトロイト公演に続き 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s76",
+   "label": "Party Dozen announces February 2027 Japan tour",
+   "artists": [
+    "Party Dozen"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "CDJournal.com",
+    "NME Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "CDJournal.com",
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-09T08:07:00+00:00",
+   "articles": [
+    {
+     "outlet": "CDJournal.com",
+     "title": "豪の即興ノイズ・ユニット“パーティ・ダズン”、2027年2月来日公演決定",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EZ1RRRXBvbnBjT1VXMWU4Tlprc1pOamsyRHJkZFFBWHZLSVVBZ0pNZ1FmRThmRDlDbmhHaDhNX0lmZlpMRWw4ZFh4TWY0dzZ1cDhXa2lMOA?oc=5",
+     "published": "2026-12-09T08:07:00+00:00",
+     "summary": "豪の即興ノイズ・ユニット“パーティ・ダズン”、2027年2月来日公演決定 CDJournal.com"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "パーティー・ダズン、2027年2月に来日公演が決定",
+     "link": "https://nme-jp.com/news/175131/",
+     "published": "2026-12-09T08:00:16+00:00",
+     "summary": "パーティー・ダズンは2027年2月に来日公演を行うことが決定している。"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s2",
+   "label": "NMIXX makes Japan debut with 'Birthday Wish' MV",
+   "artists": [
+    "NMIXX"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Billboard JAPAN"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Billboard JAPAN"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-09T15:40:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "NMIXXが日本デビュー、アルバムリード曲「Birthday Wish -Japanese ver.-」MVは華々しい仕上がり",
+     "link": "https://www.billboard-japan.com/d_news/detail/168243",
+     "published": "2026-12-09T15:40:00+09:00",
+     "summary": "NMIXXが、日本デビューベストアルバム『N=MIXX』（読み：エヌイコールミックス）をリリースし、リード曲「Bir…"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s7",
+   "label": "Larry Carlton Japan tour 2026 setlist at Billboard venues",
+   "artists": [
+    "Larry Carlton"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "もとりょこblog -"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "もとりょこblog -"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-09T12:03:46+00:00",
+   "articles": [
+    {
+     "outlet": "もとりょこblog -",
+     "title": "【ラリー・カールトン セトリ】来日公演2026 ビルボードライブ横浜・大阪 セットリストまとめ - もとりょこblog -",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VeDJSNzdtNkNFdmc3ZDBvR205Sm1wekZyc29ELVVPamozRVV6Zk5iWjI4OWZFNjFmbU1pQ0VGTlJLMW1FUVdGcGJn?oc=5",
+     "published": "2026-12-09T12:03:46+00:00",
+     "summary": "【ラリー・カールトン セトリ】来日公演2026 ビルボードライブ横浜・大阪 セットリストまとめ もとりょこblog -"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s80",
+   "label": "Fontaines D.C. Japan tour campaign at Tower Records",
+   "artists": [
+    "Fontaines D.C."
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Mikiki by TOWER RECORDS"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Mikiki by TOWER RECORDS"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-09T08:55:00+00:00",
+   "articles": [
+    {
+     "outlet": "Mikiki by TOWER RECORDS",
+     "title": "フォンテインズD.C.（Fontaines D.C.）来日公演記念キャンペーンがタワーレコードで開催 最新アルバム購入者に先着特典プレゼント",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HVmYzVzlDbExfQXNtUTBtRTgyLWM3MFJJd0VqeG9JcnB0M1lTOS1zOUNRdFhwc29FVjdYT2NXNHRZSTd5aXAtN2JYcTNtNXpCUnc?oc=5",
+     "published": "2026-12-09T08:55:00+00:00",
+     "summary": "フォンテインズD.C.（Fontaines D.C.）来日公演記念キャンペーンがタワーレコードで開催 最新アルバム購入者に先着特典プレゼント Mikiki by TOWER RECORDS"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s75",
+   "label": "Gia Margaret completes Japan tour with remaining shows",
+   "artists": [
+    "Gia Margaret"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "bignothing.blog.fc2.com"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "bignothing.blog.fc2.com"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-09T05:14:00+00:00",
+   "articles": [
+    {
+     "outlet": "bignothing.blog.fc2.com",
+     "title": "Gia Margaret | ジア・マーガレット「JAPAN TOUR 2026」、東京公演終了。神戸、京都、福岡公演、チケット発売中。",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tUGg3bWhjQzA1dFlqWUFDUE9iOGNUU21PakppbVRZU3JTQ2JVM3BzcHFKQ2k2VFR5QnJ2WjRxNVM0QlhzYWR5RmRpUDcxVkt0OWpxa3pBX3NfMEtUaXFDcUlxanE?oc=5",
+     "published": "2026-12-09T05:14:00+00:00",
+     "summary": "Gia Margaret | ジア・マーガレット「JAPAN TOUR 2026」、東京公演終了。神戸、京都、福岡公演、チケット発売中。 https://bignothing.blog.fc2.com/"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s73",
+   "label": "Kelly Lee Owens announces December Japan DJ performances",
+   "artists": [
+    "Kelly Lee Owens"
+   ],
+   "genre": "Dance",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "LMusic-音楽ニュース-"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "LMusic-音楽ニュース-"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-09T04:07:33+00:00",
+   "articles": [
+    {
+     "outlet": "LMusic-音楽ニュース-",
+     "title": "Kelly Lee Owens、12月にDJでの来日公演が決定 - LMusic-音楽ニュース-",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4yUDJyWjRDUmJiT0l0YWg1bkt0T0MwZ1VXR2dXVmhnWExwR2ZPQWRuQ3BwSHFMcTl3UGxwSzFFUDZZREtTcV9Z?oc=5",
+     "published": "2026-12-09T04:07:33+00:00",
+     "summary": "Kelly Lee Owens、12月にDJでの来日公演が決定 LMusic-音楽ニュース-"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s82",
+   "label": "Steve Angello holds solo Japan performance after 8 years",
+   "artists": [
+    "Steve Angello"
+   ],
+   "genre": "Dance",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "EDM MAXX"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "EDM MAXX"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-09T02:58:57+00:00",
+   "articles": [
+    {
+     "outlet": "EDM MAXX",
+     "title": "Swedish House MafiaのSteve Angello、8年ぶりの単独来日 12月18日に新宿 ZEROTOKYO 出演決定",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9vQ2dSQ0dmSWZFTEFOdWo3QWJGcy1NaEhYVW9Nb0pVamllNGRJREVhOHQ2WUM2T1J4YzA0dWE2ZkliQ1o4?oc=5",
+     "published": "2026-12-09T02:58:57+00:00",
+     "summary": "Swedish House MafiaのSteve Angello、8年ぶりの単独来日 12月18日に新宿 ZEROTOKYO 出演決定 EDM MAXX"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s83",
+   "label": "Lee Hanbin holds first solo Japan performances in Shibuya",
+   "artists": [
+    "Lee Hanbin"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Infoseek"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Infoseek"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-09T00:02:49+00:00",
+   "articles": [
+    {
+     "outlet": "Infoseek",
+     "title": "「FANTASY BOYS」出身イ・ハンビン、初の日本ソロ公演「DIVE INTO YOU」を渋谷で開催！2027年1月21日から3日間、全6公演｜Infoseekニュース",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OOGVQRGVwNVlKQS1tT0dXNTlid2tfOUV6c3F2dTNFRXZoT2Z3ZUFvMk1rYTZUOEhJbE9PdXpQYzN6VGdOVkJhcWp0ZVl2MThMX3RUeXlnaHg0N2owMGJnQ2Vn?oc=5",
+     "published": "2026-12-09T00:02:49+00:00",
+     "summary": "「FANTASY BOYS」出身イ・ハンビン、初の日本ソロ公演「DIVE INTO YOU」を渋谷で開催！2027年1月21日から3日間、全6公演｜Infoseekニュース Infoseek"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s85",
+   "label": "JET announces 9-year Japan tour return",
+   "artists": [
+    "JET"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "山陽新聞"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-08T18:13:08+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "JET、9年ぶり来日ツアー決定 代表曲「Are You Gonna Be My Girl」など名曲満載の特別公演に",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GT1V5WXFIRjByMnozUWt2cjNzbm5rc3lLcW5VMi1OUV9idjlna1g0X0R4eWdMeUFDcWlfOHZMOEduSDdVMWw1T0xfZzhEVGQzR2Qza3RGZUU5Si1TTk9pWG1VU3dBY295bWJUTkhqSQ?oc=5",
+     "published": "2026-12-08T18:13:08+00:00",
+     "summary": "JET、9年ぶり来日ツアー決定 代表曲「Are You Gonna Be My Girl」など名曲満載の特別公演に 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s84",
+   "label": "Radiohead announces first Japan solo tour in 19 years",
+   "artists": [
+    "Radiohead"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "山陽新聞"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-08T15:33:02+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "レディオヘッド、“19年ぶり”単独来日公演が決定 計5公演＆チケット種類など発表【一覧】",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BdUJPLV9Rc0V1SEt3VldxcEpaWFBob3k5ay0yYXItQmZERTRDcFJvSVlxdEZrbElidWd5LTBQU1ZISmlOMmxXWnhaeWl3dkhkRm9NNWtPNUduOElRRzN3TFdJWFpTNzUxNl8tcGc5bw?oc=5",
+     "published": "2026-12-08T15:33:02+00:00",
+     "summary": "レディオヘッド、“19年ぶり”単独来日公演が決定 計5公演＆チケット種類など発表【一覧】 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s19",
+   "label": "Barack Obama releases favorite songs and movies of 2026",
+   "artists": [
+    "Barack Obama"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "NME",
+    "NME Japan",
+    "Rolling Stone"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-12-09T14:44:23+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "These are Barack Obama’s favourite songs, movies and books of 2026",
+     "link": "https://www.nme.com/news/music/these-are-barack-obamas-favourite-songs-movies-and-books-of-2026-3978361",
+     "published": "2026-12-09T14:44:23+00:00",
+     "summary": "Tracks by Beyoncé, Bruce Springsteen, Olivia Dean and The Strokes make the cut, alongside 'The Odyssey' and 'You Can See Everything' The post These are Barack Obama’s favourite songs, movies and books of 2026 appeared first on NME ."
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "バラク・オバマ元大統領、2026年のお気に入りの音楽のリストを発表",
+     "link": "https://nme-jp.com/news/175139/",
+     "published": "2026-12-09T11:00:43+00:00",
+     "summary": "バラク・オバマ元大統領は毎年恒例となっている2026年のお気に入りの音楽のリストを発表している。"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Obama Lists Beyoncé, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year",
+     "link": "https://www.rollingstone.com/music/music-news/obama-2026-favorite-music-beyonce-don-toliver-springsteen-1235672617/",
+     "published": "2026-12-09T03:22:04+00:00",
+     "summary": "The former president also featured Alabama Shakes, Swapmeet, Noah Kahan, Luke Combs, and more in his annual roundup of favorite songs"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s32",
+   "label": "Michael Jackson's Thriller jacket sells for record $13.3 million",
+   "artists": [
+    "Michael Jackson"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "BBC",
+    "NME"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-12-09T13:29:22+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for world record-breaking $13million",
+     "link": "https://www.nme.com/news/music/michael-jackson-iconic-thriller-jacket-sells-world-record-breaking-13million-3978352",
+     "published": "2026-12-09T13:29:22+00:00",
+     "summary": "The red and black leather jacket has fetched more than seven times the price it sold for in 2011 The post Michael Jackson’s iconic ‘Thriller’ jacket sells for world record-breaking $13million appeared first on NME ."
+    },
+    {
+     "outlet": "BBC",
+     "title": "Michael Jackson's Thriller jacket sells for $13.3m at auction",
+     "link": "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-08T11:18:08+00:00",
+     "summary": "The auction illustrates the enduring popularity of Jackson - who died in 2009 - despite child sex abuse allegations."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s70",
+   "label": "Best hip-hop albums and songs of 2026 lists",
+   "artists": [],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "HotNewHipHop",
+    "XXL"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-09T15:01:55+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "The Top 30 Best Rap Albums Of 2026",
+     "link": "https://www.hotnewhiphop.com/1017975-top-30-best-rap-albums-2026",
+     "published": "2026-12-09T15:01:55+00:00",
+     "summary": "HotNewHipHop is back with another end of year list, and this time, we are looking at the 30 best albums of 2026. The post The Top 30 Best Rap Albums Of 2026 appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "XXL",
+     "title": "Every Hip-Hop Song and Album Certified Diamond in Music History",
+     "link": "https://www.xxlmag.com/hip-hop-songs-diamond/",
+     "published": "2026-12-08T23:10:19+00:00",
+     "summary": "These songs shine bright like a diamond. Continue reading…"
+    },
+    {
+     "outlet": "XXL",
+     "title": "Hip-Hop Artists Who've Gone Diamond",
+     "link": "https://www.xxlmag.com/rappers-gone-diamond/",
+     "published": "2026-12-08T22:38:24+00:00",
+     "summary": "Bling bling. Continue reading…"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s16",
+   "label": "Fleetwood Mac reunite in studio for 'The Chain' documentary",
+   "artists": [
+    "Fleetwood Mac"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "Billboard",
+    "NME"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-09T12:58:29+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Fleetwood Mac Can’t Believe They’re All Back in Their Studio Together in First Look at ‘The Chain’ Documentary: Watch",
+     "link": "https://www.billboard.com/music/rock/fleetwood-mac-reunite-studio-the-chain-documentary-watch-1236399983/",
+     "published": "2026-12-09T12:58:29+00:00",
+     "summary": "Three of the living members of the group reunited for the first time since Lindsey Buckingham's firing eight years ago."
+    },
+    {
+     "outlet": "NME",
+     "title": "Watch Fleetwood Mac reunite in studio in teaser for new documentary ‘The Chain’",
+     "link": "https://www.nme.com/news/music/watch-fleetwood-mac-reunite-studio-teaser-documentary-the-chain-3978301",
+     "published": "2026-12-09T10:41:25+00:00",
+     "summary": "Stevie Nicks, Lindsey Buckingham and Mick Fleetwood appear together in the clip, eight years after Buckingham was fired from the band The post Watch Fleetwood Mac reunite in studio in teaser for new documentary ‘The Chain’ appeared first on"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s69",
+   "label": "Best albums of 2026 rankings from major outlets",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "The Fader",
+    "Variety"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-08T16:18:42+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "The Best Albums of 2026",
+     "link": "https://variety.com/lists/best-albums-2026/",
+     "published": "2026-12-08T16:18:42+00:00",
+     "summary": "We seem pretty happy for a nation so in turmoil. It must be music that’s having that effect, right? It’s what makes the people come together, as one of this year’s returning veterans once said. When Madonna sang that sentiment, she wasn’t f"
+    },
+    {
+     "outlet": "The Fader",
+     "title": "The 50 best albums of 2026",
+     "link": "https://www.thefader.com/2026/12/08/the-50-best-albums-of-2026",
+     "published": "2026-12-08T08:59:21-05:00",
+     "summary": "From Kim Petras and B0YG1RL to Chanel Beads and Fine, these were our favorite albums of the year."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s72",
+   "label": "Australians searched for Taylor Swift most in 2026",
+   "artists": [
+    "Taylor Swift"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-09T11:05:11+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Australians Searched For a Taylor Swift Song More Than Any Other In 2026",
+     "link": "https://www.billboard.com/music/music-news/australian-search-taylor-swift-dolly-parton-2026-1236399975/",
+     "published": "2026-12-09T11:05:11+00:00",
+     "summary": "Dolly Parton was one of most searched topics in sports-mad Australia, coming in at No. 6."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s71",
+   "label": "Artists who defined 2026 in dance music",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Mixmag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-08T18:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "Mixmag",
+     "title": "Mixmag’s Artists Who Defined The Year 2026 In Dance Music",
+     "link": "https://mixmag.net/feature/artists-djs-producers-defined-year-2026-best-dance-electronic-music",
+     "published": "2026-12-08T18:30:00+00:00",
+     "summary": "The producers, live acts, bands, and, of course, DJs who defined the year in dance music Continue reading..."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s62",
+   "label": "Asobi Seksu announce 20th anniversary edition of Citrus",
+   "artists": [
+    "Asobi Seksu"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Pitchfork"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-08T17:18:06+00:00",
+   "articles": [
+    {
+     "outlet": "Pitchfork",
+     "title": "Asobi Seksu Announce 20th Anniversary Edition of Citrus",
+     "link": "https://pitchfork.com/story/asobi-seksu-announces-20th-anniversary-edition-of-citrus/",
+     "published": "2026-12-08T17:18:06+00:00",
+     "summary": "The band is celebrating with a new cover of the Ramones’ “Merry Christmas (I Don’t Want to Fight Tonight)”"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s64",
+   "label": "Billy McFarland documentary traces Fyre Festival revival attempts",
+   "artists": [
+    "Billy McFarland"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "EDM.com"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-08T16:43:33+00:00",
+   "articles": [
+    {
+     "outlet": "EDM.com",
+     "title": "New Documentary Follows Billy McFarland’s Attempt to Revive Fyre Festival",
+     "link": "https://edm.com/news/new-documentary-billy-mcfarlands-attempt-revive-fyre-festival/",
+     "published": "2026-12-08T16:43:33+00:00",
+     "summary": "The film traces McFarland's efforts to revive the infamous music festival and his subsequent pivot to a new venture in Honduras. The post New Documentary Follows Billy McFarland’s Attempt to Revive Fyre Festival appeared first on EDM ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s19",
+   "label": "Barack Obama releases favorite songs and movies of 2026",
+   "artists": [
+    "Barack Obama"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "NME",
+    "NME Japan",
+    "Rolling Stone"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-12-09T14:44:23+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "These are Barack Obama’s favourite songs, movies and books of 2026",
+     "link": "https://www.nme.com/news/music/these-are-barack-obamas-favourite-songs-movies-and-books-of-2026-3978361",
+     "published": "2026-12-09T14:44:23+00:00",
+     "summary": "Tracks by Beyoncé, Bruce Springsteen, Olivia Dean and The Strokes make the cut, alongside 'The Odyssey' and 'You Can See Everything' The post These are Barack Obama’s favourite songs, movies and books of 2026 appeared first on NME ."
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "バラク・オバマ元大統領、2026年のお気に入りの音楽のリストを発表",
+     "link": "https://nme-jp.com/news/175139/",
+     "published": "2026-12-09T11:00:43+00:00",
+     "summary": "バラク・オバマ元大統領は毎年恒例となっている2026年のお気に入りの音楽のリストを発表している。"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Obama Lists Beyoncé, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year",
+     "link": "https://www.rollingstone.com/music/music-news/obama-2026-favorite-music-beyonce-don-toliver-springsteen-1235672617/",
+     "published": "2026-12-09T03:22:04+00:00",
+     "summary": "The former president also featured Alabama Shakes, Swapmeet, Noah Kahan, Luke Combs, and more in his annual roundup of favorite songs"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s32",
+   "label": "Michael Jackson's Thriller jacket sells for record $13.3 million",
+   "artists": [
+    "Michael Jackson"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "BBC",
+    "NME"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-12-09T13:29:22+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for world record-breaking $13million",
+     "link": "https://www.nme.com/news/music/michael-jackson-iconic-thriller-jacket-sells-world-record-breaking-13million-3978352",
+     "published": "2026-12-09T13:29:22+00:00",
+     "summary": "The red and black leather jacket has fetched more than seven times the price it sold for in 2011 The post Michael Jackson’s iconic ‘Thriller’ jacket sells for world record-breaking $13million appeared first on NME ."
+    },
+    {
+     "outlet": "BBC",
+     "title": "Michael Jackson's Thriller jacket sells for $13.3m at auction",
+     "link": "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-08T11:18:08+00:00",
+     "summary": "The auction illustrates the enduring popularity of Jackson - who died in 2009 - despite child sex abuse allegations."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s70",
+   "label": "Best hip-hop albums and songs of 2026 lists",
+   "artists": [],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "HotNewHipHop",
+    "XXL"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-09T15:01:55+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "The Top 30 Best Rap Albums Of 2026",
+     "link": "https://www.hotnewhiphop.com/1017975-top-30-best-rap-albums-2026",
+     "published": "2026-12-09T15:01:55+00:00",
+     "summary": "HotNewHipHop is back with another end of year list, and this time, we are looking at the 30 best albums of 2026. The post The Top 30 Best Rap Albums Of 2026 appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "XXL",
+     "title": "Every Hip-Hop Song and Album Certified Diamond in Music History",
+     "link": "https://www.xxlmag.com/hip-hop-songs-diamond/",
+     "published": "2026-12-08T23:10:19+00:00",
+     "summary": "These songs shine bright like a diamond. Continue reading…"
+    },
+    {
+     "outlet": "XXL",
+     "title": "Hip-Hop Artists Who've Gone Diamond",
+     "link": "https://www.xxlmag.com/rappers-gone-diamond/",
+     "published": "2026-12-08T22:38:24+00:00",
+     "summary": "Bling bling. Continue reading…"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s16",
+   "label": "Fleetwood Mac reunite in studio for 'The Chain' documentary",
+   "artists": [
+    "Fleetwood Mac"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "Billboard",
+    "NME"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-09T12:58:29+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Fleetwood Mac Can’t Believe They’re All Back in Their Studio Together in First Look at ‘The Chain’ Documentary: Watch",
+     "link": "https://www.billboard.com/music/rock/fleetwood-mac-reunite-studio-the-chain-documentary-watch-1236399983/",
+     "published": "2026-12-09T12:58:29+00:00",
+     "summary": "Three of the living members of the group reunited for the first time since Lindsey Buckingham's firing eight years ago."
+    },
+    {
+     "outlet": "NME",
+     "title": "Watch Fleetwood Mac reunite in studio in teaser for new documentary ‘The Chain’",
+     "link": "https://www.nme.com/news/music/watch-fleetwood-mac-reunite-studio-teaser-documentary-the-chain-3978301",
+     "published": "2026-12-09T10:41:25+00:00",
+     "summary": "Stevie Nicks, Lindsey Buckingham and Mick Fleetwood appear together in the clip, eight years after Buckingham was fired from the band The post Watch Fleetwood Mac reunite in studio in teaser for new documentary ‘The Chain’ appeared first on"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s28",
+   "label": "Beck announces 2027 North American tour dates",
+   "artists": [
+    "Beck"
+   ],
+   "genre": "Other",
+   "kind": "tour",
+   "talk": 0,
+   "outlets": [
+    "Pitchfork",
+    "Rolling Stone"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-08T19:02:10+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Beck’s ‘Ride Lonesome’ Tour Will Ramble On in 2027",
+     "link": "https://www.rollingstone.com/music/music-news/beck-2027-tour-dates-ride-lonesome-1235672220/",
+     "published": "2026-12-08T19:02:10+00:00",
+     "summary": "The singer-songwriter has announced a fresh slate of North American dates for April and May"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Beck Lines Up 2027 Tour",
+     "link": "https://pitchfork.com/story/beck-lines-up-2027-tour/",
+     "published": "2026-12-08T16:36:10+00:00",
+     "summary": "More North American dates behind Ride Lonesome include New York and L.A. shows"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s69",
+   "label": "Best albums of 2026 rankings from major outlets",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "The Fader",
+    "Variety"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-08T16:18:42+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "The Best Albums of 2026",
+     "link": "https://variety.com/lists/best-albums-2026/",
+     "published": "2026-12-08T16:18:42+00:00",
+     "summary": "We seem pretty happy for a nation so in turmoil. It must be music that’s having that effect, right? It’s what makes the people come together, as one of this year’s returning veterans once said. When Madonna sang that sentiment, she wasn’t f"
+    },
+    {
+     "outlet": "The Fader",
+     "title": "The 50 best albums of 2026",
+     "link": "https://www.thefader.com/2026/12/08/the-50-best-albums-of-2026",
+     "published": "2026-12-08T08:59:21-05:00",
+     "summary": "From Kim Petras and B0YG1RL to Chanel Beads and Fine, these were our favorite albums of the year."
+    }
+   ],
+   "shortlisted": false
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 6
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 3
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 21
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 3
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ayouredm.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 8,
+   "kept": 4
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 19
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 7
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 29,
+   "kept": 8
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 15
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 4
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 13
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 6
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 3
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 29
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 0
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 38,
+   "kept": 14
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 22,
+   "kept": 8
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 28,
+   "kept": 4
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 29
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 0
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.creativeman.co.jp/feed/",
+   "fetched": 10,
+   "kept": 3
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 5,
+   "kept": 4
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 38,
+   "kept": 22
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 0
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 45,
+   "kept": 16
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 27,
+   "kept": 14
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 19,
+   "kept": 4
+  }
+ ],
+ "cost": {
+  "usd": 0.3336,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 26200,
+    "output_tokens": 10021
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 19562,
+    "output_tokens": 8950
+   }
+  ]
+ }
+}
