@@ -1,0 +1,2923 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-11T18:29:31.223248+00:00",
+ "article_count": 360,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "今日はAIと音楽をめぐる話題が並んだ。TIDALのAI曲削除、SpotifyのAIリミックス計画、豪州の著作権法をめぐる議論など、業界のルールが変わりつつあることが大きな論点になっている。ほかに、Janet JacksonによるSuper Bowl騒動の振り返りや、Don McLeanの訃報など、過去を見つめ直す話題も目立った。",
+  "top": [
+   {
+    "id": "s13",
+    "title_ja": "Janet Jackson、Super Bowl騒動でTimberlakeを擁護",
+    "genre": "POP",
+    "summary_ja": "Apple TVのドキュメンタリーシリーズ『TIMBERLAKE』で、Janet Jacksonが2004年のSuper Bowlハーフタイムショーで共演したJustin Timberlakeについて「とても不当に扱われた」と語った。彼はいまも批判にさらされていると述べ、「彼はそれに値しなかった。私もそうだ」とも話したと報じられている。",
+    "why_ja": "Rolling Stone、Variety、NMEなど海外の6媒体が報じ、日本でもNME Japanが取り上げた。20年以上前の騒動について、当事者が自ら語った点が注目されている。",
+    "debate_ja": "当時の騒動で2人が受けた批判は、公平だったと思う？",
+    "line_point": "Janet JacksonがSuper Bowl騒動で「Timberlakeは不当に扱われた」と擁護。海外6媒体が報道。",
+    "reels": [
+     {
+      "hook": "20年越しの擁護、どう受け止める？",
+      "angle": "2004年の騒動と今回の発言を紹介→2人への批判の向けられ方は公平だったかを論点に→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "Janetがいまこれを語った意味",
+      "angle": "ドキュメンタリー『TIMBERLAKE』の中で語られた背景を説明し、当事者の言葉が20年後に出てくる意味を読み解く"
+     }
+    ]
+   },
+   {
+    "id": "s61",
+    "title_ja": "Spotify、来年初めにAIリミックス機能を導入へと報道",
+    "genre": "POP",
+    "summary_ja": "Billboardの論考によると、関係者の話として、Spotifyが来年初めにAIリミックスツールの公開を計画していると報じられている。Udio、Suno、Klayも同様の製品を開発中とされる。リスナーが原盤（マスター音源）に手を加えられる時代が近づいている可能性がある。",
+    "why_ja": "Billboardが「アーティストにとって何を意味するのか」と問題を提起した。AI生成曲をめぐる議論に、聴き手がAIで曲を作り変えるという新しい論点が加わった。",
+    "debate_ja": "好きな曲をAIで自分好みにリミックス、アリ？ナシ？",
+    "line_point": "SpotifyがAIリミックス機能を来年初めに導入予定と報道。リスナーが原盤をいじれる時代が来る？",
+    "reels": [
+     {
+      "hook": "好きな曲をAIで改造、アリ？",
+      "angle": "Spotifyの計画とUdio・Sunoの動きを紹介→アーティストの意図と聴き手の自由のどちらを優先すべきかを論点に→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "公式リミックスと何が違う？",
+      "angle": "これまでの公式リミックスと、聴き手がAIで作るリミックスを比べ、原盤を持つ側とリスナーの関係がどう変わるかを解説"
+     }
+    ]
+   },
+   {
+    "id": "s39",
+    "title_ja": "TIDAL、完全AI生成の楽曲を配信から削除開始",
+    "genre": "POP",
+    "summary_ja": "配信サービスのTIDALが、水曜日から完全にAIで生成された楽曲の削除を始めたと報じられている。先月発表した禁止方針を実行に移したもので、収益化の停止から一歩進めて、配信そのものから外す対応になる。",
+    "why_ja": "EDM.comとYour EDMが報じた。YouTubeの収益化停止など、AI曲への対応が相次ぐ中で、配信からの削除まで踏み込んだ点が新しい。",
+    "debate_ja": "AIだけで作った曲は配信から消すべき？共存すべき？",
+    "line_point": "TIDALが完全AI生成曲の削除を開始。収益化停止から削除へ、一歩踏み込んだ対応に。",
+    "reels": [
+     {
+      "hook": "AI曲、ついに「削除」の時代へ",
+      "angle": "TIDALの削除開始を紹介→完全AI曲を排除するのは正しいかを論点に→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "配信各社のAI対応、比べてみた",
+      "angle": "TIDALの削除とYouTubeの収益化停止など、AI曲への各社の対応を並べ、方針の違いと今後の流れを整理"
+     }
+    ]
+   },
+   {
+    "id": "s99",
+    "title_ja": "豪州でAI企業が著作権法の改正を要求、アーティストは反発",
+    "genre": "POP",
+    "summary_ja": "BBCによると、AI企業がオーストラリアに著作権法の変更を求めており、アーティストたちが反発している。変更によって著作権の保護が弱まり、オーストラリアが「一種ののけ者」になりかねないという懸念が出ていると報じられている。",
+    "why_ja": "一般メディアのBBCが報じた話題で、AIと著作権をめぐる議論が音楽業界の外にも広がっていることがわかる。",
+    "debate_ja": "AIの発展のために著作権を緩めるのはアリ？ナシ？",
+    "line_point": "AI企業が豪州に著作権法の変更を要求。保護が弱まるとアーティスト側が懸念しているとBBCが報道。",
+    "reels": [
+     {
+      "hook": "AIのために著作権を緩める？",
+      "angle": "事実を紹介→技術の発展と作り手の権利のどちらを優先すべきかを論点に→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "国や団体でAIへの姿勢がバラバラ",
+      "angle": "豪州の動きと、英Ivors賞がAI生成曲を対象外にした件などを並べ、AIをめぐるルールの温度差を解説"
+     }
+    ]
+   },
+   {
+    "id": "s16",
+    "title_ja": "「American Pie」のDon McLeanが81歳で死去",
+    "genre": "Other",
+    "summary_ja": "「American Pie」「Vincent」で知られるシンガー・ソングライター、Don McLeanが81歳で亡くなった。本人のSNSに掲載された声明では、その時代を超えた音楽と、受け継がれていく功績がたたえられている。",
+    "why_ja": "AP通信、BBC、CNNなどの一般メディアを含む8媒体が報じた。訃報を伝えるYouTube動画は、約21時間で32万回以上再生されている。",
+    "debate_ja": "歌詞の意味が考察され続けた「American Pie」、なぜ名曲に？",
+    "line_point": "「American Pie」「Vincent」のDon McLeanが81歳で死去。BBC・CNNなどの一般メディアも報道。",
+    "reels": [
+     {
+      "hook": "なぜ「American Pie」は語り継がれる？",
+      "angle": "訃報を事実として伝える→歌詞の意味が長く考察されてきた曲が愛され続ける理由を論点に→自分の見解→コメントで思い出を募る"
+     },
+     {
+      "hook": "「Vincent」の作者でもあった",
+      "angle": "「American Pie」「Vincent」などの代表曲を紹介し、半世紀以上にわたる活動を落ち着いたトーンで振り返る追悼の解説"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [
+    {
+     "id": "s7",
+     "title_ja": "Justice、GTA VIのオリジナルスコアを公開",
+     "note": "51曲入りのスコアで、The Weeknd、Tame Impala、SZAらが参加。"
+    },
+    {
+     "id": "s95",
+     "title_ja": "グラスゴーの名門クラブThe Garage、32年で閉店へ",
+     "note": "新オーナーによる買収から数日後に、閉店が発表された。"
+    }
+   ],
+   "POP": [
+    {
+     "id": "s14",
+     "title_ja": "Justin Timberlake、Britneyとの破局を新ドキュメンタリーで語る",
+     "note": "『TIMBERLAKE』で、Spearsの回想録の記述に「そうではなかった」と反論。"
+    },
+    {
+     "id": "s88",
+     "title_ja": "Lady Gaga、ゲーム『The Witcher 4』に出演決定",
+     "note": "予告編は17時間で約66万回再生。ゲームは2028年発売予定。"
+    }
+   ],
+   "Hip-Hop": [
+    {
+     "id": "s53",
+     "title_ja": "Benzino、Eminemに黒人ホストの番組への出演を求める",
+     "note": "Eminemの出演が番組の聴取者を増やせるとして、デトロイトでの取材増を要望。"
+    },
+    {
+     "id": "s86",
+     "title_ja": "Doja Cat、Game AwardsでGTA VIに音楽賞を授与",
+     "note": "3週間前にRockstarへ楽曲の起用を訴えていた本人が、プレゼンターを務めた。"
+    }
+   ],
+   "Other": [
+    {
+     "id": "s56",
+     "title_ja": "「Rapper's Delight」の歌詞、MITでシリコンに刻まれ宇宙へ",
+     "note": "Sugarhill Gangの名曲を、宇宙アーカイブ構想のためにシリコンに刻んだ裏話。"
+    },
+    {
+     "id": "s55",
+     "title_ja": "MF DOOM、映画『Avengers: Doomsday』で複数のオマージュ",
+     "note": "Russo兄弟が、MF DOOMへのオマージュを作中に複数盛り込むと予告している。"
+    },
+    {
+     "id": "s76",
+     "title_ja": "Rod Stewart初来日公演、熱気の中でアンコールに現れず",
+     "note": "1980年前後の日本の音楽シーンを振り返る連載で語られた、初来日公演の裏話。"
+    }
+   ]
+  },
+  "japan_tours": [
+   {
+    "id": "s19",
+    "title_ja": "Paul Simon、4月に36年ぶりのソロ来日公演決定",
+    "note": "難聴を乗り越えての来日と報じられている。ソニーミュージックが発表。"
+   },
+   {
+    "id": "s23",
+    "title_ja": "Hockey Dad、3月にDYGLとのツアーで初来日",
+    "note": "東京・名古屋・大阪・江ノ島を巡るスプリット・ツアー。"
+   },
+   {
+    "id": "s84",
+    "title_ja": "BOYNEXTDOOR、日本初のスタジアム公演が決定",
+    "note": "来日ファンイベントの場で、スタジアム公演の決定が伝えられた。"
+   },
+   {
+    "id": "s82",
+    "title_ja": "Mateus Asato、東京での追加単独公演が決定",
+    "note": "SNSから世界的な人気を得たギタリストによる、東京の追加単独公演。"
+   },
+   {
+    "id": "s22",
+    "title_ja": "Eric Johnson、2027年4〜5月に来日公演決定",
+    "note": ""
+   },
+   {
+    "id": "s24",
+    "title_ja": "Igorrr、初来日を前に「混沌の美学」を語る",
+    "note": "Rolling Stone Japanのインタビューで、初来日への想いを語った。"
+   },
+   {
+    "id": "s34",
+    "title_ja": "Massano、来日公演の直前にAlokと初コラボ",
+    "note": "Alokとのメロディックハウス曲を発表した（EDM MAXXの報道）。"
+   }
+  ],
+  "tour_candidates": 11
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s16",
+   "label": "Don McLean, \"American Pie\" singer-songwriter, dies at 81",
+   "artists": [
+    "Don McLean"
+   ],
+   "genre": "Other",
+   "kind": "death",
+   "talk": 0,
+   "outlets": [
+    "AP通信",
+    "BBC",
+    "CNN",
+    "NME",
+    "Pitchfork",
+    "Rolling Stone",
+    "Variety",
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 8,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [
+    "AP通信",
+    "BBC",
+    "CNN"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 7,
+   "score": 11,
+   "latest": "2026-12-11T09:04:47+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Tributes paid after ‘American Pie’ legend Don McLean dies, aged 81: “A sublime talent”",
+     "link": "https://www.nme.com/news/music/tributes-paid-after-american-pie-legend-don-mclean-dies-aged-81-3978537",
+     "published": "2026-12-11T09:04:47+00:00",
+     "summary": "A statement on his social media praised the artist's \"timeless music, and enduring legacy\" The post Tributes paid after ‘American Pie’ legend Don McLean dies, aged 81: “A sublime talent” appeared first on NME ."
+    },
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "「American Pie」で知られるドン・マクリーンが81歳で死去。その功績をたどる",
+     "link": "https://www.udiscovermusic.jp/news/don-mclean-american-pie-songwriter-rip",
+     "published": "2026-12-11T06:16:21+00:00",
+     "summary": "「American Pie」「Vincent」で知られるシンガー・ソングライター、ドン・マクリーンが81歳で死去。代表曲の誕生秘話、作品、受賞歴など半世紀以上の音楽活動を振り返る。 The post 「American Pie」で知られるドン・マクリーンが81歳で死去。その功績をたどる appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    },
+    {
+     "outlet": "AP通信",
+     "title": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnFxeWV3RnZUcFRES21IT3lobFdSSDJLMnFUSDhrSmRoWmNja3pfbGtqY1VDVU5rcXZ1RGNOb0tSVFpvWWRsTy1zM1RNSHI4VXRKM2xvUjdhLXdxbF9CWUlydVRuOTlhZHFoamRFbmZGVGNHbXJqbERkMWZ4LXZWODdqRUEySWRLSl9XS3JkX0NPUQ?oc=5",
+     "published": "2026-12-11T01:16:00+00:00",
+     "summary": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81 AP News"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Don McLean, singer of American Pie, dies at 81",
+     "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-11T01:06:31+00:00",
+     "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81."
+    },
+    {
+     "outlet": "AP通信",
+     "title": "‘American Pie’ — the meaning and recording behind Don McLean’s classic song",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObW52SE1IYzVrT2dETm41S3RUdlF6ZmxrZWFKckNKS0xmM1RlNlp5VGZTZkstUVdsaUdVdUQ0M09LRXdPUDZ3ejZCNkQ0c2F6THZkdUhVeG9UMy13Qkdzd1BaOWlqRE5veU5fX2F3Qjh4YjR2RENweVE4NFpxT0NnQmJROTcxRkFPMG81OWlBSDI4UQ?oc=5",
+     "published": "2026-12-10T22:58:00+00:00",
+     "summary": "‘American Pie’ — the meaning and recording behind Don McLean’s classic song AP News"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Don McLean, Chronicler of the ’60s With “American Pie,” Dies at 81",
+     "link": "https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/",
+     "published": "2026-12-10T21:56:07+00:00",
+     "summary": "The folk singer-songwriter suffered a heart attack related to complications from heart disease"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘American Pie’ singer Don McLean has died at 81",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VZG1SMHVHbjg1bllwMHNoREdiT3pfTzAyYl9SZ1kwMEdxb2VWMVlMRzBGVWM2eWFkRHFEUzhsVldhMS02QkJGZ1pTTF9TYi1Cc2N2aVYtdTFMTzluUXZmWm9KQ01CRlNPeWxkU3V3?oc=5",
+     "published": "2026-12-10T21:37:35+00:00",
+     "summary": "‘American Pie’ singer Don McLean has died at 81 CNN"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Don McLean, Singer and Writer of ‘American Pie’ and ‘Vincent,’ Dies at 81",
+     "link": "https://variety.com/2026/music/news/don-mclean-dead-american-pie-1236971742/",
+     "published": "2026-12-10T21:23:55+00:00",
+     "summary": "Don McLean, the singer-songwriter best known for hits like “American Pie” and “Vincent,” has died. He was 81. McLean died of cardiac arrest brought on by complications of heart disease on Thursday at Eisenhower Health in Rancho Mirage, Cali"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Don McLean, ‘American Pie’ Singer-Songwriter, Dead at 81",
+     "link": "https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836/",
+     "published": "2026-12-10T21:23:32+00:00",
+     "summary": "Singer who documented American life after “The Day the Music Died” dies of cardiac arrest"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "UdzknfnfJM4",
+    "title": "Don McLean, 'American Pie' Singer, Dead at 81",
+    "channel": "Entertainment Tonight",
+    "published": "2026-12-10T21:15:34Z",
+    "hours_since": 21,
+    "views": 321081,
+    "url": "https://www.youtube.com/watch?v=UdzknfnfJM4",
+    "views_per_hour": 15290
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s13",
+   "label": "Janet Jackson defends Justin Timberlake after Super Bowl incident",
+   "artists": [
+    "Janet Jackson",
+    "Justin Timberlake"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "Consequence",
+    "NME",
+    "NME Japan",
+    "Rolling Stone",
+    "Variety",
+    "Vibe"
+   ],
+   "n_outlets": 6,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 5,
+   "score": 6,
+   "latest": "2026-12-11T17:24:23+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "Janet Jackson Says Justin Timberlake Was Treated “Very Unfairly” Following Super Bowl Incident",
+     "link": "https://consequence.net/2026/12/janet-jackson-justin-timberlake-super-bowl-treated-unfairly/",
+     "published": "2026-12-11T17:24:23+00:00",
+     "summary": "In the Apple TV docuseries TIMBERLAKE, Jackson said her 2004 Super Bowl halftime show collaborator is still facing criticism \"to this day.\" Janet Jackson Says Justin Timberlake Was Treated “Very Unfairly” Following Super Bowl Incident Eddie"
+    },
+    {
+     "outlet": "NME",
+     "title": "Janet Jackson says Justin Timberlake was “treated very unfairly” after Super Bowl controversy",
+     "link": "https://www.nme.com/news/music/janet-jackson-says-justin-timberlake-was-treated-unfairly-super-bowl-controversy-3978628",
+     "published": "2026-12-11T16:36:32+00:00",
+     "summary": "\"He didn’t deserve that. Neither did I\" The post Janet Jackson says Justin Timberlake was “treated very unfairly” after Super Bowl controversy appeared first on NME ."
+    },
+    {
+     "outlet": "Vibe",
+     "title": "Janet Jackson Defends Justin Timberlake, Says They Were “Treated Unfairly” After Super Bowl",
+     "link": "https://www.vibe.com/news/entertainment/justin-timberlake-janet-jackson-apple-tv-docuseries-1235206698/",
+     "published": "2026-12-11T12:30:00+00:00",
+     "summary": "Jackson refused to discuss the controversial \"wardrobe malfunction\" directly in new Apple TV+ documentary series 'Timberlake'"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "ジャネット・ジャクソン、スーパーボウルでのジャスティン・ティンバーレイクとの共演について語る",
+     "link": "https://nme-jp.com/news/175246/",
+     "published": "2026-12-11T12:00:19+00:00",
+     "summary": "ジャネット・ジャクソンはスーパーボウルでのジャスティン・ティンバーレイクとの共演について語っている。"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Janet Jackson Defends Justin Timberlake, Says They Were ‘Treated Unfairly’ After Super Bowl",
+     "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-janet-jackson-super-bowl-timberlake-doc-1235673827/",
+     "published": "2026-12-11T03:26:01+00:00",
+     "summary": "Jackson refused to discuss the controversial \"wardrobe malfunction\" directly in new Apple TV+ documentary series Timberlake"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Janet Jackson Defends Justin Timberlake, 22 Years After Super Bowl Incident: ‘He Was Treated Unfairly’ and ‘Is Still Going Through It’",
+     "link": "https://variety.com/2026/music/news/janet-jackson-defends-justin-timberlake-apple-documentary-super-bowl-1236971660/",
+     "published": "2026-12-11T02:00:00+00:00",
+     "summary": "SPOILER ALERT: The following story contains details from the first two episodes of “Timberlake,” now streaming on Apple TV. Janet Jackson opens up about the infamous Super Bowl wardrobe malfunction during a brief appearance in Apple TV’s fo"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s7",
+   "label": "Justice releases 51-track Grand Theft Auto VI original score",
+   "artists": [
+    "Justice"
+   ],
+   "genre": "Dance",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "BBC",
+    "Billboard",
+    "Consequence",
+    "EDM.com",
+    "Pitchfork",
+    "Rolling Stone"
+   ],
+   "n_outlets": 6,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 6,
+   "score": 7,
+   "latest": "2026-12-11T17:02:39+00:00",
+   "articles": [
+    {
+     "outlet": "Pitchfork",
+     "title": "The Weeknd and Justice Premiere New Song in GTA VI Universe",
+     "link": "https://pitchfork.com/story/the-weeknd-and-justice-premiere-new-song-in-gta-vi-universe/",
+     "published": "2026-12-11T17:02:39+00:00",
+     "summary": "An animated Abel Tesfaye rematerialises IRL to duet with Michael McDonald in an elaborate Game Awards performance"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "The Weeknd and Michael McDonald Perform Their GTA 6 Songs at The Game Awards: Watch",
+     "link": "https://consequence.net/2026/12/gta-6-performance-the-game-awards-the-weeknd-michael-mcdonald/",
+     "published": "2026-12-11T15:45:57+00:00",
+     "summary": "\"My Only Vice\" and \"Starting From Zero\" appear on Justice's original score and play integral parts in the blockbuster game. The Weeknd and Michael McDonald Perform Their GTA 6 Songs at The Game Awards: Watch Travis Bland and Eddie Fu"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Hear the Weeknd and Justice’s ‘GTA VI’ Song ‘My Only Vice’ Outside of Vice City",
+     "link": "https://www.rollingstone.com/music/music-news/the-weeknd-justice-gta-vi-song-my-only-vice-1235674269/",
+     "published": "2026-12-11T14:54:16+00:00",
+     "summary": "Singer also duets with Michael McDonald on GTA VI’ s “Starting From Zero” at The Game Awards"
+    },
+    {
+     "outlet": "EDM.com",
+     "title": "Listen to Justice’s Star-Studded ‘Grand Theft Auto VI’ Score",
+     "link": "https://edm.com/music-releases/justice-grand-theft-auto-vi-original-score/",
+     "published": "2026-12-11T10:54:57+00:00",
+     "summary": "The music that has been following 'GTA IV' players through the game is now available as an album from Justice. The post Listen to Justice’s Star-Studded ‘Grand Theft Auto VI’ Score appeared first on EDM ."
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Justice Releases 51-Track ‘GTA VI’ Score With New Collabs Featuring The Weeknd & Djo: Stream It Now",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3dmSUU4azRiRFhZbHR0Vm81WmNyYVZwQVFXTW1YWWdRQjJRYTc0aENXa0VrMkNVUFc3Ml9LQVFTOEwxYnhwZ1BsRE5NcGtLR3BHZG95YnFfem4xNmVERnh2a0dhdmhRTzBBRlcwMzlxTlhJRENlSFdwZFJRalQwbFI1djhLWjdOQ3k1NFotVDJ5V3B6eloyckdOUTkwOXIxUm92VGxR?oc=5",
+     "published": "2026-12-11T05:02:47+00:00",
+     "summary": "Justice Releases 51-Track ‘GTA VI’ Score With New Collabs Featuring The Weeknd & Djo: Stream It Now Billboard"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream",
+     "link": "https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/",
+     "published": "2026-12-11T05:00:31+00:00",
+     "summary": "The French electronic duo's first video game score spans more than 50 tracks in all. Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream Karan Singh"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
+     "link": "https://www.bbc.co.uk/news/articles/c5n4e1vm3mx1o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-11T00:00:39+00:00",
+     "summary": "The French electro duo say Dire Straits and Miami Vice helped to shape the game's sonic landscape."
+    }
+   ],
+   "chart": [
+    {
+     "id": "eGEHubiSgXg",
+     "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
+     "channel": "Justice - Topic",
+     "published": "2026-12-10T21:58:39Z",
+     "hours_since": 20,
+     "views": 424427,
+     "url": "https://www.youtube.com/watch?v=eGEHubiSgXg",
+     "region": "GB",
+     "rank": 24
+    }
+   ],
+   "video": {
+    "id": "eGEHubiSgXg",
+    "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
+    "channel": "Justice - Topic",
+    "published": "2026-12-10T21:58:39Z",
+    "hours_since": 20,
+    "views": 424427,
+    "url": "https://www.youtube.com/watch?v=eGEHubiSgXg",
+    "region": "GB",
+    "rank": 24
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s40",
+   "label": "Fyre Festival plans 2027 relaunch in Fiji without Billy McFarland",
+   "artists": [],
+   "genre": "POP",
+   "kind": "festival",
+   "talk": 2,
+   "outlets": [
+    "DJ Mag",
+    "NME"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-11T17:33:04+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Fyre Festival to return in 2027 with Andy King but not Billy McFarland",
+     "link": "https://www.nme.com/news/music/fyre-festival-to-return-in-2027-with-andy-king-but-not-billy-mcfarland-3978657",
+     "published": "2026-12-11T17:33:04+00:00",
+     "summary": "\"History doesn’t have to repeat itself. New team, new story\" The post Fyre Festival to return in 2027 with Andy King but not Billy McFarland appeared first on NME ."
+    },
+    {
+     "outlet": "DJ Mag",
+     "title": "Fyre Festival plans to relaunch in Fiji without original founder Billy McFarland",
+     "link": "https://djmag.com/news/fyre-festival-plans-relaunch-fiji-without-original-founder-billy-mcfarland",
+     "published": "2026-12-10T16:08:22+00:00",
+     "summary": "The festival will be \"reborn\" in November 2027 on Fiji’s Mamanuca Islands"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s39",
+   "label": "TIDAL removes fully AI-generated music from platform",
+   "artists": [],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 2,
+   "outlets": [
+    "EDM.com",
+    "Your EDM"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-11T09:40:18+00:00",
+   "articles": [
+    {
+     "outlet": "Your EDM",
+     "title": "TIDAL Begins Removing Fully AI-Generated Music From Its Platform",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRDltRWdJNkp3ZFpLMlV4dm9RMGJsTU1kOHR0UmpoN1VzTUk1MmlrMF9ybW1CWnp1Z3FDSHROV3FvYW1oYWFWNDhEOG1LVzRhYlBLSjh6QWkxRHc4OFUxOGczeEh4VzJEUjJpYWY3LXhFenNTYTdla3R6THFvQ2JSTk85cWNfMWtJc3dFMHRmeFFQQ2IzSFRIdjRKb0dfZ1pndEE?oc=5",
+     "published": "2026-12-11T09:40:18+00:00",
+     "summary": "TIDAL Begins Removing Fully AI-Generated Music From Its Platform Your EDM"
+    },
+    {
+     "outlet": "EDM.com",
+     "title": "Tidal Moves From Demonetizing AI-Generated Songs to Removing Them Entirely",
+     "link": "https://edm.com/news/tidal-purges-ai-generated-music/",
+     "published": "2026-12-10T18:48:44+00:00",
+     "summary": "The Block-owned streaming service began purging fully AI-generated songs on Wednesday, following through on a ban it announced last month. The post Tidal Moves From Demonetizing AI-Generated Songs to Removing Them Entirely appeared first on"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s14",
+   "label": "Justin Timberlake reflects on Britney Spears breakup in new documentary",
+   "artists": [
+    "Justin Timberlake",
+    "Britney Spears"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "Rolling Stone",
+    "Variety"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-11T03:45:00+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’",
+     "link": "https://variety.com/2026/tv/news/justin-timberlake-britney-spears-cheating-memoir-documentary-1236969621/",
+     "published": "2026-12-11T03:45:00+00:00",
+     "summary": "SPOILER ALERT: The following story contains details from the first two episodes of “Timberlake,” now streaming on Apple TV. Justin Timberlake and Britney Spears’ romance is at the center of his the documentary, “Timberlake.” The first two e"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Justin Timberlake Says Finding Out Britney Spears Cheated ‘Stunted’ Him",
+     "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-breakup-cheating-1235673516/",
+     "published": "2026-12-11T02:59:27+00:00",
+     "summary": "Timberlake and Spears famously dated from 1999 to 2002"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "John Mayer Announces His Father’s Death at 99: ‘I Miss Him Already’",
+     "link": "https://www.rollingstone.com/music/music-news/john-mayer-father-richard-mayer-death-1235674113/",
+     "published": "2026-12-11T02:58:54+00:00",
+     "summary": "In a moving tribute to Richard Mayer, the singer wrote, “the greatest honor I’ll ever know is that I was able to help take care of my father in his later years, along with my siblings”"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s99",
+   "label": "AI copyright law changes in Australia spark artist concerns",
+   "artists": [],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 2,
+   "outlets": [
+    "BBC"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-10T19:28:58+00:00",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+     "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-10T19:28:58+00:00",
+     "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\"."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s3",
+   "label": "Dead Man's Bones release new ballad \"Blue Light\" after 17-year hiatus",
+   "artists": [
+    "Dead Man's Bones"
+   ],
+   "genre": "Other",
+   "kind": "release",
+   "talk": 1,
+   "outlets": [
+    "Consequence",
+    "Pitchfork",
+    "Rolling Stone"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2026-12-11T17:22:13+00:00",
+   "articles": [
+    {
+     "outlet": "Pitchfork",
+     "title": "Hear Dead Man’s Bones’ New Song “Blue Light”",
+     "link": "https://pitchfork.com/story/hear-dead-mans-bones-new-song-blue-light/",
+     "published": "2026-12-11T17:22:13+00:00",
+     "summary": "The second comeback single from Ryan Gosling and Zach Shields’ ooky-spooky folk duo"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Dead Man’s Bones Reflect on Aging on New Ballad ‘Blue Light’",
+     "link": "https://www.rollingstone.com/music/music-news/dead-mans-bones-new-song-blue-light-ryan-gosling-1235674499/",
+     "published": "2026-12-11T17:21:41+00:00",
+     "summary": "Ryan Gosling and Zach Shields share second new song after surprise return following 17-year hiatus"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Ryan Gosling’s Dead Man’s Bones Unveil New Song “Blue Light”: Stream",
+     "link": "https://consequence.net/2026/12/dead-mans-bones-blue-light-ryan-gosling-stream/",
+     "published": "2026-12-11T16:18:09+00:00",
+     "summary": "The new ballad follows October's \"Lost in the Night,\" which served as Ryan Gosling and Zach Shields' first new song as Dead Man's Bones in 17 years. Ryan Gosling’s Dead Man’s Bones Unveil New Song “Blue Light”: Stream Paolo Ragusa"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s12",
+   "label": "Randy Newman writes new song about Taylor Swift",
+   "artists": [
+    "Randy Newman",
+    "Taylor Swift"
+   ],
+   "genre": "POP",
+   "kind": "collab",
+   "talk": 1,
+   "outlets": [
+    "NME Japan",
+    "Pitchfork",
+    "Variety"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-12-11T10:00:06+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "テイラー・スウィフト、ランディ・ニューマンが共演を受けて書いた新曲をライヴで披露",
+     "link": "https://nme-jp.com/news/175235/",
+     "published": "2026-12-11T10:00:06+00:00",
+     "summary": "ランディ・ニューマンはロサンゼルスで行われた公演でテイラー・スウィフトについて書いた新曲を初披露して、観客の中にテイラー・スウィフトがいたことを明かしている。"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Randy Newman Wrote a Song About Taylor Swift",
+     "link": "https://pitchfork.com/story/randy-newman-wrote-a-song-about-taylor-swift/",
+     "published": "2026-12-10T19:23:38+00:00",
+     "summary": "In it, he calls her “the greatest celebrity the world has ever known”"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Taylor Swift Salutes Randy Newman at Society of Composers & Lyricists Event: ‘Every New Generation Born Creates Randy Newman Fans — Like Me’",
+     "link": "https://variety.com/2026/music/news/taylor-swift-speech-randy-newman-society-composers-lyricists-1236971546/",
+     "published": "2026-12-10T19:03:27+00:00",
+     "summary": "The iconic American singer-songwriter-composer Randy Newman was honored with a Lifetime Achievement Award by the Society of Composers & Lyricists Wednesday night including a surprise introduction by Taylor Swift. Swift, who wrote and sings "
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "y4PyCovVwIk",
+    "title": "Taylor Swift Honors Randy Newman, Then He Plays a Song He Wrote for Her ",
+    "channel": "The Movie Buddy",
+    "published": "2026-12-10T13:54:06Z",
+    "hours_since": 29,
+    "views": 50883,
+    "url": "https://www.youtube.com/watch?v=y4PyCovVwIk",
+    "views_per_hour": 1755
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s60",
+   "label": "Grammy categories discussion: New R&B collaboration award potential",
+   "artists": [],
+   "genre": "POP",
+   "kind": "award",
+   "talk": 2,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T18:19:55+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Op-Ed: Can a New Grammy Category Give R&B Groups the Big Boost They Need?",
+     "link": "https://www.billboard.com/pro/grammys-new-rb-category-significance-op-ed/",
+     "published": "2026-12-11T18:19:55+00:00",
+     "summary": "The best R&B collaboration by a duo/group performance award could help boost groups into mainstream stardom. Now voters just need to give them the attention they deserve."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s53",
+   "label": "Benzino challenges Eminem to sit down with more Black podcast hosts",
+   "artists": [
+    "Benzino",
+    "Eminem"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T18:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Benzino Challenges Eminem To Sit Down With More Black Podcast Hosts",
+     "link": "https://allhiphop.com/news/benzino-challenges-eminem-to-sit-down-with-more-black-podcast-hosts/",
+     "published": "2026-12-11T18:00:00+00:00",
+     "summary": "Benzino argues that an appearance by Eminem can bring listeners to a Black host's show and asks for more interviews in Detroit."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s38",
+   "label": "Vevo music video platform to shut down in March 2027",
+   "artists": [],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 2,
+   "outlets": [
+    "Mixmag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T17:12:00+00:00",
+   "articles": [
+    {
+     "outlet": "Mixmag",
+     "title": "Music video company Vevo to shut down in 2027",
+     "link": "https://mixmag.net/read/music-video-vevo-to-shut-down-2027-after-17-years-news",
+     "published": "2026-12-11T17:12:00+00:00",
+     "summary": "The brand will cease operations in March 2027 after 17 years Continue reading..."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s61",
+   "label": "AI remixing tools will let listeners modify master recordings",
+   "artists": [],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 2,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T17:00:58+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Op-Ed: AI Remixing Tools Will Soon Let You Mess With Masters. What Does That Mean For Artists?",
+     "link": "https://www.billboard.com/pro/music-ai-remixing-tools-impact-master-recordings-analysis/",
+     "published": "2026-12-11T17:00:58+00:00",
+     "summary": "Sources tell Billboard that Spotify is planning to launch an AI remixing tool early next year, and Udio, Suno and Klay are also busy developing similar products."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s88",
+   "label": "Lady Gaga cast in The Witcher 4",
+   "artists": [
+    "Lady Gaga"
+   ],
+   "genre": "POP",
+   "kind": "announcement",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "NME",
+    "Variety"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2026-12-11T17:50:35+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Lady Gaga Dresses Up as ‘Witcher 4’ Character Aurelia to Celebrate Game Casting: ‘Lest the Horrors Devour Us’",
+     "link": "https://www.billboard.com/music/music-news/lady-gaga-dresses-witcher-4-character-aurelia-game-casting-1236403741/",
+     "published": "2026-12-11T17:50:35+00:00",
+     "summary": "\"Beneath this regal facade, a dark and savage monster still lurks,\" reads a description of her character."
+    },
+    {
+     "outlet": "NME",
+     "title": "Lady Gaga will star in ‘The Witcher 4’ opposite ‘Harry Potter’ actor Matthew Lewis",
+     "link": "https://www.nme.com/news/gaming-news/lady-gaga-witcher-4-role-aurelia-harry-potter-matthew-lewis-release-date-3978572",
+     "published": "2026-12-11T10:39:03+00:00",
+     "summary": "\"Beneath this regal facade, a dark and savage monster lurks\" The post Lady Gaga will star in ‘The Witcher 4’ opposite ‘Harry Potter’ actor Matthew Lewis appeared first on NME ."
+    },
+    {
+     "outlet": "Variety",
+     "title": "Lady Gaga Joins ‘The Witcher 4’ as Game Sets 2028 Release",
+     "link": "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-2028-release-date-1236971421/",
+     "published": "2026-12-11T01:23:13+00:00",
+     "summary": "Lady Gaga has been cast as a voice and motion-capture actor for CD Projekt Red’s highly anticipated “The Witcher 4” video game. In a new trailer for the game, which debuted Thursday during The Game Awards, we’re introduced to Gaga’s charact"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "ep9S983_0yk",
+    "title": "The Witcher IV World Premiere Trailer with Lady Gaga from The Game Awards 2026",
+    "channel": "thegameawards",
+    "published": "2026-12-11T01:32:10Z",
+    "hours_since": 17,
+    "views": 666774,
+    "url": "https://www.youtube.com/watch?v=ep9S983_0yk",
+    "views_per_hour": 39222
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s26",
+   "label": "Take That to receive Outstanding Contribution award at BRITs 2027",
+   "artists": [
+    "Take That"
+   ],
+   "genre": "POP",
+   "kind": "award",
+   "talk": 0,
+   "outlets": [
+    "BBC",
+    "NME"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-12-11T11:31:25+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "BRITs 2027: Take That to be honoured with Outstanding Contribution To Music award",
+     "link": "https://www.nme.com/news/music/brits-2027-take-that-to-be-honoured-with-outstanding-contribution-to-music-award-3978586",
+     "published": "2026-12-11T11:31:25+00:00",
+     "summary": "The trio will also perform live at next year's ceremony The post BRITs 2027: Take That to be honoured with Outstanding Contribution To Music award appeared first on NME ."
+    },
+    {
+     "outlet": "BBC",
+     "title": "Take That to be honoured by Brits 'in the city where it all started'",
+     "link": "https://www.bbc.co.uk/news/articles/c64gnywzrgd7o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-11T08:01:12+00:00",
+     "summary": "The group say they are excited to receive the honour in \"the city where it all started for us\"."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s52",
+   "label": "Blueface's Beverly Hills Hotel case awaiting prosecution proceedings",
+   "artists": [
+    "Blueface"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T18:15:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Blueface’s Beverly Hills Hotel Case Hadn’t Reached Prosecutors A Week After Arrest",
+     "link": "https://allhiphop.com/news/blueface-beverly-hills-case-prosecutors-february-court-date/",
+     "published": "2026-12-11T18:15:00+00:00",
+     "summary": "Beverly Hills police say they have until Blueface's February 2 court date to send prosecutors the case from his hotel arrest."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s54",
+   "label": "Young M.A. reveals how she got Tory Lanez verse from prison",
+   "artists": [
+    "Young M.A.",
+    "Tory Lanez"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T17:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Young M.A Reveals How She Landed A Tory Lanez Verse From Prison",
+     "link": "https://allhiphop.com/news/young-m-a-reveals-how-she-landed-a-tory-lanez-verse-from-prison/",
+     "published": "2026-12-11T17:00:00+00:00",
+     "summary": "Young M.A explains how she got Tory Lanez on \"Gyal Dem Ryte\" and why another verse on KWEEN began in a truck in Chicago."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s5",
+   "label": "Phoebe Bridgers distributes Lost Weekend demos on USB drives at Berlin show",
+   "artists": [
+    "Phoebe Bridgers"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Consequence"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T15:26:12+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "Phoebe Bridgers Is Handing Out USB Drives of Lost Weekend Demos on Tour",
+     "link": "https://consequence.net/2026/12/phoebe-bridgers-lost-demos-usb-drives/",
+     "published": "2026-12-11T15:26:12+00:00",
+     "summary": "Fans at Bridgers' Berlin show received a USB drive containing nearly an hours worth of Lost Weekend demos, outtakes, and alternate versions. Phoebe Bridgers Is Handing Out USB Drives of Lost Weekend Demos on Tour Paolo Ragusa"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s86",
+   "label": "Doja Cat presents GTA VI music award at Game Awards",
+   "artists": [
+    "Doja Cat"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T15:00:24+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Doja Cat Presents GTA VI Music Award After Calling Out Rockstar",
+     "link": "https://allhiphop.com/news/doja-cat-presents-gta-vi-music-award-game-awards/",
+     "published": "2026-12-11T15:00:24+00:00",
+     "summary": "Doja Cat named GTA VI the music winner at The Game Awards three weeks after telling Rockstar she wanted a song in the game."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s90",
+   "label": "Olivia Rodrigo on friendship with The Cure's Robert Smith",
+   "artists": [
+    "Olivia Rodrigo",
+    "Robert Smith"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T14:07:20+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Olivia Rodrigo on her friendship with The Cure’s Robert Smith: “He sends me pictures of his sheep”",
+     "link": "https://www.nme.com/news/music/olivia-rodrigo-on-friendship-with-the-cures-robert-smith-sheep-pictures-3978620",
+     "published": "2026-12-11T14:07:20+00:00",
+     "summary": "The singer said Smith signs off his emails with \"Aloha\" and types in all caps The post Olivia Rodrigo on her friendship with The Cure’s Robert Smith: “He sends me pictures of his sheep” appeared first on NME ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s9",
+   "label": "Charli XCX credits Madonna collaboration with inspiring studio work",
+   "artists": [
+    "Charli XCX",
+    "Madonna"
+   ],
+   "genre": "POP",
+   "kind": "collab",
+   "talk": 1,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T12:42:51+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Charli XCX says Madonna collab “inspired me to start getting back into the studio with other artists again”",
+     "link": "https://www.nme.com/news/charli-xcx-says-madonna-collab-inspired-her-to-get-in-studio-with-other-artists-3978606",
+     "published": "2026-12-11T12:42:51+00:00",
+     "summary": "\"That’s what I’ve been doing for the past few months,\" said the pop star as she looked to 2027, while also responding to her Grammy nominations and being \"memed\" at the MTV VMAs The post Charli XCX says Madonna collab “inspired me to start "
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s95",
+   "label": "Glasgow nightclub The Garage to close after 32 years",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "business",
+   "talk": 1,
+   "outlets": [
+    "Mixmag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T12:02:00+00:00",
+   "articles": [
+    {
+     "outlet": "Mixmag",
+     "title": "Legendary Glasgow nightclub The Garage to close after 32 years",
+     "link": "https://mixmag.net/read/legendary-glasgow-nightclub-the-garage-close-after-32-years-news",
+     "published": "2026-12-11T12:02:00+00:00",
+     "summary": "The news was shared just days after the club was acquired by its new owner Continue reading..."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s41",
+   "label": "Universal Music Group and Temasek joint venture to acquire Greater China catalogs",
+   "artists": [],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 1,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T09:58:13+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs",
+     "link": "https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/",
+     "published": "2026-12-11T09:58:13+00:00",
+     "summary": "Universal Music Group and Singapore investment giant Temasek are teaming up on a joint venture, expected to launch with $800 million in equity, that will acquire music catalogs from Greater China and the Chinese diaspora. The venture, to be"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s31",
+   "label": "Shakira shares story behind global hit \"Dai Dai\"",
+   "artists": [
+    "Shakira"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T09:54:47+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "How Shakira Took ‘Dai Dai’ From a Guitar Riff to a Global Smash: ‘It Was Pretty Magical’",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nVVhYMUJGcEZhSjhHbVVZZlB6NVZidWd5V2YxR0ltNXIzMlBZMFdEb0lvYlhvd2QwUXg3c3E5SmIybm16Njc4WXMyMkJzX1Zzd3F2SnhwSl96SndFaTRLZjA5OFFvTDRQSUZfZFRzY2wyZDNJUUFN?oc=5",
+     "published": "2026-12-11T09:54:47+00:00",
+     "summary": "How Shakira Took ‘Dai Dai’ From a Guitar Riff to a Global Smash: ‘It Was Pretty Magical’ Billboard"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s97",
+   "label": "Head Trip 2026 electronic festival recap with seven takeaways",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "festival",
+   "talk": 1,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T08:45:24+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Head Trip 2026: Seven Takeaways From the Historic Festival",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZW5JMzZJT2lCZEI5ekFfNkpsaGZfY0ZDSndVV0owb0dvTHVocGpWTUExNTY5SmdScEM0M1RXVFFrLUVWNmpQZEpXQm44dnpFMm5LRGU5STVhakNfZVdUXzhUTUtDcklqNUhfS0V5aVJNd3hqeUhNZjNqN3J1a2Ewa1pwNzhEX3RyV1kxSjdEeExDQjdi?oc=5",
+     "published": "2026-12-11T08:45:24+00:00",
+     "summary": "Head Trip 2026: Seven Takeaways From the Historic Festival Billboard"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s98",
+   "label": "Kelela discusses Avatar Tour space between mosh pits and raves",
+   "artists": [
+    "Kelela"
+   ],
+   "genre": "Dance",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-10T19:18:17+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Kelela Reveals How She Found the Sacred Space Between Mosh Pits & Raves on Her New Avatar Tour: ‘I Want You to Be Confused’",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFlIQVQ2Nk51LWZqVzdDNW5OOGJZNG5ZMHk1a0gyYmc3dTM0RVZ1b1BMd2RGX1hvUjBJazQ2c1R4ZWc4eUdsazA0aXZ2NDROWE9oYjZtSEJCd05oT2ZqQmJxMTlpbTZadjk0SjdFYnljUkZHVEV6bUlNRzFkWkNaTGxycnM1ek5zdjV4YUF6eF9qMlhvTFc1QXgxOWVESnA1T3BLZC1lSWZwSFA4UFdpMVZR?oc=5",
+     "published": "2026-12-10T19:18:17+00:00",
+     "summary": "Kelela Reveals How She Found the Sacred Space Between Mosh Pits & Raves on Her New Avatar Tour: ‘I Want You to Be Confused’ Billboard"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s21",
+   "label": "MEUTE German techno marching band announces Japan debut",
+   "artists": [
+    "MEUTE"
+   ],
+   "genre": "Dance",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "CDJournal.com",
+    "EYESCREAM",
+    "NME Japan",
+    "PR TIMES",
+    "Pointed",
+    "Yahoo!ニュース",
+    "amass",
+    "au Webポータル",
+    "ニコニコニュース",
+    "ライブドアニュース",
+    "リアルサウンド",
+    "千葉テレビ放送株式会社"
+   ],
+   "n_outlets": 12,
+   "jp_outlets": [
+    "CDJournal.com",
+    "EYESCREAM",
+    "NME Japan",
+    "PR TIMES",
+    "Pointed",
+    "Yahoo!ニュース",
+    "amass",
+    "au Webポータル",
+    "ニコニコニュース",
+    "ライブドアニュース",
+    "リアルサウンド",
+    "千葉テレビ放送株式会社"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-11T12:15:29+00:00",
+   "articles": [
+    {
+     "outlet": "ニコニコニュース",
+     "title": "ドイツ発、世界を熱狂させるテクノ・マーチングバンド MEUTE（モイテ）、初来日が決定！2027.2.10 渋谷ストリーム ホール",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40ZWZkcEdCV3dJN2lZMFM1QmVPWjdGcV92elBjS0FRdWJ1OG1BUFUyMDhkZWdfUmtpVUozOW9FMnVhN0l6VkpkZkROV1J4TjQ4X3FBUDZQLTNRblBCLWotTXlYNjFXQjhXb2hnNklPTTVRMC14T3pBVzZvUQ?oc=5",
+     "published": "2026-12-11T12:15:29+00:00",
+     "summary": "ドイツ発、世界を熱狂させるテクノ・マーチングバンド MEUTE（モイテ）、初来日が決定！2027.2.10 渋谷ストリーム ホール ニコニコニュース"
+    },
+    {
+     "outlet": "EYESCREAM",
+     "title": "ドイツ発テクノ・マーチングバンドMEUTEが待望の初来日。渋谷ストリームホールでライブを開催",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBdnZ0N2RPUGx4dXVxRnIwVkI4Y0duZzdUbS1ocGRlYVBPeDJlUGdZYmY5Ml9JQXFmYXREZWRJY3Qwc3NvN3k4LUtn?oc=5",
+     "published": "2026-12-11T10:17:22+00:00",
+     "summary": "ドイツ発テクノ・マーチングバンドMEUTEが待望の初来日。渋谷ストリームホールでライブを開催 EYESCREAM"
+    },
+    {
+     "outlet": "リアルサウンド",
+     "title": "ドイツのテクノマーチングバンド MEUTE、来年2月に渋谷ストリーム ホールにて初来日公演開催",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kMG5iY3hlVnVxOXBiTTd0ZDdMOWNWdVhNeE5wZjRsX0VmSmJDeXNYTjRUdnBqVnhzLWp4UWF0bHRyeXNvcFYwVjRyTld1c2xkajd5dFRoYUpPUdIBX0FVX3lxTE9KVGgzTmlvNFpLdGk1Q2JvZWdGWWNGU2lVNTh5emRmc1Axb0trdFFKYTFjRXBTejZORG9oOFVXRlpwWW5rTFZ3QlZJRl8tWEVzQnN0MEJfNkdYS1lzUTFV?oc=5",
+     "published": "2026-12-11T08:00:45+00:00",
+     "summary": "ドイツのテクノマーチングバンド MEUTE、来年2月に渋谷ストリーム ホールにて初来日公演開催 リアルサウンド"
+    },
+    {
+     "outlet": "ライブドアニュース",
+     "title": "ドイツのテクノマーチングバンド MEUTE、来年2月に渋谷ストリーム ホールにて初来日公演開催 (2026年12月11日掲載)",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dENfMms3TWFjal9tZkllWlFnc21ZRkt4VzhhbU5kUFRieE1qbEctTGZJSU52S2pLeGxuRmkwWXM5NnFKN0VXY05EbkN6cUdJeXBkb2V3QTBObThtUXc?oc=5",
+     "published": "2026-12-11T08:00:45+00:00",
+     "summary": "ドイツのテクノマーチングバンド MEUTE、来年2月に渋谷ストリーム ホールにて初来日公演開催 (2026年12月11日掲載) ライブドアニュース"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "モイテ、2027年2月に来日公演が決定",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5vS3FPbnB1NXY2Zmljb3FFc3BEQ0M0TGU2YXdWa0xaeDNTU3ZGR1VYdktGX2VNQ1NRSE5TRWxwZVBESWNBSnc?oc=5",
+     "published": "2026-12-11T07:00:16+00:00",
+     "summary": "モイテ、2027年2月に来日公演が決定 NME Japan"
+    },
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "独の“テクノ・マーチングバンド”モイテ、初来日公演が決定 YouTube累計2億回再生超えのライヴアクトが上陸 (CDJournal)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdTZXcWhGbHE5UXZfeGtGMGkxTW50WjJybkJoYlNYY2dRWkh0UWNVaVBLSDNobWVCUUJldkpYVHNEMGlhTlFoTTB1c2U0Mm1MMGs5ZzhQRndrYzVkM05LZTd1RlFFdWJCRTc2MHJETU1fOGV1RFV2dHd3X2Nvd1lhZXhOaVNSVVhqT3gtVUdn?oc=5",
+     "published": "2026-12-11T04:02:57+00:00",
+     "summary": "独の“テクノ・マーチングバンド”モイテ、初来日公演が決定 YouTube累計2億回再生超えのライヴアクトが上陸 (CDJournal) Yahoo!ニュース"
+    },
+    {
+     "outlet": "千葉テレビ放送株式会社",
+     "title": "独の“テクノ・マーチングバンド”モイテ、初来日公演が決定 YouTube累計2億回再生超えのライヴアクトが上陸",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00bXc3SmQzaHBWY0YwYXQwc3VBVHh6WkJVOWlBZ3N4ZXJQU0ZCbVU5OXBIWjAyQ0lGck1qN0huOFBqS3dadmZTQ1NkanZRbFc1RWliUENNcEdVRTNtUWh4TlNCUmw?oc=5",
+     "published": "2026-12-11T03:56:23+00:00",
+     "summary": "独の“テクノ・マーチングバンド”モイテ、初来日公演が決定 YouTube累計2億回再生超えのライヴアクトが上陸 千葉テレビ放送株式会社"
+    },
+    {
+     "outlet": "au Webポータル",
+     "title": "独の“テクノ・マーチングバンド”モイテ、初来日公演が決定 YouTube累計2億回再生超えのライヴアクトが上陸",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xdzRIUjFiMlBESWJOVkw3WjBrX1ctTTVfcXBfX2F1cE13QUJJRk0yQV8xaGllOS05Vm5iNlVtd1FBYkx3bFFkVVBWY2ZNTkppVVRpNlk0VG02a3JMd1ZuNjZmOHBBT0N4NEhqOUVn?oc=5",
+     "published": "2026-12-11T03:56:22+00:00",
+     "summary": "独の“テクノ・マーチングバンド”モイテ、初来日公演が決定 YouTube累計2億回再生超えのライヴアクトが上陸 au Webポータル"
+    },
+    {
+     "outlet": "CDJournal.com",
+     "title": "独の“テクノ・マーチングバンド”モイテ、初来日公演が決定 YouTube累計2億回再生超えのライヴアクトが上陸",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VZm9LeFRWcWNCU1VaNjI3SGxrMElsdGJtT2FSTmxJUmFJYTZlSjY5ajR1QTBjeXRxU1lPZEowYkNXUjhYZGRGQURwcDVmZjZiQ0xWY09JNA?oc=5",
+     "published": "2026-12-11T03:42:00+00:00",
+     "summary": "独の“テクノ・マーチングバンド”モイテ、初来日公演が決定 YouTube累計2億回再生超えのライヴアクトが上陸 CDJournal.com"
+    },
+    {
+     "outlet": "PR TIMES",
+     "title": "ドイツ発、世界を熱狂させるテクノ・マーチングバンド MEUTE（モイテ）、初来日が決定！2027.2.10 渋谷ストリーム ホール",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EQnNhaXkxVmNnMW9YcjhrcmxVRnF6aFowSGVtcWVqZVBqUmtRQnQxWUFUTDl0UGpSRmkzOTdNY0JDSjdrRUtpa3BRVXR4dXh4QXliT1hlZXJMMXQzTGgydVU4YldWbUhKUlE?oc=5",
+     "published": "2026-12-11T03:30:02+00:00",
+     "summary": "ドイツ発、世界を熱狂させるテクノ・マーチングバンド MEUTE（モイテ）、初来日が決定！2027.2.10 渋谷ストリーム ホール PR TIMES"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s19",
+   "label": "Paul Simon announces first solo Japan tour in 36 years",
+   "artists": [
+    "Paul Simon"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 1,
+   "outlets": [
+    "Billboard JAPAN",
+    "Mikiki by TOWER RECORDS",
+    "NME Japan",
+    "Rolling Stone Japan(ローリングストーン ジャパン）",
+    "TRILL",
+    "Yahoo!ニュース",
+    "amass",
+    "ウドー音楽事務所",
+    "ソニーミュージックオフィシャルサイト",
+    "フロントロウ",
+    "読売新聞",
+    "ｄメニューニュース"
+   ],
+   "n_outlets": 12,
+   "jp_outlets": [
+    "Billboard JAPAN",
+    "Mikiki by TOWER RECORDS",
+    "NME Japan",
+    "Rolling Stone Japan(ローリングストーン ジャパン）",
+    "TRILL",
+    "Yahoo!ニュース",
+    "amass",
+    "ウドー音楽事務所",
+    "ソニーミュージックオフィシャルサイト",
+    "フロントロウ",
+    "読売新聞",
+    "ｄメニューニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-11T07:11:32+00:00",
+   "articles": [
+    {
+     "outlet": "ソニーミュージックオフィシャルサイト",
+     "title": "ポール・サイモン36年振りのソロ来日公演決定！ | ポール・サイモン | ソニーミュージックオフィシャルサイト",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83RmtKdnlPSjdwamEtaThURGt5SEtpcTJmamtoLXF6bzkxQTZjcFhoTURHeDJJUzZyYURVQ29ja3ZfQV9xZUFMQ3kwUHByTEFjS3pVemhMM3I2V0JGampMMnlHbHU0LUU?oc=5",
+     "published": "2026-12-11T07:11:32+00:00",
+     "summary": "ポール・サイモン36年振りのソロ来日公演決定！ | ポール・サイモン | ソニーミュージックオフィシャルサイト ソニーミュージックオフィシャルサイト"
+    },
+    {
+     "outlet": "TRILL",
+     "title": "ポール・サイモン、36年ぶりソロ来日決定。難聴を越え4月に日本へ",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MLXFlUVRVMWUwb3dfNlJFWHNvSUpPMmF4eklBaTBSR192WWhoRFNfTF9pZXdZRTJ2d1A1SWZUeFF0VHExYnQ4YzhQMmxPY00?oc=5",
+     "published": "2026-12-11T06:48:59+00:00",
+     "summary": "ポール・サイモン、36年ぶりソロ来日決定。難聴を越え4月に日本へ TRILL"
+    },
+    {
+     "outlet": "フロントロウ",
+     "title": "ポール・サイモン、36年ぶりソロ来日決定。難聴を越え4月に日本へ",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50UFNkLWZ4UVUtakxVYnFXLVljT2VrdGM1Qko5Vnd4YUN4MFhOci1yc2RiWktRN3NVc3Y5NGhWa2pZYXhMMFNZ?oc=5",
+     "published": "2026-12-11T06:40:00+00:00",
+     "summary": "ポール・サイモン、36年ぶりソロ来日決定。難聴を越え4月に日本へ フロントロウ"
+    },
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "ポール・サイモン、36年ぶりのソロ来日公演が決定",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yQjljUU1OcnpWM2dpNzdhS2FMb3kxYm5hTVY5SF9kZUxHM2F4SjN5STMyWGVCdWdNbmlTbE5wQzJYNU9heTJiQnF3SzBRa3ZfUGx3YTBhZU9JM2M3SVVzc3JqOUN0Q2hqQnZOU2daQ3lUeTVvUkpQTEtJOGVMZEU?oc=5",
+     "published": "2026-12-11T05:50:04+00:00",
+     "summary": "ポール・サイモン、36年ぶりのソロ来日公演が決定 Yahoo!ニュース"
+    },
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "ポール・サイモン、36年ぶりのソロ来日公演が決定 (Billboard JAPAN)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdW9PcTRXRjNISmo1RmpYUkNhN3VHVzBQWF9MMWxIQlpYMExhTmVuWldhMmZiVmhrbXZ1WUo0Vk9XTVZybHhRUW5GeGFkazR6TlRRRENqOFB0Nk95NFFqSjRDMXVXQlMxYTM0TXZmYzBrcFRJMmdKRXcwOFlpcWRiWTlKdm1aRmtEdUpVOTNR?oc=5",
+     "published": "2026-12-11T05:50:04+00:00",
+     "summary": "ポール・サイモン、36年ぶりのソロ来日公演が決定 (Billboard JAPAN) Yahoo!ニュース"
+    },
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "ポール・サイモン、36年ぶりのソロ来日公演が決定",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxX25YREw1dlZ2QkVhU1R2SXpqWHM4Snc5U2NZN0t2NEVKRjU5SGVkVk1PMWdGQVBnT0FZLUlyNnRZZzVZanlaWjBqdWlMV2VYQ3RfUmFSZW1YTTlOUHhyLXVR?oc=5",
+     "published": "2026-12-11T05:30:00+00:00",
+     "summary": "ポール・サイモン、36年ぶりのソロ来日公演が決定 Billboard JAPAN"
+    },
+    {
+     "outlet": "ｄメニューニュース",
+     "title": "85歳ポール・サイモン、難聴越え36年ぶりソロ来日へ 来年4月開催",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaDdEUGdPRUstSDdHMkR2R3Y4MFVxLVpXblZVU2pmSE10dU9PemNNOWdJU1JpUmM2VGVtMjhocFVNWjI5cFNpX2hXc3h6eDljakRsSlhBUDg0YURhZkw0V3IzSk5adDkzdllqa19iU1d4TGZuVWNsNG1wZ3MwNXJBTHZCVUN0cjBXZ0lSMy1FZVhCc0Rh0gGaAUFVX3lxTE1sTXc0THJVcV9tT2pyaG9sc21jdXNXX0lxV2ZmV0V3UWVybTB1YWZxY29LSTd5TFhmQ2U3eHNXWmNYWWt6T2hPX2RicF9rZjRGUm5jcTVxRmFWdEJIaldDX1lKYm1DeTYzVFUya3UtTkM2eTdjYTl4N0dzb3c2Ti1Ea0JjSklXYm9MQTdxdHpQSmtSZHV5UENSTGc?oc=5",
+     "published": "2026-12-11T05:30:00+00:00",
+     "summary": "85歳ポール・サイモン、難聴越え36年ぶりソロ来日へ 来年4月開催 ｄメニューニュース"
+    },
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "ポール・サイモン、ソロでは37年ぶりの来日公演を東京・広島・大阪・福岡で開催（CDJournal）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIY1ZpeUswS0ZyUHB1SG5DVzZmVF9VVHBLWXM0aWFlaFR5c2p3d2k3ZVl6aUo0Y0ZrWUhnbGRTWTE4bUNuemVZT0JPd2V6Zm1NUVZ3dkRrdFRwZWNKQlpISVpwdU55Yl9CaGt2OUJ4UVJVUnlOSFJ5WUl2SDkzUTQ?oc=5",
+     "published": "2026-12-11T04:02:57+00:00",
+     "summary": "ポール・サイモン、ソロでは37年ぶりの来日公演を東京・広島・大阪・福岡で開催（CDJournal） Yahoo!ニュース"
+    },
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "ポール・サイモン、36年ぶりのソロ来日公演が決定 難聴を乗り越え、85歳で日本のステージへ",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR1hRek1TMEUwd1hPdExFTEZaYjhpdk5GMWFTZzNueVpwVXF2RE5qVFZ1MmxYd21nRjRJWkk0bGUxTFZfdm90d1NNVEc2bUVORzUyQkVPVko0TlhONVhhRlkwTWxYSHlpeHU1TF9ZckcwTHYweEJxZ3FkLWV0TjFBWjZURUZadXRwUzRCSHVR?oc=5",
+     "published": "2026-12-11T03:55:58+00:00",
+     "summary": "ポール・サイモン、36年ぶりのソロ来日公演が決定 難聴を乗り越え、85歳で日本のステージへ Yahoo!ニュース"
+    },
+    {
+     "outlet": "amass",
+     "title": "ポール・サイモンの来日公演決定 ソロとしては36年ぶり",
+     "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1BeHFHc1VXSVN2U2RRdXVtN3IzOUZtT0dTUGRpcnIzU2lxdWtjOUZQV0lqUndGSGVMcS1Rag?oc=5",
+     "published": "2026-12-11T03:07:00+00:00",
+     "summary": "ポール・サイモンの来日公演決定 ソロとしては36年ぶり amass"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s10",
+   "label": "Sienna Spiro's debut album Visitor gets deluxe reissue; Japan debut sold out",
+   "artists": [
+    "Sienna Spiro"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "MUSIC LIFE CLUB",
+    "NME Japan",
+    "Pointed"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "MUSIC LIFE CLUB",
+    "NME Japan",
+    "Pointed"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-11T10:30:41+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "シエナ・スパイロ、“Mono No Aware”を披露したスタジオ・ライヴ映像が公開",
+     "link": "https://nme-jp.com/news/175238/",
+     "published": "2026-12-11T10:30:41+00:00",
+     "summary": "シエナ・スパイロは“Mono No Aware”を披露したスタジオ・ライヴ映像が公開されている。"
+    },
+    {
+     "outlet": "Pointed",
+     "title": "Sienna Spiro、デビュー・アルバム『Visitor』のデラックス盤が発売！初来日公演はソールドアウト",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQbGNjVEdhanhVWExPLTNZRTRBdm4waGlIUjBINFJBSEgwTm50MDFvUDJmRFFJXzVnZ1Ntb0xEb3Znc1pVZzR3SjRGLVJqTWhTM3liZk5ZYl9FUmliYUlqODlLTGJLS1B1WTd3Z1dra0R1aXpJS3ZB?oc=5",
+     "published": "2026-12-11T07:41:20+00:00",
+     "summary": "Sienna Spiro、デビュー・アルバム『Visitor』のデラックス盤が発売！初来日公演はソールドアウト Pointed"
+    },
+    {
+     "outlet": "MUSIC LIFE CLUB",
+     "title": "シエナ・スパイロ、初来日公演はソールドアウト！ デビュー・アルバム『Visitor』デラックス盤5商品も本日発売！",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wU3RjVXNmLVVDaU5nWnBKZDRPWlRsaDc0QXVxTkprOXhxbVpfODhWRDRkTU9paHF4WC01OWlaSGZxVGk1Rm1NQnBvYTFRN0QtMVNRMUJieV9pT3BDN2hsNURR?oc=5",
+     "published": "2026-12-11T03:41:06+00:00",
+     "summary": "シエナ・スパイロ、初来日公演はソールドアウト！ デビュー・アルバム『Visitor』デラックス盤5商品も本日発売！ MUSIC LIFE CLUB"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s23",
+   "label": "DYGL tour with Australian band Hockey Dad Japan debut",
+   "artists": [
+    "DYGL",
+    "Hockey Dad"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "DIGLE MAGAZINE",
+    "Skream!"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "DIGLE MAGAZINE",
+    "Skream!"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-11T09:08:31+00:00",
+   "articles": [
+    {
+     "outlet": "DIGLE MAGAZINE",
+     "title": "DYGL、3月に東京・名古屋・大阪・江ノ島を巡るツアーを開催——ゲストは初来日のHockey Dad",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Qb1h5dDl2UDBocnIwU2haQmwtVGxDZFF6VmRHZFJialRrbFM0cFIyRnBHR2UwMC1BS2JxR3dYbVdKXzd2QnNRSVdIbw?oc=5",
+     "published": "2026-12-11T09:08:31+00:00",
+     "summary": "DYGL、3月に東京・名古屋・大阪・江ノ島を巡るツアーを開催——ゲストは初来日のHockey Dad DIGLE MAGAZINE"
+    },
+    {
+     "outlet": "Skream!",
+     "title": "DYGL、初来日果たすオーストラリアのHOCKEY DADとのスプリット・ツアー来年3月に東京／名古屋／大阪／江ノ島で開催決定",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3a19BdDBwbWNRaTM5NGZvcm8yY05fZGhhZnNlRHplZ0tGNDRpU0ZRQUpwaWpwcVRCTXVUNkRfb1lROGp3X0ZMeUtIY3c4YmJNQVBuT0FQTnl4bzMxWGNHTElIdl9QcEhmY1ZVaFExeUc0UmU0?oc=5",
+     "published": "2026-12-11T09:00:00+00:00",
+     "summary": "DYGL、初来日果たすオーストラリアのHOCKEY DADとのスプリット・ツアー来年3月に東京／名古屋／大阪／江ノ島で開催決定 Skream!"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s24",
+   "label": "Igorrrr discusses aesthetics ahead of Japan debut",
+   "artists": [
+    "Igorrrr"
+   ],
+   "genre": "Other",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Rolling Stone Japan(ローリングストーン ジャパン）",
+    "Yahoo!ニュース"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "Rolling Stone Japan(ローリングストーン ジャパン）",
+    "Yahoo!ニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-11T08:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone Japan(ローリングストーン ジャパン）",
+     "title": "Igorrrが語る「混沌の美学」──メタルとブレイクコア、バロック音楽の共存、初来日への想い",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uaFB4ZU5kM2w0TG41cE9nb3FRYWRaemVCQVpIUUVPaVNCemRReXlqUFJNbFFacnFmeFlqRGhjYV9rM25EVlUyM25ib2pJc00wR3JaN1J0cDlZdzFBYVFaMmV3NUdIWE03?oc=5",
+     "published": "2026-12-11T08:00:00+00:00",
+     "summary": "Igorrrが語る「混沌の美学」──メタルとブレイクコア、バロック音楽の共存、初来日への想い Rolling Stone Japan(ローリングストーン ジャパン）"
+    },
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "Igorrrが語る「混沌の美学」──メタルとブレイクコア、バロック音楽の共存、初来日への想い",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwR3FxUXZULVpPZmFadi11dHFuQldMTFJJRzM4TTBiVXhWbUg0VTEyMnNLZVJsYVRDNHJwM3NiRUNWT0FDZDFlLXZJTy02SmEzaXUybEJITUhJNC1pV0FaWjhEcmgta0ZZWjlxTHVnVno4N3VtdVJJOFBsRms2cDA?oc=5",
+     "published": "2026-12-11T08:00:00+00:00",
+     "summary": "Igorrrが語る「混沌の美学」──メタルとブレイクコア、バロック音楽の共存、初来日への想い Yahoo!ニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s22",
+   "label": "Eric Johnson announces Japan tour dates",
+   "artists": [
+    "Eric Johnson"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "NME Japan",
+    "amass"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan",
+    "amass"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-11T07:27:00+00:00",
+   "articles": [
+    {
+     "outlet": "amass",
+     "title": "エリック・ジョンソンの来日公演決定",
+     "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1temZEcDlMZ05sOUFqZTZuU2N4aTZEdmljNzVRWTJDUjhDLXh1U1o5OWktVUQtMENia3N1Rw?oc=5",
+     "published": "2026-12-11T07:27:00+00:00",
+     "summary": "エリック・ジョンソンの来日公演決定 amass"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "エリック・ジョンソン、2027年4月から5月にかけて来日公演が決定",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5JQ2FiM1gtSDBpYUplMTlsbzBKUGpsMkRrV0ZrZW5WTE5rbnFua1VhN0I0WkxFTzNwZmJZY1VIWmtGdjVMc0E?oc=5",
+     "published": "2026-12-11T06:00:13+00:00",
+     "summary": "エリック・ジョンソン、2027年4月から5月にかけて来日公演が決定 NME Japan"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s34",
+   "label": "Alok collaborates with Massano on melodic house track ahead of Japan shows",
+   "artists": [
+    "Alok",
+    "Massano"
+   ],
+   "genre": "Dance",
+   "kind": "collab",
+   "talk": 0,
+   "outlets": [
+    "EDM MAXX"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "EDM MAXX"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-11T10:59:12+00:00",
+   "articles": [
+    {
+     "outlet": "EDM MAXX",
+     "title": "Alok – 来日公演を直前に控えるMassanoと初コラボ、壮大なメロディックハウスに両者のスタイルを凝縮",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9yUklRWi1IX1AtZkJWUEFuMjB6WDVacUdLNzctVTZJVXRxejZzdjV4VVRyRE1hRDdfdTF5dG5uYnVoOEZC?oc=5",
+     "published": "2026-12-11T10:59:12+00:00",
+     "summary": "Alok – 来日公演を直前に控えるMassanoと初コラボ、壮大なメロディックハウスに両者のスタイルを凝縮 EDM MAXX"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s84",
+   "label": "BOYNEXTDOOR Japan fan event success; stadium concert announced",
+   "artists": [
+    "BOYNEXTDOOR"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Kstyle"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Kstyle"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-11T07:31:58+00:00",
+   "articles": [
+    {
+     "outlet": "Kstyle",
+     "title": "【REPORT】BOYNEXTDOOR、来日ファンイベントが大盛況！日本初のスタジアム公演決定に感激「本当に涙が出そう」",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uMTZOb2QxTlRwQjJYTzQyQ2c0U2NIZ1djMUsyOU5uQUZEY0RCVGlnU1BwVTdoOW1vN0JRdkhpQXRZaDlMVjdWMjRzWW1HZEJhWUkzN1hlVElueGhQ?oc=5",
+     "published": "2026-12-11T07:31:58+00:00",
+     "summary": "【REPORT】BOYNEXTDOOR、来日ファンイベントが大盛況！日本初のスタジアム公演決定に感激「本当に涙が出そう」 Kstyle"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s33",
+   "label": "THE BOYZ Younghoon announces emergency Japan visit",
+   "artists": [
+    "THE BOYZ"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "ニコニコニュース"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "ニコニコニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-11T00:45:31+00:00",
+   "articles": [
+    {
+     "outlet": "ニコニコニュース",
+     "title": "THE BOYZのヨンフン、27年1月緊急来日決定！",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OMFp2cFNLejBMS0lSOFpreVNwdGNCN18xeHFXV0t0UkVUdDlsXzNmMy12c1pyUERKdFdnMTlUSTFQanhlSFRhd0ljVzlHTl96ZHlGeWNlVkk0RFJCWEJUanlHcDIzUlFuZ1ktY3lSQnlfZml6N1E?oc=5",
+     "published": "2026-12-11T00:45:31+00:00",
+     "summary": "THE BOYZのヨンフン、27年1月緊急来日決定！ ニコニコニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s82",
+   "label": "Mateus Asato Tokyo additional solo concert announced",
+   "artists": [
+    "Mateus Asato"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "ニコニコニュース"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "ニコニコニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-10T18:45:26+00:00",
+   "articles": [
+    {
+     "outlet": "ニコニコニュース",
+     "title": "SNSの1分から世界のトップステージへ ━━世界を震わせる21世紀のギター・アイコン、マテウス・アサト東京追加単独公演",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FazhXcnRoWWtLQXQwZmFxLVljaFFXcFRUdGFJbWJ5X2hPU0tUUVpuVDBSa2FNTHc5M0xKeHBSWWMxSHVPZkI4NngzUE1FZXhhRW5TdENSNmdvM0VRZWFnQ2NHaG9VajRWbHViTFVtaEhNS2ZlUVE?oc=5",
+     "published": "2026-12-10T18:45:26+00:00",
+     "summary": "SNSの1分から世界のトップステージへ ━━世界を震わせる21世紀のギター・アイコン、マテウス・アサト東京追加単独公演 ニコニコニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s47",
+   "label": "Riria announces four-week Phonox residency for March 2027",
+   "artists": [
+    "Riria"
+   ],
+   "genre": "Dance",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "DJ Mag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": true,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-10T17:02:47+00:00",
+   "articles": [
+    {
+     "outlet": "DJ Mag",
+     "title": "Riria announces four-week Phonox residency for 2027",
+     "link": "https://djmag.com/news/riria-announces-four-week-phonox-residency-2027",
+     "published": "2026-12-10T17:02:47+00:00",
+     "summary": "The Tokyo-born, London-based DJ will play the club every Friday in March"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s51",
+   "label": "J. Cole teases new music while celebrating 4 Your Eyez Only 10th anniversary",
+   "artists": [
+    "J. Cole"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "HotNewHipHop",
+    "XXL"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-11T17:21:44+00:00",
+   "articles": [
+    {
+     "outlet": "XXL",
+     "title": "J. Cole's 4 Your Eyez Only 10th Anniversary Edition Backstory",
+     "link": "https://www.xxlmag.com/j-cole-4-your-eyez-only-10th-anniversary-edition-new-songs/",
+     "published": "2026-12-11T17:21:44+00:00",
+     "summary": "And even more songs may be on the way. Continue reading…"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "J. Cole Teases New Music While Celebrating 10 Years Of “4 Your Eyez Only”",
+     "link": "https://www.hotnewhiphop.com/1018155-j-cole-new-music-4-your-eyez-only",
+     "published": "2026-12-11T16:05:21+00:00",
+     "summary": "J. Cole just dropped the \"10th Anniversary Edition\" of \"4 Your Eyez Only,\" and he is already looking ahead to what's next. The post J. Cole Teases New Music While Celebrating 10 Years Of “4 Your Eyez Only” appeared first on HotNewHipHop ."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s56",
+   "label": "Sugarhill Gang's \"Rapper's Delight\" lyrics etched into silicon at MIT",
+   "artists": [
+    "Sugarhill Gang"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop",
+    "XXL"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-11T16:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Sugarhill Gang’s Master Gee Watches MIT Etch “Rapper’s Delight” Lyrics Into Silicon",
+     "link": "https://allhiphop.com/news/master-gee-rappers-delight-mit-space-archive/",
+     "published": "2026-12-11T16:30:00+00:00",
+     "summary": "Master Gee joined Ladybug Mecca at MIT as Harry Allen prepared a Sugarhill Gang classic for his proposed space archive."
+    },
+    {
+     "outlet": "XXL",
+     "title": "Sugarhill Gang's 'Rapper's Delight' Is Being Sent Into Space",
+     "link": "https://www.xxlmag.com/sugarhill-gang-rappers-delight-going-to-space/",
+     "published": "2026-12-10T17:33:01+00:00",
+     "summary": "The process is part of the Hip-Hop Deep Space Monument. Continue reading…"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s77",
+   "label": "Don McLean American Pie meaning and recording explained",
+   "artists": [
+    "Don McLean"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "BBC"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-11T14:55:06+00:00",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+     "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-11T14:55:06+00:00",
+     "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s76",
+   "label": "1980 J-POP history: Rod Stewart initial Japan tour",
+   "artists": [
+    "Rod Stewart"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "UQライフ",
+    "ライブドアニュース",
+    "日刊ゲンダイDIGITAL"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "UQライフ",
+    "ライブドアニュース",
+    "日刊ゲンダイDIGITAL"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-11T06:05:00+00:00",
+   "articles": [
+    {
+     "outlet": "UQライフ",
+     "title": "ロッド・スチュワート初来日公演 熱気は最高潮なのに、アンコールには現れなかった【'80 J-POP夜明け前】#3",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcXhjZ0RSMWtDbVl0QTJ4WVpCaUZWcDJzUjY3Z1NjTjlGSURsY1FpOF9kS2xlSGw4eFRNOE1pTGl3YW01WHJKaDVSWmVwWDEyeU1aUDJPZ0FjU0tRNHI4UGc4MkVHTjlySG81WnJVenZPR2tsZXlDaHo1N0tMQU9Wbg?oc=5",
+     "published": "2026-12-11T06:05:00+00:00",
+     "summary": "ロッド・スチュワート初来日公演 熱気は最高潮なのに、アンコールには現れなかった【'80 J-POP夜明け前】#3 UQライフ"
+    },
+    {
+     "outlet": "ライブドアニュース",
+     "title": "ロッド・スチュワート初来日公演 熱気は最高潮なのに、アンコールには現れなかった【'80 J-POP夜明け前】#3",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1UFZIN19OUDd0OVNENzFZYWhDMlJ1cTM5UWRxaHJzcHlsT0lrTmtQSHJVd1dhclBxTmJPb1pIRnUteHhoWi1lRksyWVVPOWZ0N293cmpONzRyeG85RWc?oc=5",
+     "published": "2026-12-11T06:05:00+00:00",
+     "summary": "ロッド・スチュワート初来日公演 熱気は最高潮なのに、アンコールには現れなかった【'80 J-POP夜明け前】#3 ライブドアニュース"
+    },
+    {
+     "outlet": "日刊ゲンダイDIGITAL",
+     "title": "（3）ロッド・スチュワート初来日公演 熱気は最高潮なのに、アンコールには現れなかった｜'80 J-POP夜明け前",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEMDhRaC04NFNhODA2SUFsYWRMV09zWnVUa0ZJS2p0WGctY0Fwd1pjNXBnMHdEclRfYWVVd3J6U1NWYnJZOWg5YzlTRldFZy1jclFMbzkxQjljZmJEYkZOTXU0LW9jSEE?oc=5",
+     "published": "2026-12-10T21:00:00+00:00",
+     "summary": "（3）ロッド・スチュワート初来日公演 熱気は最高潮なのに、アンコールには現れなかった｜'80 J-POP夜明け前 日刊ゲンダイDIGITAL"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s72",
+   "label": "How Country-Rock Rabble Rousers Treaty Oak Revival became genre leader",
+   "artists": [
+    "Treaty Oak Revival"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T18:19:29+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "How Country-Rock Rabble Rousers Treaty Oak Revival Became a Genre Leader",
+     "link": "https://www.billboard.com/music/country/treaty-oak-revival-tour-country-rock-leaders-1236401255/",
+     "published": "2026-12-11T18:19:29+00:00",
+     "summary": "Fueled by wild shows and anti-establishment charisma, the band is the top country duo/group on Billboard ’s year-end charts."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s65",
+   "label": "Best K-pop albums of 2026",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T18:16:50+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "The 25 Best K-Pop Albums of 2026: Staff Picks",
+     "link": "https://www.billboard.com/lists/best-k-pop-albums-2026/",
+     "published": "2026-12-11T18:16:50+00:00",
+     "summary": "From ENHYPEN, IVE, TOMORROW X TOGETHER, AKMU and WOODZ releasing albums that will be talked about for years to rising acts like KiiiKiii and NEXZ raising expectations for what comes next."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s78",
+   "label": "George Michael Faith Tour IMAX documentary review",
+   "artists": [
+    "George Michael"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T17:44:06+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "‘George Michael: The Faith Tour’ Review: The Fabled Pop Star Is a Force of Nature in a 1988 Concert Made Into a Thrilling New Imax Movie",
+     "link": "https://variety.com/2026/film/reviews/george-michael-the-faith-tour-review-1236971355/",
+     "published": "2026-12-11T17:44:06+00:00",
+     "summary": "George Michael isn’t just a great entertainer — he’s an ecstatic being. He’s a whirling, twirling go-go macho diva who turns his funk-pop grooves into a kind of sacrament. I’m far from alone in thinking that pop music may be the closest thi"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s55",
+   "label": "MF DOOM receives multiple tributes in Marvel's Avengers: Doomsday",
+   "artists": [
+    "MF DOOM"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T17:23:09+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "MF DOOM Receives Multiple Tributes In Marvel’s “Avengers: Doomsday”",
+     "link": "https://allhiphop.com/rumors/mf-doom-receives-multiple-tributes-in-marvels-avengers-doomsday/",
+     "published": "2026-12-11T17:23:09+00:00",
+     "summary": "MF DOOM’s enduring creative influence reaches Hollywood as the Russo brothers tease several homages within their forthcoming superhero spectacle."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s62",
+   "label": "15 key questions for music business in 2027",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 2,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T17:08:49+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "15 Questions for the Music Business in 2027: AI, Live Nation, Drake v. UMG & More",
+     "link": "https://www.billboard.com/lists/music-industry-questions-2027-ai-drake-live-nation/",
+     "published": "2026-12-11T17:08:49+00:00",
+     "summary": "As 2026 draws to a close, here are some of the biggest issues we'll be looking at next year."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s4",
+   "label": "Opeth announce 10th anniversary reissue of Sorceress album",
+   "artists": [
+    "Opeth"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Consequence"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T16:41:28+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "Opeth Announce 10th Anniversary Reissue of Sorceress",
+     "link": "https://consequence.net/2026/12/opeth-10th-anniversary-reissue-sorceress/",
+     "published": "2026-12-11T16:41:28+00:00",
+     "summary": "The new 10th anniversary edition of Sorceress will be out January 22nd. Opeth Announce 10th Anniversary Reissue of Sorceress Langdon Hickman"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s28",
+   "label": "Kid Cudi launches debut dance album Visions in the Night as RAGER",
+   "artists": [
+    "Kid Cudi"
+   ],
+   "genre": "Dance",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Complex",
+    "EDM.com"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-11T11:17:11+00:00",
+   "articles": [
+    {
+     "outlet": "EDM.com",
+     "title": "Kid Cudi Steps Behind the Decks as RAGER on Debut Dance Album, ‘Visions in the Night’",
+     "link": "https://edm.com/music-releases/kid-cudi-dance-album-visions-in-the-night/",
+     "published": "2026-12-11T11:17:11+00:00",
+     "summary": "A-Trak, Diplo and BURNS join Cudi on the 14-track album, which he recorded in Paris in two days. The post Kid Cudi Steps Behind the Decks as RAGER on Debut Dance Album, ‘Visions in the Night’ appeared first on EDM ."
+    },
+    {
+     "outlet": "Complex",
+     "title": "Kid Cudi's New 'Visions in the Night' Album: Everything You Need to Know",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTTFkOGtGLV9oOU0yYXhEak41RWtDTkdNX0JVU254bmhSWXR5aVZpOFFrd2E0WU5aX1hCamdBbm9tY1VsNUpuRHV4NlVvanNiODJKcmZVeUNWQ3FkWHRiNTI2ekc5WXdiTlNwZE1TTDh3ZkhGU3NWbk1ERWtMYWVWY19ZejIyNEtGTjNwMHJqTS01ek1QTGVTYkM1TU1kUWxZS0pnX0QtYndZcGc2?oc=5",
+     "published": "2026-12-11T05:32:41+00:00",
+     "summary": "Kid Cudi's New 'Visions in the Night' Album: Everything You Need to Know Complex"
+    },
+    {
+     "outlet": "Complex",
+     "title": "Kid Cudi's RAGER Album 'Visions in the Night': Tracklist, Features, and Everything You Need to Know",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtyU2dlQ2tKTzBBU21peUdJd0ZyWkJBcER5bHg2OGxrWlNTUWRQWTRtUVdxNzlwYmd4dkt6MEtzZE1wZEN6QzdMcURsMGJqc2k0U1hielNWaE4yeVhYaG14UTdEQWVYQW84WUVwWkZIMFhtXzNhSGNaempWVlExYlFIQ0Y2TTA1Zkk3MUNtWjZBLTQ5YThLVUhJRnFTaHpHeGNvbg?oc=5",
+     "published": "2026-12-10T23:47:44+00:00",
+     "summary": "Kid Cudi's RAGER Album 'Visions in the Night': Tracklist, Features, and Everything You Need to Know Complex"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s51",
+   "label": "J. Cole teases new music while celebrating 4 Your Eyez Only 10th anniversary",
+   "artists": [
+    "J. Cole"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "HotNewHipHop",
+    "XXL"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-11T17:21:44+00:00",
+   "articles": [
+    {
+     "outlet": "XXL",
+     "title": "J. Cole's 4 Your Eyez Only 10th Anniversary Edition Backstory",
+     "link": "https://www.xxlmag.com/j-cole-4-your-eyez-only-10th-anniversary-edition-new-songs/",
+     "published": "2026-12-11T17:21:44+00:00",
+     "summary": "And even more songs may be on the way. Continue reading…"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "J. Cole Teases New Music While Celebrating 10 Years Of “4 Your Eyez Only”",
+     "link": "https://www.hotnewhiphop.com/1018155-j-cole-new-music-4-your-eyez-only",
+     "published": "2026-12-11T16:05:21+00:00",
+     "summary": "J. Cole just dropped the \"10th Anniversary Edition\" of \"4 Your Eyez Only,\" and he is already looking ahead to what's next. The post J. Cole Teases New Music While Celebrating 10 Years Of “4 Your Eyez Only” appeared first on HotNewHipHop ."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s56",
+   "label": "Sugarhill Gang's \"Rapper's Delight\" lyrics etched into silicon at MIT",
+   "artists": [
+    "Sugarhill Gang"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop",
+    "XXL"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-11T16:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Sugarhill Gang’s Master Gee Watches MIT Etch “Rapper’s Delight” Lyrics Into Silicon",
+     "link": "https://allhiphop.com/news/master-gee-rappers-delight-mit-space-archive/",
+     "published": "2026-12-11T16:30:00+00:00",
+     "summary": "Master Gee joined Ladybug Mecca at MIT as Harry Allen prepared a Sugarhill Gang classic for his proposed space archive."
+    },
+    {
+     "outlet": "XXL",
+     "title": "Sugarhill Gang's 'Rapper's Delight' Is Being Sent Into Space",
+     "link": "https://www.xxlmag.com/sugarhill-gang-rappers-delight-going-to-space/",
+     "published": "2026-12-10T17:33:01+00:00",
+     "summary": "The process is part of the Hip-Hop Deep Space Monument. Continue reading…"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s8",
+   "label": "Imagine Dragons and Lil Baby collaborate on \"Don't Forget Where You Came From\"",
+   "artists": [
+    "Imagine Dragons",
+    "Lil Baby"
+   ],
+   "genre": "POP",
+   "kind": "collab",
+   "talk": 0,
+   "outlets": [
+    "Rolling Stone",
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-11T09:34:01+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "イマジン・ドラゴンズ新曲を公開。DCヒーローが登場する格ゲー『インジャスティス3』に書き下ろし",
+     "link": "https://www.udiscovermusic.jp/stories/imagine-dragons-release-new-song",
+     "published": "2026-12-11T09:34:01+00:00",
+     "summary": "新作ゲーム『インジャスティス3』のサウンドトラックを飾る楽曲。The Game Awardsで、Warner Bros. Gamesとのコラボレーションによるゲームの公式発表トレーラーとともに初公開 The post イマジン・ドラゴンズ新曲を公開。DCヒーローが登場する格ゲー『インジャスティス3』に書き下ろし appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Imagine Dragons Team Up With Lil Baby on Superman-Inspired Single ‘Don’t Forget Where You Came From’",
+     "link": "https://www.rollingstone.com/music/music-news/imagine-dragons-lil-baby-dont-forget-where-you-came-from-1235674214/",
+     "published": "2026-12-11T09:16:06+00:00",
+     "summary": "The thrashing track was written for the forthcoming DC Comics video game Injustice 3"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s25",
+   "label": "Lindsey Buckingham signs to Secretly Canadian for new solo album",
+   "artists": [
+    "Lindsey Buckingham"
+   ],
+   "genre": "Other",
+   "kind": "announcement",
+   "talk": 1,
+   "outlets": [
+    "NME",
+    "Pitchfork"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-10T20:14:18+00:00",
+   "articles": [
+    {
+     "outlet": "Pitchfork",
+     "title": "Lindsey Buckingham Is an Indie Rock Artist Now",
+     "link": "https://pitchfork.com/story/lindsey-buckingham-is-an-indie-rock-artist-now/",
+     "published": "2026-12-10T20:14:18+00:00",
+     "summary": "The former Fleetwood Mac musician will release his next solo album on Secretly Canadian"
+    },
+    {
+     "outlet": "NME",
+     "title": "Lindsey Buckingham signs to Secretly Canadian for new solo album – coming in 2027",
+     "link": "https://www.nme.com/news/music/lindsey-buckingham-signs-to-secretly-canadian-new-solo-album-in-2027-3978491",
+     "published": "2026-12-10T17:30:52+00:00",
+     "summary": "\"The aim in my work has always been to take risks, to keep moving forward, and to keep growing as an artist\" The post Lindsey Buckingham signs to Secretly Canadian for new solo album – coming in 2027 appeared first on NME ."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s76",
+   "label": "1980 J-POP history: Rod Stewart initial Japan tour",
+   "artists": [
+    "Rod Stewart"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "UQライフ",
+    "ライブドアニュース",
+    "日刊ゲンダイDIGITAL"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "UQライフ",
+    "ライブドアニュース",
+    "日刊ゲンダイDIGITAL"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-11T06:05:00+00:00",
+   "articles": [
+    {
+     "outlet": "UQライフ",
+     "title": "ロッド・スチュワート初来日公演 熱気は最高潮なのに、アンコールには現れなかった【'80 J-POP夜明け前】#3",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcXhjZ0RSMWtDbVl0QTJ4WVpCaUZWcDJzUjY3Z1NjTjlGSURsY1FpOF9kS2xlSGw4eFRNOE1pTGl3YW01WHJKaDVSWmVwWDEyeU1aUDJPZ0FjU0tRNHI4UGc4MkVHTjlySG81WnJVenZPR2tsZXlDaHo1N0tMQU9Wbg?oc=5",
+     "published": "2026-12-11T06:05:00+00:00",
+     "summary": "ロッド・スチュワート初来日公演 熱気は最高潮なのに、アンコールには現れなかった【'80 J-POP夜明け前】#3 UQライフ"
+    },
+    {
+     "outlet": "ライブドアニュース",
+     "title": "ロッド・スチュワート初来日公演 熱気は最高潮なのに、アンコールには現れなかった【'80 J-POP夜明け前】#3",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1UFZIN19OUDd0OVNENzFZYWhDMlJ1cTM5UWRxaHJzcHlsT0lrTmtQSHJVd1dhclBxTmJPb1pIRnUteHhoWi1lRksyWVVPOWZ0N293cmpONzRyeG85RWc?oc=5",
+     "published": "2026-12-11T06:05:00+00:00",
+     "summary": "ロッド・スチュワート初来日公演 熱気は最高潮なのに、アンコールには現れなかった【'80 J-POP夜明け前】#3 ライブドアニュース"
+    },
+    {
+     "outlet": "日刊ゲンダイDIGITAL",
+     "title": "（3）ロッド・スチュワート初来日公演 熱気は最高潮なのに、アンコールには現れなかった｜'80 J-POP夜明け前",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEMDhRaC04NFNhODA2SUFsYWRMV09zWnVUa0ZJS2p0WGctY0Fwd1pjNXBnMHdEclRfYWVVd3J6U1NWYnJZOWg5YzlTRldFZy1jclFMbzkxQjljZmJEYkZOTXU0LW9jSEE?oc=5",
+     "published": "2026-12-10T21:00:00+00:00",
+     "summary": "（3）ロッド・スチュワート初来日公演 熱気は最高潮なのに、アンコールには現れなかった｜'80 J-POP夜明け前 日刊ゲンダイDIGITAL"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s11",
+   "label": "JOY (Anonymous) collaborates with Indian singer Sid Sriram on new EP",
+   "artists": [
+    "JOY (Anonymous)",
+    "Sid Sriram"
+   ],
+   "genre": "Dance",
+   "kind": "collab",
+   "talk": 0,
+   "outlets": [
+    "EDM MAXX",
+    "NME Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "EDM MAXX",
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-11T12:06:47+00:00",
+   "articles": [
+    {
+     "outlet": "EDM MAXX",
+     "title": "JOY (Anonymous)、インドの実力派シンガーSid Sriramを迎えたメロディアスな新作EPをリリース",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE94YnVwMExueUxzU0ZHOUhieDc1UWlXS3l4a29YYTh6N0FldGpxMEQtWlVTSGh0eklZczZGUm1ta01RUWRu?oc=5",
+     "published": "2026-12-11T12:06:47+00:00",
+     "summary": "JOY (Anonymous)、インドの実力派シンガーSid Sriramを迎えたメロディアスな新作EPをリリース EDM MAXX"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "ジョイ・アノニマス、シド・スリラムとのコラボとなる3曲を収録したEPをリリース",
+     "link": "https://nme-jp.com/news/175242/",
+     "published": "2026-12-11T07:34:32+00:00",
+     "summary": "ジョイ・アノニマスはシド・スリラムとのコラボレーションとなる3曲を収録したEP『ジョイ（イノセンス・イズ・プレシャス）』をリリースしている。"
+    }
+   ],
+   "shortlisted": false
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 5
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 9
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 23
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 5
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ayouredm.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 9,
+   "kept": 5
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 74,
+   "kept": 16
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 29,
+   "kept": 8
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 15
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 2
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 18
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 4
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 3
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 30
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 4
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 40,
+   "kept": 18
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 29,
+   "kept": 13
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 28,
+   "kept": 5
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 30
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 1
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.creativeman.co.jp/feed/",
+   "fetched": 10,
+   "kept": 3
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 8,
+   "kept": 3
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 35,
+   "kept": 30
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 4,
+   "kept": 2
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 37,
+   "kept": 12
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 43,
+   "kept": 20
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 14,
+   "kept": 6
+  }
+ ],
+ "cost": {
+  "usd": 0.3779,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 30150,
+    "output_tokens": 11144
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 19801,
+    "output_tokens": 10640
+   }
+  ]
+ }
+}
