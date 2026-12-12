@@ -1,0 +1,1556 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-12T17:06:42.228865+00:00",
+ "article_count": 197,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "Gotye対Doechiiのサンプリング訴訟を筆頭に、権利や訴訟の話題と、Timberlakeをめぐる当事者どうしの発言と反論が目立つ一日。チケット転売の規制など、業界の仕組みに関わるニュースも出ている。",
+  "top": [
+   {
+    "id": "s19",
+    "title_ja": "Gotye、Doechiiを1000万ドルで提訴。「Anxiety」のサンプル巡り",
+    "genre": "POP",
+    "summary_ja": "Gotyeが、Doechiiのヒット曲「Anxiety」で「Somebody That I Used To Know」が正式な許可なくサンプリングされたとして、1000万ドルを求めて提訴した。Gotye側は、正式なライセンスがなく、使用料も支払われていないと主張している。Doechiiは2月のGrammy受賞時、サンプルの使用を許可してくれたとしてGotyeに公に感謝していたと報じられている。",
+    "why_ja": "Rolling StoneやPitchforkなど海外の音楽メディア9媒体に加え、AP通信とBBCも報じた（計11媒体）。関連するYouTube動画は約17時間で3.5万回再生されている。",
+    "debate_ja": "感謝までされた曲で訴訟に。サンプリングの許可、何が食い違った？",
+    "line_point": "Gotyeが「Anxiety」のサンプル使用料の未払いを主張し、Doechiiを1000万ドルで提訴。AP通信とBBCも報道。",
+    "reels": [
+     {
+      "hook": "感謝された曲で訴訟、どっちに共感する？",
+      "angle": "提訴の事実→Grammy時の感謝と食い違う点を論点に→許可と支払いは別問題では、という見解→コメントで双方の言い分への意見を募る"
+     },
+     {
+      "hook": "大ヒット曲の裏にあるサンプリング契約",
+      "angle": "元曲と「Anxiety」を聴き比べる→サンプリングに必要な許可と支払いの一般的な流れを解説→今回の主張のポイントを整理"
+     }
+    ]
+   },
+   {
+    "id": "s22",
+    "title_ja": "Charli XCX、2026年を振り返りJohn Summitに皮肉",
+    "genre": "POP",
+    "summary_ja": "Charli XCXがNMEのインタビューで2026年を振り返り、年の初めは世界の創造性の状況に「かなり落ち込み、悲観的だった」と語った。同じインタビューの中で、DJのJohn Summitに皮肉を言ったと報じられている。",
+    "why_ja": "NMEが報じたインタビュー。日本でも人気のCharliの率直な発言で、POPのスターとダンスミュージックのスターという組み合わせも議論を呼びやすい。",
+    "debate_ja": "アーティスト同士の皮肉、エンタメとしてアリ？ナシ？",
+    "line_point": "Charli XCXが2026年を振り返り、年初は創造性の状況に悲観的だったと告白。John Summitへの皮肉も。",
+    "reels": [
+     {
+      "hook": "Charliの皮肉、これはアリだと思う？",
+      "angle": "NMEでの発言内容→アーティスト同士の皮肉の是非を論点に→自分の見解→コメントでアリ派かナシ派かを募る"
+     },
+     {
+      "hook": "Charliが年初に「落ち込んでいた」理由",
+      "angle": "創造性の状況に悲観的だったという告白に注目し、1年をどう振り返ったかを本人の言葉から読み解く"
+     }
+    ]
+   },
+   {
+    "id": "s45",
+    "title_ja": "Timberlakeの発言に、Britney側とJanet側が相次いで反応",
+    "genre": "POP",
+    "summary_ja": "Justin Timberlakeが、Britney Spearsの回想録について「そういう形では起きていない」と語り、Janet JacksonとのSuper Bowl騒動についても自身の見方を示したと報じられている。これに対しBritneyは、回想録『The Woman in Me』の一節を引用してTimberlakeのドキュメンタリーに皮肉を返した。Janet側では、デザイナーが反論したほか、元スタイリストが、自分の著書でTimberlakeに触れないようJanetから頼まれたと明かした。",
+    "why_ja": "Rolling Stone、Complex、AllHipHopが関連記事を相次いで報じた。Britney本人とJanet側の関係者の双方から反応が出た、大きな続報。",
+    "debate_ja": "過去の騒動を本人が語り直すこと、あなたはアリ派？ナシ派？",
+    "line_point": "Timberlakeの発言に、Britneyが回想録の一節で皮肉。Janet側の関係者も反論や裏話を明かす。",
+    "reels": [
+     {
+      "hook": "20年越しの言い分、あなたは聞きたい？",
+      "angle": "Timberlakeの発言→Britney・Janet側の反応を整理→本人が過去を語り直すことの意味を論点に→見解→コメントで意見を募る"
+     },
+     {
+      "hook": "この1週間の動き、時系列で整理",
+      "angle": "Janetの擁護発言→Timberlakeの発言→Britneyの皮肉→Janet側関係者の反論と、報じられた流れを順に見せる"
+     }
+    ]
+   },
+   {
+    "id": "s44",
+    "title_ja": "ワシントンD.C.、チケット転売の価格上限が1月1日開始へ",
+    "genre": "POP",
+    "summary_ja": "ワシントンD.C.でチケットの転売価格に上限を設けるRESALE Actについて、連邦判事が施行の差し止めを認めなかった。転売市場の業界団体2つが反対していたが、規制は予定どおり1月1日に始まる見通しと報じられている。",
+    "why_ja": "Billboardが報道。チケットの高額転売はライブに行くファンにとって身近な問題で、規制の是非で意見が分かれやすい。",
+    "debate_ja": "転売価格の上限は、ファンを守る？それとも行き過ぎ？",
+    "line_point": "D.C.のチケット転売上限規制、業界団体の差し止め要求が退けられ、1月1日から施行の見通し。",
+    "reels": [
+     {
+      "hook": "転売に価格上限、あなたは賛成？反対？",
+      "angle": "D.C.の規制の中身→業界団体の反対と判事の判断を論点に→自分の見解→コメントで賛否を募る"
+     },
+     {
+      "hook": "海外では転売にこう対処しようとしている",
+      "angle": "D.C.の規制と反対派の構図を整理し、日本の高額転売をめぐる議論と比べて見せる"
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "title_ja": "Dame Dash、Jay-Zに「同じ部屋で話そう」と対談を要求",
+    "genre": "Hip-Hop",
+    "summary_ja": "Dame Dashが番組『The Prince Miller Show』に出演し、長年続くJay-Zとの確執や、Roc-A-Fellaをめぐる数々の意見の対立について語った。その中で、Jay-Zに直接の対談を呼びかけたと報じられている。",
+    "why_ja": "ComplexとHotNewHipHopが報道。日本でも知名度の高いJay-Zと、Roc-A-Fellaをめぐる長年の確執で、背景を語れる余地が大きい。",
+    "debate_ja": "長年の確執、公開の場で話し合うべき？当人同士で解決すべき？",
+    "line_point": "Dame Dashが、Roc-A-Fellaをめぐる確執についてJay-Zに対談を要求。",
+    "reels": [
+     {
+      "hook": "Jay-Zはこの挑戦に応じるべき？",
+      "angle": "Dame Dashの発言→公開の対談で確執を話し合う意味を論点に→自分の見解→コメントで応じるべきかを募る"
+     },
+     {
+      "hook": "Roc-A-Fellaをめぐる確執をおさらい",
+      "angle": "両者の関係とRoc-A-Fellaをめぐる対立を報じられている範囲で整理し、今回の発言の意味を考える"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [
+    {
+     "id": "s25",
+     "title_ja": "Dekmantel、2026年開催分の録音を50本以上公開",
+     "note": "フェスDekmantelが、2026年の開催時に収録された50本以上の録音を公開した。"
+    }
+   ],
+   "POP": [
+    {
+     "id": "s5",
+     "title_ja": "Carly Simon、パーキンソン病との生活を語る",
+     "note": "2022年に診断され今年7月に公表した病気について、日々の生活を語った。"
+    },
+    {
+     "id": "s43",
+     "title_ja": "UMGとTemasek、中国の楽曲カタログ買収へ8億ドルの合弁",
+     "note": "承認待ちだが、世界4位の音楽市場・中国へのUMGの自信を示す動き。"
+    }
+   ],
+   "Hip-Hop": [
+    {
+     "id": "s10",
+     "title_ja": "Azealia Banks、差別的発言の後にNY公演が取りやめに",
+     "note": "殺害された中国人シェフへの人種差別的発言の後、NY市関係者約30人の要請で公演が外された。"
+    },
+    {
+     "id": "s37",
+     "title_ja": "TiaCorine、BNYXとJack Harlowの曲が自作に似ていると示唆",
+     "note": "数年前の録音とされる曲をめぐり、自作が真似されたと示唆したと報じられた。"
+    }
+   ],
+   "Other": []
+  },
+  "japan_tours": [
+   {
+    "id": "s23",
+    "title_ja": "Radiohead・Weezerら、2027年の来日公演まとめ",
+    "note": "rockinon.comが2027年の来日公演を特集。Fontaines D.C.やrockin'on sonic 2027も掲載。"
+   }
+  ],
+  "tour_candidates": 3
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s19",
+   "label": "Gotye sues Doechii for $10 million over 'Anxiety' sample",
+   "artists": [
+    "Gotye",
+    "Doechii"
+   ],
+   "genre": "POP",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "AP通信",
+    "BBC",
+    "Complex",
+    "Consequence",
+    "HotNewHipHop",
+    "NME",
+    "Pitchfork",
+    "Rolling Stone",
+    "The Fader",
+    "Variety",
+    "XXL"
+   ],
+   "n_outlets": 11,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "AP通信",
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 11,
+   "score": 13,
+   "latest": "2026-12-12T08:39:01+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Gotye sues Doechii for $10million over alleged unauthorised sample on ‘Anxiety’",
+     "link": "https://www.nme.com/news/music/gotye-sues-doechii-10million-alleged-unauthorised-sample-anxiety-3978685",
+     "published": "2026-12-12T08:39:01+00:00",
+     "summary": "The rapper had publicly thanked Gotye for clearing the sample following her Grammy win in February The post Gotye sues Doechii for $10million over alleged unauthorised sample on ‘Anxiety’ appeared first on NME ."
+    },
+    {
+     "outlet": "BBC",
+     "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-12T07:42:08+00:00",
+     "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety."
+    },
+    {
+     "outlet": "AP通信",
+     "title": "Doechii sued by singer Gotye, who says in $10M suit he hasn't been paid for sample on her 'Anxiety'",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTnNyNWNBaXVDd1VRcHhfaklseVVsOGxqZHZDWklsWDZyRm03eEVZTVU2RGV0SThESENfcGprRnlxby0teTRVRUZSTm5pX0J2djhUMHk3c3hRbTVsck4xRTRUSHJMUXNOdUFwb1pUbEdaWXJZTW1ZczF6Wks4UFQzNEdrUWt1R1d3SHl6OFMtaVdBWjQ?oc=5",
+     "published": "2026-12-11T23:40:00+00:00",
+     "summary": "Doechii sued by singer Gotye, who says in $10M suit he hasn't been paid for sample on her 'Anxiety' AP News"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Gotye Sues Doechii for $10 Million Over “Anxiety” Sample",
+     "link": "https://pitchfork.com/story/gotye-seeks-dollar10-million-from-doechii-over-anxiety-sample/",
+     "published": "2026-12-11T22:17:58+00:00",
+     "summary": "In a new lawsuit, the singer claims he has “not received a single dollar” from Doechii’s hit"
+    },
+    {
+     "outlet": "XXL",
+     "title": "Doechii Sued by Gotye for $10 Million Over 'Anxiety' Sample",
+     "link": "https://www.xxlmag.com/doechii-gotye-10-million-anxiety-sample-lawsuit/",
+     "published": "2026-12-11T22:03:44+00:00",
+     "summary": "Doechii in legal trouble. Continue reading…"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’",
+     "link": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/",
+     "published": "2026-12-11T21:01:00+00:00",
+     "summary": "Singer-songwriter Gotye has filed a $10 million copyright lawsuit against rapper Doechii, claiming he hasn’t received a “single dollar” for sampling his 2011 hit “Somebody That I Used to Know” in her smash “Anxiety.” In the suit, reviewed b"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Gotye Sues Doechii in $10 Million Lawsuit Over Alleged Unauthorized ‘Anxiety’ Sample",
+     "link": "https://www.rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684/",
+     "published": "2026-12-11T20:57:26+00:00",
+     "summary": "The lawsuit claims Doechii and her label haven’t paid for the “extensive” use of “Somebody That I Used to Know” in her 2025 smash hit"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Gotye Sues Doechii For $10 Million Over “Anxiety’s” Use Of “Somebody That I Used To Know”",
+     "link": "https://www.hotnewhiphop.com/1018187-gotye-sues-doechii-somebody-that-i-used-to-know",
+     "published": "2026-12-11T20:42:28+00:00",
+     "summary": "Doechii previously thanked Gotye for clearing the sample to \"Somebody That I Used To Know,\" but the latter is claiming it never happened. The post Gotye Sues Doechii For $10 Million Over “Anxiety’s” Use Of “Somebody That I Used To Know” app"
+    },
+    {
+     "outlet": "Complex",
+     "title": "Gotye Sues Doechii Over \"Somebody That I Used to Know\" Sample on \"Anxiety\"",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVVNyMUVERWhjTUozOFc2YzRxVEZSSWNZR0JUU3JLWnFSRGEwUzVEZFEyWkFOeGQ1Y05XZFhNQlJPeHIyT21LakZSclFESWg1c3BPcGpYaGJWUXgtaFZFTzhPRXdCdWNXd1JPY1Y4ZklueFpCZlZES0FEZVJCMDAtQ2thN3RWZUVaYjZj?oc=5",
+     "published": "2026-12-11T20:41:44+00:00",
+     "summary": "Gotye Sues Doechii Over \"Somebody That I Used to Know\" Sample on \"Anxiety\" Complex"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Gotye Sues Doechii Over “Anxiety”",
+     "link": "https://consequence.net/2026/12/goyte-sues-doechii-over-anxiety/",
+     "published": "2026-12-11T19:32:53+00:00",
+     "summary": "Gotye claims he has \"not received a single dollar\" for the sample and is seeking at least $10 million in damages. Gotye Sues Doechii Over “Anxiety” Alex Young"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "cADOdQuGero",
+    "title": "Doechii is being sued for $10 million dollars for her song “Anxiety”",
+    "channel": "Ginger J",
+    "published": "2026-12-12T00:08:24Z",
+    "hours_since": 17,
+    "views": 35322,
+    "url": "https://www.youtube.com/watch?v=cADOdQuGero",
+    "views_per_hour": 2078
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s1",
+   "label": "Dame Dash challenges Jay-Z to interview about Roc-A-Fella disputes",
+   "artists": [
+    "Dame Dash",
+    "Jay-Z"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-12T17:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Dame Dash Dares Jay-Z To Have An Interview With Him About Roc-A-Fella",
+     "link": "https://www.hotnewhiphop.com/1018204-dame-dash-jay-z-interview-roc-a-fella",
+     "published": "2026-12-12T17:00:00+00:00",
+     "summary": "Dame Dash recently sat down on \"The Prince Miller Show\" to discuss his longtime beef with Jay-Z and their many disagreements. The post Dame Dash Dares Jay-Z To Have An Interview With Him About Roc-A-Fella appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "Complex",
+     "title": "Dame Dash Challenges Jay-Z to a Sit-Down Interview: 'I Dare Him to Get in the Room and Talk to Me'",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkluaGFORmRJc2lvczNMdWxVbXRza3JWOEc0aHdJRWd3WTFOWFdKTnRodmpSOWhiTmh6dDdEeEhESjRhQ2VZTzAwc0otQWxsRXlXY3FKZC00bXJMRDlPMzFkN3l0Ykk2T0lnWHNuUzUwMlpDTEdNNmhDd3ktRnVGZnVoUkhweWxrUTNUVlFfMHJWd1dObnNzVA?oc=5",
+     "published": "2026-12-11T18:59:21+00:00",
+     "summary": "Dame Dash Challenges Jay-Z to a Sit-Down Interview: 'I Dare Him to Get in the Room and Talk to Me' Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s10",
+   "label": "Azealia Banks NYC concert canceled after racist remarks about chef",
+   "artists": [
+    "Azealia Banks"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "Complex",
+    "Consequence"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-12T15:25:51+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef",
+     "link": "https://consequence.net/2026/12/azealia-banks-chinese-chef-concert/",
+     "published": "2026-12-12T15:25:51+00:00",
+     "summary": "The rapper's show was removed from Sony Hall's calendar after nearly 30 New York City officials called for its cancellation. Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef Alex Young"
+    },
+    {
+     "outlet": "Complex",
+     "title": "Azealia Banks Show 'Postponed' After New York Officials Petition to Cancel Show",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOV9sSGJYU1BvSUZXbXVvOTBZT2luWmJRV3lrcTNRRDM1Y3hxazduMXV3QS1nWk1KNzUwQmlTa2tfc0tBOWNsbGRDQkl1RThGZS1PVWFTR0FYUmFrNWR1aVV5ZGtjZmRNODhiNE1xbS0ycDdHcUFHX0NTVXNUeUhMX2RlbEhBWjBHeHZZcHNTeDdTdw?oc=5",
+     "published": "2026-12-12T04:01:24+00:00",
+     "summary": "Azealia Banks Show 'Postponed' After New York Officials Petition to Cancel Show Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s5",
+   "label": "Carly Simon opens up about living with Parkinson's disease diagnosis",
+   "artists": [
+    "Carly Simon"
+   ],
+   "genre": "POP",
+   "kind": "health",
+   "talk": 2,
+   "outlets": [
+    "Consequence"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-12T16:19:47+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "Carly Simon Opens Up About Living with Parkinson’s Disease: “You and Your Body Are Storming Off in Different Directions”",
+     "link": "https://consequence.net/2026/12/carly-simon-parkinsons-health-update/",
+     "published": "2026-12-12T16:19:47+00:00",
+     "summary": "The singer-songwriter was diagnosed in 2022 but waited until July of this year to go public with her condition. Carly Simon Opens Up About Living with Parkinson’s Disease: “You and Your Body Are Storming Off in Different Directions” Karan S"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "DuY57-UY3m8",
+    "title": "Carly Simon opens up about life after Parkinson's diagnosis",
+    "channel": "Good Morning America",
+    "published": "2026-12-10T16:00:10Z",
+    "hours_since": 49,
+    "views": 573332,
+    "url": "https://www.youtube.com/watch?v=DuY57-UY3m8",
+    "views_per_hour": 11701
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s6",
+   "label": "Papoose releases 'Man In The Mirror' in response to Eazy diss",
+   "artists": [
+    "Papoose",
+    "Eazy The Block Captain"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-12T16:15:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Papoose Drops “Man In The Mirror” As Eazy The Block Captain Names Him In A Diss",
+     "link": "https://allhiphop.com/news/papoose-eazy-the-block-captain-man-in-the-mirror/",
+     "published": "2026-12-12T16:15:00+00:00",
+     "summary": "Papoose releases \"Man In The Mirror\" as Eazy The Block Captain calls him out again after their October exchange of diss tracks."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s9",
+   "label": "Jay-Z's lawyer responds to rape allegations in court proceedings",
+   "artists": [
+    "Jay-Z"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-12T15:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Jay-Z’s Lawyer Fields Judge’s Question About Vetting Rape Claims Against The Powerful",
+     "link": "https://allhiphop.com/news/jay-z-tony-buzbee-judge-celebrity-duty-investigate/",
+     "published": "2026-12-12T15:30:00+00:00",
+     "summary": "Jay-Z's lawyer argues the accuser's story didn't add up as Judge Dale Ho considers whether to dismiss the rapper's suit."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s48",
+   "label": "Janet Jackson's former stylist reveals she asked him to exclude Timberlake from book",
+   "artists": [
+    "Janet Jackson",
+    "Justin Timberlake"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-12T12:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Janet Jackson’s Former Stylist Says She Asked Him To Leave Justin Timberlake Out Of His Book",
+     "link": "https://allhiphop.com/news/janet-jackson-stylist-justin-timberlake-book-request/",
+     "published": "2026-12-12T12:30:00+00:00",
+     "summary": "Janet Jackson's former stylist Wayne Scot Lukas describes the favor she asked of him while he was writing about his career."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s22",
+   "label": "Charli XCX reflects on 2026 and takes dig at John Summit",
+   "artists": [
+    "Charli XCX",
+    "John Summit"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-12T09:37:38+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Charli XCX reflects on 2026 and takes dig at John Summit",
+     "link": "https://www.nme.com/news/music/charli-xcx-reflects-on-2026-and-takes-dig-at-john-summit-3978689",
+     "published": "2026-12-12T09:37:38+00:00",
+     "summary": "The singer has looked back on a year that began with her feeling “quite depressed, existential and pessimistic about the state of creativity in the world” The post Charli XCX reflects on 2026 and takes dig at John Summit appeared first on N"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s42",
+   "label": "BBC cuts could impact music programming, industry voices concern",
+   "artists": [],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 2,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-12T08:00:18+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Cuts could be hitting the BBC – but what will it mean for new music?",
+     "link": "https://www.nme.com/news/music/cuts-could-be-hitting-the-bbc-but-what-will-it-mean-for-new-music-3978622",
+     "published": "2026-12-12T08:00:18+00:00",
+     "summary": "Amid fears that BBC Music may be facing budget cuts, industry insiders, big names and rising talent tell NME about the benefits that we take for granted, and how sacrifices could prove devastating for emerging and working class artists The "
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s45",
+   "label": "Britney Spears jabs ex Justin Timberlake's documentary with memoir excerpt",
+   "artists": [
+    "Britney Spears",
+    "Justin Timberlake"
+   ],
+   "genre": "POP",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "Rolling Stone"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-12T02:01:16+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Britney Spears Isn’t Crying a River Over Justin Timberlake’s Doc",
+     "link": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-doc-memoir-excerpt-1235675009/",
+     "published": "2026-12-12T02:01:16+00:00",
+     "summary": "The star took a cheeky jab at her ex's series with a choice excerpt from her memoir, The Woman in Me"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s44",
+   "label": "D.C. ticket resale cap set for January 1 as judge denies blocking effort",
+   "artists": [],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 2,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T23:16:23+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "D.C. Ticket Resale Cap Still Set for Jan. 1 as Judge Denies Effort to Block It",
+     "link": "https://www.billboard.com/pro/dc-ticket-resale-price-cap-lawsuits-judge-denies-injunction/",
+     "published": "2026-12-11T23:16:23+00:00",
+     "summary": "A federal judge refused to stop the rollout of D.C.'s RESALE Act amid opposition from two secondary market trade groups."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s43",
+   "label": "UMG and Temasek form $800 million joint venture for Chinese catalogs",
+   "artists": [],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 2,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T22:05:30+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "UMG & Temasek Form $800 Million JV to Buy Chinese Catalogs",
+     "link": "https://www.billboard.com/pro/universal-music-buy-chinese-catalogs-temasek-jv/",
+     "published": "2026-12-11T22:05:30+00:00",
+     "summary": "The venture is pending approvals, but it underscores UMG's confidence in the world's fourth-largest music market."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s33",
+   "label": "Cher drops conservatorship bid for son Elijah Blue Allman",
+   "artists": [
+    "Cher"
+   ],
+   "genre": "POP",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "Rolling Stone"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T19:37:33+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Cher Drops California Conservatorship Bid for Elijah Blue Allman",
+     "link": "https://www.rollingstone.com/music/music-news/cher-drops-conservatorship-bid-for-elijah-blue-allman-1235674495/",
+     "published": "2026-12-11T19:37:33+00:00",
+     "summary": "Elijah’s half-brothers, Chaz Bono and Devon Allman, previously were nominated to act as his co-guardians in New Hampshire, where Elijah is facing criminal charges"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s37",
+   "label": "TiaCorine suggests BNYX and Jack Harlow song copied hers",
+   "artists": [
+    "TiaCorine",
+    "BNYX",
+    "Jack Harlow"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T18:15:11+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "TiaCorine Suggests BNYX and Jack Harlow Song Copied Hers Despite It Being Recorded Years Earlier",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1g5NUdvMGNxYmNGV1dSNkNnU1VFdVNhN0daeEJCdFlQQVVRVEtITkp4aU9yVTJ6WmdFWTc2WTFoRk5oWTdPVjJ1SjRSQWRMek1MOVNSbG9XWnptVWpsRy14dUhUVnRhNE5PVmlTMkM5STNIZGVBZmVaeFFoWGhZY3Zrc2lJTXI3bTltM0oxM0lsMkUxQXpFcmJn?oc=5",
+     "published": "2026-12-11T18:15:11+00:00",
+     "summary": "TiaCorine Suggests BNYX and Jack Harlow Song Copied Hers Despite It Being Recorded Years Earlier Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s51",
+   "label": "Jelly Roll breaks down over weight gain after losing 275 pounds",
+   "artists": [
+    "Jelly Roll"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "health",
+   "talk": 2,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T17:33:20+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Jelly Roll Breaks Down Over Weight Gain After Losing 275 Pounds: 'Absolutely Disgusted'",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXEyTjhNYnlWQlhwOGhiSkF4SDRndWtHN0FHbHJZVm5OOUVvT1IwbnFwdnAyM2NWOHRSVmRiMUt5YUNUWTdIa2tFMlpMVjl5VkRhV205RXRGNzM5UXZjdTQxa3JHdldrSkdHeWpuRWJJNkt4Mzk0WkFPM190andINTZfMVBUSjNvYkFnUQ?oc=5",
+     "published": "2026-12-11T17:33:20+00:00",
+     "summary": "Jelly Roll Breaks Down Over Weight Gain After Losing 275 Pounds: 'Absolutely Disgusted' Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s46",
+   "label": "Justin Timberlake reflects on Britney Spears, says memoir 'not the way it happened'",
+   "artists": [
+    "Justin Timberlake",
+    "Britney Spears"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T15:26:20+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Justin Timberlake Reflects on Britney Spears Relationship, Says Memoir Is 'Not the Way It Happened'",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRjVnUDE0alhOZ0dCWTZia1JKZzNUaGo0Q29WM2dMS3I4R0dFMWl0LTU1ZVNwOTg2STNmMk5xb2Z4VW9wNzBGejczZmxtT3M1YW9vRktpN3pLWFU3X25hUGFneFJaVWVtMWYzYndvQ29TY1B2SDVpUWdYWDdsSDZoR3dZMklTS3pMeWx4RDlrZTNZZm0yY2FNcDVrTTk4WnhBS2w3LQ?oc=5",
+     "published": "2026-12-11T15:26:20+00:00",
+     "summary": "Justin Timberlake Reflects on Britney Spears Relationship, Says Memoir Is 'Not the Way It Happened' Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s47",
+   "label": "Justin Timberlake gives his side of Janet Jackson Super Bowl controversy",
+   "artists": [
+    "Justin Timberlake",
+    "Janet Jackson"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T15:10:45+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Justin Timberlake Gives His Side of Janet Jackson Super Bowl Controversy, Her Designer Hits Back",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSDVaamJzZFNYaHV3cnpOZFVwS3lGdzhSNWZnVEhEUmlMTnByNEZkOFlBaHhHNWpSelZzNG9aUlF2RGJESUQ3N25IWlF2dFZpcktnSnJKNUFVbVZJUlFRTl9jR2ZnaXNnQlhYbVlGbWwxU1hhYkFuMkhES0IxLXY0WkNWRGpRTm91b0owc0ppWmtFSHRiU2NORDdHeS04UGs?oc=5",
+     "published": "2026-12-11T15:10:45+00:00",
+     "summary": "Justin Timberlake Gives His Side of Janet Jackson Super Bowl Controversy, Her Designer Hits Back Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s15",
+   "label": "MF DOOM gets tribute in Avengers: Doomsday teaser",
+   "artists": [
+    "MF DOOM"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-12T14:28:30+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "MF DOOM Gets Tribute In New “Avengers: Doomsday” Teaser",
+     "link": "https://www.hotnewhiphop.com/1018192-mf-doom-avengers-doomsday-teaser",
+     "published": "2026-12-12T14:28:30+00:00",
+     "summary": "The legendary MF DOOM is sadly no longer with us to see Marvel pay tribute to his legacy in the upcoming \"Avengers: Doomsday\" film. The post MF DOOM Gets Tribute In New “Avengers: Doomsday” Teaser appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "Complex",
+     "title": "Marvel Celebrates One Week to 'Avengers: Doomsday' With an MF DOOM Nod",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSWEwWE5IQnRtVHJsYUQ5ZGdEdFNBSHVUeGpQcVBnMTU1eTBFM2JSV3N3WHMtS3ZxbldCeWI1S05WUVo3MnF6M2N6SUxxY0RLa3Q0MFN0SEdKRE9Zb0xJLXNfZnNnSER6SEYyQmtpT0hVdFRteV9mYnVKTlgwUkJlOTFYV0txRjF5dWNrZlBpWTk0aHdheGlBRm5ScGdyeEk?oc=5",
+     "published": "2026-12-11T19:43:39+00:00",
+     "summary": "Marvel Celebrates One Week to 'Avengers: Doomsday' With an MF DOOM Nod Complex"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "tMt4mx52iSg",
+    "title": "Marvel Paid Tribute to MF DOOM With \"ALL CAPS\" in the New Doomsday Teaser 🔥 #Shorts",
+    "channel": "Doom bot",
+    "published": "2026-12-12T06:35:59Z",
+    "hours_since": 10,
+    "views": 27699,
+    "url": "https://www.youtube.com/watch?v=tMt4mx52iSg",
+    "views_per_hour": 2770
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s2",
+   "label": "Jennifer Lopez recalls meeting Tommy Mottola before debut album",
+   "artists": [
+    "Jennifer Lopez",
+    "Tommy Mottola"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-12T17:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Jennifer Lopez Asked Tommy Mottola For An A-List Deal Before Her First Album",
+     "link": "https://allhiphop.com/news/jennifer-lopez-tommy-mottola-a-list-deal/",
+     "published": "2026-12-12T17:00:00+00:00",
+     "summary": "Jennifer Lopez told Michelle Obama how a Christmas shopping trip turned into a meeting with Sony Music chief Tommy Mottola."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s3",
+   "label": "Karol G grants blind dancer's dream in Bogotá and Latin music moments",
+   "artists": [
+    "Karol G"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-12T16:38:34+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music",
+     "link": "https://www.billboard.com/music/latin/karol-g-dancer-edgar-gomez-rodriguez-estadio-el-campin-1236404319/",
+     "published": "2026-12-12T16:38:34+00:00",
+     "summary": "Plus, Jombriel sends 10 tons of aid to flood victims in Ecuador and Mariangela honors the Virgin of Guadalupe with a heartfelt ranchera."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s11",
+   "label": "Keyshia Cole launches mental health fund honoring late mother Frankie",
+   "artists": [
+    "Keyshia Cole"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-12T15:23:28+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Keyshia Cole Launches Mental Health Fund in Honor of Late Mother Frankie",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLXoyQzFUNlA4a3BVT0FQM2U0XzJtLWhmTjYzN3h2VXU4X3ZNcFRrODBoTXRvSklNNTFkand0a2pnQ01QNVpiVmQxSTNITTVBcjZmMGxMSzhLZng1VkJ0b2ZzN0Jaa09USmxWOWxSSjc0V083dmd4M1pWOWFLNTdDUmdnd2d5MEtjc0VKcUpYdWhzX05nSEdwMkJ3bWNTX2V2dWt4VA?oc=5",
+     "published": "2026-12-12T15:23:28+00:00",
+     "summary": "Keyshia Cole Launches Mental Health Fund in Honor of Late Mother Frankie Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s50",
+   "label": "Ray J and Shila apologize for viral livestreamed argument",
+   "artists": [
+    "Ray J"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-12T15:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Ray J & Shila Apologize To Each Other For Viral Fight In Lewd Fashion",
+     "link": "https://www.hotnewhiphop.com/1018196-ray-j-shila-apologize-fight-lewd",
+     "published": "2026-12-12T15:00:00+00:00",
+     "summary": "Ray J appeared to choke his girlfriend Shila Hasanoff during a livestreamed argument, but it seems like they are trying to move on. The post Ray J & Shila Apologize To Each Other For Viral Fight In Lewd Fashion appeared first on HotNewHipHo"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s13",
+   "label": "Boston Calling Music Festival postponed again, promises 2028 return",
+   "artists": [],
+   "genre": "POP",
+   "kind": "festival",
+   "talk": 1,
+   "outlets": [
+    "Rolling Stone"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-12T14:30:10+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Boston Calling Music Festival Postponed Again, Promises 2028 Return",
+     "link": "https://www.rollingstone.com/music/music-news/boston-calling-music-festival-postponed-again-2028-return-1235675032/",
+     "published": "2026-12-12T14:30:10+00:00",
+     "summary": "\"We need a little more time to set the stage for the next Boston Calling,\" organizers say as fest's return is pushed back for second straight year"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s21",
+   "label": "Phoebe Bridgers shares 57 minutes of 'Lost Weekend' demos via USB",
+   "artists": [
+    "Phoebe Bridgers"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 1,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-12T10:41:35+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Phoebe Bridgers shares 57 minutes of ‘Lost Weekend’ demos via USB with fans in Berlin",
+     "link": "https://www.nme.com/news/music/phoebe-bridgers-57-minutes-lost-weekend-demos-usb-fans-berlin-3978693",
+     "published": "2026-12-12T10:41:35+00:00",
+     "summary": "The singer-songwriter surprised fans attending her latest phone-free arena show with the previously unheard recordings The post Phoebe Bridgers shares 57 minutes of ‘Lost Weekend’ demos via USB with fans in Berlin appeared first on NME ."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s25",
+   "label": "Dekmantel releases over 50 recordings from 2026 festival",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "festival",
+   "talk": 0,
+   "outlets": [
+    "Your EDM"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-11T21:31:11+00:00",
+   "articles": [
+    {
+     "outlet": "Your EDM",
+     "title": "Dekmantel Releases Over 50 Recordings From 2026 Festival",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR1pWekM4ZU1hcGFER0c3RnpsZkdhLW1XOGd5MmhmZUdicHVJT1l1V1FubG5XbjBhZ3Z0VmZtT0lsTmtJbnFBNm1IeXBrX1Q4aHdoT0tQalE0dTdtaV95YXM0RWUxYmp4RHlVRHV5azN6c0Y5ZUY5UlZEWjZpWDFFY1U2czZSdDBneFdxRURTS1YyeFAzT1Q4?oc=5",
+     "published": "2026-12-11T21:31:11+00:00",
+     "summary": "Dekmantel Releases Over 50 Recordings From 2026 Festival Your EDM"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s23",
+   "label": "2027 Japan tour roundup: Radiohead, Fontaines D.C., Weezer and more",
+   "artists": [
+    "Radiohead",
+    "Fontaines D.C.",
+    "Weezer"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "rockinon.com"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "rockinon.com"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-12T09:04:15+00:00",
+   "articles": [
+    {
+     "outlet": "rockinon.com",
+     "title": "絶対に見逃せない2027年来日公演を完全特集！ レディオヘッド、フォンテインズD.C.、ウィーザー、rockin'on sonic 2027etc.、世界的洋楽アーティストの来日ツアーを迎え撃て！",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIaXN4czk1VGM0bnl2VTlSMGh3Q1EyNkpRc3lvVjlZMXVWZEJMSGtoZGMzOTZzRXRWZUQtcjZMajVaelR5VEJUS1pYR0tyVm9uaW9F?oc=5",
+     "published": "2026-12-12T09:04:15+00:00",
+     "summary": "絶対に見逃せない2027年来日公演を完全特集！ レディオヘッド、フォンテインズD.C.、ウィーザー、rockin'on sonic 2027etc.、世界的洋楽アーティストの来日ツアーを迎え撃て！ rockinon.com"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s28",
+   "label": "Siena Spiro releases deluxe edition of debut album; Japan shows sold out",
+   "artists": [
+    "Siena Spiro"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "USENの音楽情報サイト"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "USENの音楽情報サイト"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-12T01:10:48+00:00",
+   "articles": [
+    {
+     "outlet": "USENの音楽情報サイト",
+     "title": "シエナ・スパイロ、デビュー・アルバム『Visitor』のデラックス盤商品が発売！初来日公演はソールドアウト",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82YkEyeGEyUjROeV9pQWgybzkxTjc0V3hXY2tUb1owUHRBVktZaVhCOU55UDFBT3gxTzlxNHNMWHYxRW8za3FjTzBwNVBVSWlnVGNZUFJSZks3VVhRaFE?oc=5",
+     "published": "2026-12-12T01:10:48+00:00",
+     "summary": "シエナ・スパイロ、デビュー・アルバム『Visitor』のデラックス盤商品が発売！初来日公演はソールドアウト USENの音楽情報サイト"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s29",
+   "label": "MEUTE German techno marching band announces Japan debut February 2027",
+   "artists": [
+    "MEUTE"
+   ],
+   "genre": "Dance",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "ニコニコニュース"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "ニコニコニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-11T12:15:29+00:00",
+   "articles": [
+    {
+     "outlet": "ニコニコニュース",
+     "title": "ドイツ発、世界を熱狂させるテクノ・マーチングバンド MEUTE（モイテ）、初来日が決定！2027.2.10 渋谷ストリーム ホール",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PcjRfbm4xS2FEY0RXWVJUQ1hSSExjUlFsTENJaHZ3TmRXWnZRUFpUUlFkZ2ZIQ3lmUXp0dXRuMzFQWkY3SE9rV2Ezb1lmd21hNHE4bUp2MjdKU3JLOVJ1ZFk2Y19lQk92MjI5eGUwdmstSGRHd21Pd2xZQQ?oc=5",
+     "published": "2026-12-11T12:15:29+00:00",
+     "summary": "ドイツ発、世界を熱狂させるテクノ・マーチングバンド MEUTE（モイテ）、初来日が決定！2027.2.10 渋谷ストリーム ホール ニコニコニュース"
+    }
+   ],
+   "shortlisted": true
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 2
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 0
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 32
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ayouredm.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 6,
+   "kept": 1
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 69,
+   "kept": 13
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 9
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 4
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 3
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 5
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 29,
+   "kept": 3
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 10
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 2
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 22
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 1
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 2
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 13
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 0
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 37,
+   "kept": 9
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 33,
+   "kept": 5
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 28,
+   "kept": 2
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 13
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 0
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.creativeman.co.jp/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 7,
+   "kept": 3
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 38,
+   "kept": 5
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 3,
+   "kept": 2
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 34,
+   "kept": 2
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 40,
+   "kept": 8
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 10,
+   "kept": 6
+  }
+ ],
+ "cost": {
+  "usd": 0.2892,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 15464,
+    "output_tokens": 6347
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 14795,
+    "output_tokens": 9139
+   }
+  ]
+ }
+}
