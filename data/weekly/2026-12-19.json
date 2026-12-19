@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-19",
+ "start": "2026-12-13",
+ "intro": "今週は、サンプリングをめぐる訴訟やチャート記録、大型フェスの発表など、楽曲の権利とヒットにまつわる話題が目立ちました。",
+ "cost_usd": 0.1883,
+ "news": [
+  {
+   "ref": "12-17:s20",
+   "title_ja": "Gotye、「Anxiety」のサンプリングをめぐりDoechiiを提訴",
+   "summary_ja": "Gotyeが、Doechiiの「Anxiety」で「Somebody That I Used to Know」が無断でサンプリングされたとして、1000万ドルの訴訟を起こしたと報じられています。Doechii側は、Gotyeへ支払わなかったのはCapitol Recordsだと主張しています。",
+   "point_ja": "AP通信やBBCを含む11媒体が報じ、2日にわたってその日のトップに選ばれました。"
+  },
+  {
+   "ref": "12-15:s28",
+   "title_ja": "Don Toliver、2026年のラッパーで初めて年間2作の全米1位",
+   "summary_ja": "Don Toliverが、2026年のラッパーとして初めて、1年のうちに2作のアルバムでBillboard 200の1位を獲得しました。同じ年に複数の1位アルバムを出したラッパーは、30年前の2Pacが最初だったと紹介されています。",
+   "point_ja": "5媒体が報じてその日のトップに選ばれ、関連動画は約184万回再生されています。"
+  },
+  {
+   "ref": "12-17:s7",
+   "title_ja": "Tame Impala×Jennie「Dracula」が大ヒット、グラミーの舞台へ",
+   "summary_ja": "Tame ImpalaとJennieの共演曲「Dracula」が大きなヒットとなり、グラミー賞の舞台へ向かうとAP通信が報じています。2人は、この曲がここまで大きくなったことに驚いていると伝えられています。",
+   "point_ja": "AP通信が報じてその日のトップに選ばれ、関連動画は約257万回再生されています。"
+  }
+ ],
+ "dj": [
+  {
+   "ref": "12-15:s12",
+   "title_ja": "ロンドンのDrumsheds、2027年で音楽プログラムを終了へ",
+   "summary_ja": "ロンドンの会場Drumshedsが音楽プログラムを終えることを、運営のBroadwick Liveが認めました。2027年に終了予定で、最後の公演にはCarl CoxとKaytranadaが出演すると報じられています。",
+   "dj_point_ja": "Carl Coxらが締めくくる会場の動きは、海外クラブシーンの流れを知る手がかりになります。"
+  },
+  {
+   "ref": "12-17:s27",
+   "title_ja": "Ultra Miami 2027、第2弾ラインナップにKaskadeら",
+   "summary_ja": "Ultra Miami 2027の第2弾ラインナップが発表され、Pretty Lights、Romy、Kaskade、2manyDJsなどが新たに加わりました。",
+   "dj_point_ja": "大型フェスの出演者を追うと、いま注目のDJやジャンルが分かり、選曲研究の参考になります。"
+  }
+ ]
+}
