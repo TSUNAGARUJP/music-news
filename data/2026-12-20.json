@@ -1,0 +1,1919 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T08:31:19.475183+00:00",
+ "article_count": 183,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "今日はAIと著作権、ファンダムの行き過ぎ、53年越しのチャート記録など、仕組みや価値観を問う話題が中心です。来日情報はK-POP勢が多く、Bruno Marsの6大ドーム公演に向けたホテル事情も報じられています。",
+  "top": [
+   {
+    "id": "s4",
+    "title_ja": "Rihanna「SOS」のサンプル元曲、AI企業への巨額訴訟に登場",
+    "genre": "POP",
+    "summary_ja": "音楽出版社Wise Musicが、AI企業Anthropicに4億1460万ドルの著作権侵害を請求する訴えの中で、Rihanna「SOS」でサンプリングされた楽曲を挙げたと報じられています。AIの学習と楽曲の権利をめぐる争いに、誰もが知るヒット曲のルーツが関わる形です。",
+    "why_ja": "AllHipHopが報道。RihannaはGBのYouTube音楽チャートで「Stay (Gravagerz REMIX)」が12位（約198万回再生）に入っており、いまも聴かれ続けているアーティストです。",
+    "debate_ja": "AIが既存の曲から学習するのは著作権侵害？それともセーフ？",
+    "line_point": "Wise MusicがAnthropicに4億1460万ドルを請求。Rihanna「SOS」のサンプル元曲が争点の一つに。",
+    "reels": [
+     {
+      "hook": "AIの学習って、曲泥棒になる？",
+      "angle": "巨額請求の事実→AI学習は侵害か論点を整理→サンプリング文化との違いに自分の見解→コメントで賛否を募る"
+     },
+     {
+      "hook": "「SOS」のあの曲、実は元ネタあり",
+      "angle": "サンプリングの仕組みを解説→名曲の権利が今もお金を生む構造→AI時代に権利者が動く理由を数字で読み解く"
+     }
+    ]
+   },
+   {
+    "id": "s45",
+    "title_ja": "Taylor Swiftファンの嫌がらせで記者が転居と報道",
+    "genre": "POP",
+    "summary_ja": "Vanity Fairに記事を書いた記者が、Taylor Swiftのファンから嫌がらせを受け、転居を余儀なくされたと報じられています。記事の内容がきっかけになったとされています。",
+    "why_ja": "Complexが報道。世界最大級のファンダムを持つTaylor Swiftに関わる話題で、ファンの熱量と批評の自由のバランスを考えさせます。",
+    "debate_ja": "推しへの厳しい記事、ファンはどう向き合うのが正解？",
+    "line_point": "Taylor Swiftに関する記事を書いたVanity Fairの記者が、ファンからの嫌がらせで転居したと報道。",
+    "reels": [
+     {
+      "hook": "推しを守るって、どこまでOK？",
+      "angle": "報道された事実→応援と攻撃の境界を論点に→批評は批評として受け止めたいと見解→コメントで推し活の線引きを募る"
+     },
+     {
+      "hook": "ファンダムの熱量、諸刃の剣かも",
+      "angle": "ファンの団結力が記録やチャートを動かしてきた背景→同じ熱量が一部で行き過ぎる構図を整理→一部の行動で全体を語らない視点も添える"
+     }
+    ]
+   },
+   {
+    "id": "s18",
+    "title_ja": "Elton JohnとCMAT、53年越しに全英1位",
+    "genre": "POP",
+    "summary_ja": "Elton Johnのクリスマス曲「Step Into Christmas」が、CMATとの共演版で全英シングルチャート1位を獲得しました。発表から53年での1位で、Kate Bushが持っていた「1位までにかかった最長期間」の記録を更新したと報じられています。",
+    "why_ja": "NMEが報道。53年という数字と、Kate Bushの記録更新という分かりやすい「なぜ？」があります。",
+    "debate_ja": "53年前の曲がいま1位になる理由、あなたはどう考える？",
+    "line_point": "Elton JohnとCMATの「Step Into Christmas」が53年越しに全英1位。Kate Bushの記録を更新。",
+    "reels": [
+     {
+      "hook": "53年かかって1位って、ありえる？",
+      "angle": "記録の事実→若手CMATとの共演やクリスマス需要など要因の可能性を整理→自分の見解→コメントで理由の予想を募る"
+     },
+     {
+      "hook": "昔の曲が今バズる流れ、まだ続く",
+      "angle": "Kate Bushの記録との比較→リバイバルヒットの共通点を解説→ストリーミング時代に旧曲がチャートに戻る仕組みを読み解く"
+     }
+    ]
+   },
+   {
+    "id": "s39",
+    "title_ja": "Drake「Kendrick戦で引きこもりかけた」発言に辛口意見",
+    "genre": "Hip-Hop",
+    "summary_ja": "DrakeがKendrick Lamarとのバトルについて、引きこもり（recluse）になりかけたと語ったと報じられています。この発言に対し、Charlamagne Tha Godが批判的な見方を示しました。",
+    "why_ja": "HotNewHipHopが報道。日本でも知名度の高い2人のビーフの続報で、当事者の心境が語られた点が議論を呼んでいます。",
+    "debate_ja": "ビーフの心の負担を語ったDrake、あなたはどう受け止める？",
+    "line_point": "DrakeがKendrick Lamarとのバトルで引きこもりかけたと告白。Charlamagne Tha Godは批判的な反応。",
+    "reels": [
+     {
+      "hook": "Drakeの告白、正直どう思う？",
+      "angle": "発言と批判の事実→弱さを見せるのは誠実か戦略かを論点に→自分の見解→コメントで受け止め方を募る"
+     },
+     {
+      "hook": "ラップバトルの代償って何だろう",
+      "angle": "ビーフの経緯をおさらい→過去の有名ビーフでもアーティストの心身に影響が出たと語られてきた点を比較→勝敗より人への影響に注目"
+     }
+    ]
+   },
+   {
+    "id": "s7",
+    "title_ja": "Niall Horan、2027年北米ツアー5公演を中止",
+    "genre": "POP",
+    "summary_ja": "Niall Horanが2027年の北米ツアーのうち、Denver、Houston、Phoenix、Hartford、New Orleansの5公演を中止しました。当初思い描いていたショーを届けられないとしてファンに謝罪したと報じられていますが、詳しい理由は明かされていないとされています。",
+    "why_ja": "NMEに加え、日本のtvgrooveも報道。One Direction出身で日本でも知名度があり、日本のファンにも関心が届いている話題です。",
+    "debate_ja": "理想のショーができないなら中止、ファンとしてアリ？ナシ？",
+    "line_point": "Niall Horanが2027年北米ツアーの5公演を中止。理想のショーを届けられないと謝罪。",
+    "reels": [
+     {
+      "hook": "妥協するより中止、これアリ？",
+      "angle": "中止の事実と謝罪→クオリティ優先かファンとの約束優先かを論点に→自分の見解→コメントで賛否を募る"
+     },
+     {
+      "hook": "ツアー中止、実は珍しくない？",
+      "angle": "中止された5都市を整理→理由が明かされていない点を強調し憶測を避ける→ライブ公演を取り巻く環境の変化を背景として解説"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [
+    {
+     "id": "s8",
+     "title_ja": "MadonnaとKaytranada、「School」リミックスで初共演",
+     "note": "MadonnaとKaytranadaが「School」のリミックスで初めてコラボした。"
+    }
+   ],
+   "POP": [
+    {
+     "id": "s33",
+     "title_ja": "Fyre Festival 2.0、当初の出演者の復帰を示唆",
+     "note": "Andy KingがFyre Festival 2.0の構想を語り、当初の出演者の復帰を示唆。"
+    },
+    {
+     "id": "s9",
+     "title_ja": "Bruno Mars、クリスマス前にRIAA認定を11件獲得",
+     "note": "Bruno Marsが新たに11件のRIAA認定を受けたと報じられた。"
+    }
+   ],
+   "Hip-Hop": [
+    {
+     "id": "s24",
+     "title_ja": "Lil Wayneの伝記映画、A24とJonah Hillで企画中",
+     "note": "A24によるLil Wayneの伝記映画が開発中で、Jonah Hillがプロデュースと報道。"
+    },
+    {
+     "id": "s22",
+     "title_ja": "Rae SremmurdのツアーDJ、Jay Sremmが銃撃され入院",
+     "note": "Jay Sremmが地元の店の外で撃たれ、手術を受けて回復中と報じられた。"
+    }
+   ],
+   "Other": [
+    {
+     "id": "s26",
+     "title_ja": "The Beatlesが着た法被の行方と来日の舞台裏",
+     "note": "来日時に着た法被の捜索を通じ、髙嶋弘之が語る初来日の裏話がネタになる。"
+    },
+    {
+     "id": "s25",
+     "title_ja": "DMXの父、亡き息子との思い出を語る",
+     "note": "父Joe Barkerが語るフィリーの夜の忠告や、親子で静かに過ごした時間の秘話。"
+    },
+    {
+     "id": "s28",
+     "title_ja": "Guardian評論家が選ぶ、2026年のベスト音楽",
+     "note": "チャートの外に本当の名作があったという論考から、2026年を振り返れる。"
+    }
+   ]
+  },
+  "japan_tours": [
+   {
+    "id": "s49",
+    "title_ja": "Bruno Mars、2027年6大ドーム来日のホテル事情",
+    "note": "各ドーム5km圏の客室は125室〜10.9万室。札幌1/10の稼働率は85.7%と報道。"
+   },
+   {
+    "id": "s1",
+    "title_ja": "TEENTOP、2027年2月に日本公演決定",
+    "note": "2027年2月13日に日本公演を開催。"
+   },
+   {
+    "id": "s12",
+    "title_ja": "EHJM、2027年2月に大阪でバレンタイン公演",
+    "note": "2027年2月13日・14日、大阪で『2027 EHJM VALENTINE LIVE IN OSAKA 〜Sweet & Bitter〜』。"
+   },
+   {
+    "id": "s11",
+    "title_ja": "KISS OF LIFE、2027年3月に日本ファンコン開催",
+    "note": "2027年3月に日本3都市でファンコンサートを開催。"
+   },
+   {
+    "id": "s6",
+    "title_ja": "J.Y. Park来日公演、TWICEのDahyunがゲスト出演",
+    "note": ""
+   }
+  ],
+  "tour_candidates": 5
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s3",
+   "label": "Justin Timberlake docuseries director discusses final cut tensions",
+   "artists": [
+    "Justin Timberlake"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "Complex",
+    "Variety"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-20T05:01:13+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Director of Justin Timberlake Docuseries Says He Was ‘Terrified’ to Show Final Cut to Singer",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEMxeVJVSjRnODQ2cUlLMy1xNDkxMGxpdVlnNFdfODA0MkVYWm4wYzY0czlxcWRRT01sTVBvLWE1Q254bEN2bUR0MFJGZmJnNlBLY0kxRm1QbXBTcnQ4c292cjU0RjhTLTRvN2lSWGdYcGk5X29fWWJFTER5aDBfWF94ZmFBcGNRdlV1NktzZ1lKZTROVjM0WVVMNjhHUQ?oc=5",
+     "published": "2026-12-20T05:01:13+00:00",
+     "summary": "Director of Justin Timberlake Docuseries Says He Was ‘Terrified’ to Show Final Cut to Singer Complex"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
+     "link": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/",
+     "published": "2026-12-19T19:00:30+00:00",
+     "summary": "From confessions about Britney Spears’ abortion to retreading his Super Bowl incident with Janet Jackson, Justin Timberlake’s buzzy new Apple TV docuseries, “Timberlake,” has been making waves since its release earlier this month. But accor"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s23",
+   "label": "Chrisean Rock faces $8,000 lawsuit over alleged threats",
+   "artists": [
+    "Chrisean Rock"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-20T01:45:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Chrisean Rock Faces $8,000 Lawsuit Over Alleged Threats",
+     "link": "https://allhiphop.com/news/chrisean-rock-latraka-fairley-lawsuit/",
+     "published": "2026-12-20T01:45:00+00:00",
+     "summary": "Latraka Fairley accuses Chrisean Rock of using two anonymous Instagram accounts against her and asks a judge to stop the contact."
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Chrisean Rock Sued Over Alleged Threats Stemming From Chrisean Jr. Drama",
+     "link": "https://www.hotnewhiphop.com/1018655-chrisean-rock-sued-alleged-threats-chrisean-jr-drama-blueface",
+     "published": "2026-12-19T17:00:00+00:00",
+     "summary": "Chrisean Rock's legal woes come amid her conflicts with Blueface over CPS allegedly threatening their custodies of their son Chrisean Jr. The post Chrisean Rock Sued Over Alleged Threats Stemming From Chrisean Jr. Drama appeared first on Ho"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s40",
+   "label": "50 Cent taunts Floyd Mayweather over lawsuit",
+   "artists": [
+    "50 Cent"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-19T14:00:34+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "50 Cent Taunts Floyd Mayweather Despite Boxer’s Lawsuit Against Him",
+     "link": "https://www.hotnewhiphop.com/1018642-50-cent-taunts-floyd-mayweather-lawsuit",
+     "published": "2026-12-19T14:00:34+00:00",
+     "summary": "Floyd Mayweather sued 50 Cent for public disclosure of private facts, but that isn't stopping the G-Unit mogul from trolling Floyd online. The post 50 Cent Taunts Floyd Mayweather Despite Boxer’s Lawsuit Against Him appeared first on HotNew"
+    },
+    {
+     "outlet": "Complex",
+     "title": "50 Cent Taunts Floyd Mayweather by Posting $100 Million Lawsuit Filed Against Boxer’s Manager",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVZJUloxaXdEM0lqTXdUUDFXeVViWWJEY09UNDE4b0o3cjJmYmJXSWZ1RTVTNHJSNzJnM1huc3JJR3h1SUpKemZxUjdDa09FUEpKX3g5SUJtWk5QYVFrTU5peHAzVk91NkVNcXlyYjNQTHMwZDBnMmpIUTdETDhIWDlIQkhHV05ZaVp2SjhBcnBvUHpO?oc=5",
+     "published": "2026-12-19T03:07:38+00:00",
+     "summary": "50 Cent Taunts Floyd Mayweather by Posting $100 Million Lawsuit Filed Against Boxer’s Manager Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s4",
+   "label": "Wise Music sues Anthropic over Rihanna 'SOS' sample copyright",
+   "artists": [
+    "Rihanna"
+   ],
+   "genre": "POP",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T04:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Wise Music Cites Song Behind Rihanna’s “SOS” In $414.6 Million Copyright Claim Against Anthropic",
+     "link": "https://allhiphop.com/news/wise-music-anthropic-lawsuit-rihanna-sos-tainted-love/",
+     "published": "2026-12-20T04:30:00+00:00",
+     "summary": "Wise Music cites the song sampled on Rihanna's \"SOS\" as it seeks $414.6 million on its copyright claim against Anthropic."
+    }
+   ],
+   "chart": [
+    {
+     "id": "RPdxVpaHjHA",
+     "title": "Rihanna - Stay (Gravagerz REMIX)",
+     "channel": "Gravagerz",
+     "published": "2026-12-01T16:18:31Z",
+     "hours_since": 448,
+     "views": 1981252,
+     "url": "https://www.youtube.com/watch?v=RPdxVpaHjHA",
+     "region": "GB",
+     "rank": 12
+    }
+   ],
+   "video": {
+    "id": "RPdxVpaHjHA",
+    "title": "Rihanna - Stay (Gravagerz REMIX)",
+    "channel": "Gravagerz",
+    "published": "2026-12-01T16:18:31Z",
+    "hours_since": 448,
+    "views": 1981252,
+    "url": "https://www.youtube.com/watch?v=RPdxVpaHjHA",
+    "region": "GB",
+    "rank": 12
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s5",
+   "label": "EMPIRE sues Create Music over Lucki early recordings distribution",
+   "artists": [
+    "Lucki"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T04:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "EMPIRE Sues Create Music Over Who Gets Paid For Lucki’s Early Recordings",
+     "link": "https://allhiphop.com/news/empire-create-music-lucki-recordings-lawsuit/",
+     "published": "2026-12-20T04:00:00+00:00",
+     "summary": "EMPIRE sued Create Music over who can distribute tracks from Lucki's early tapes and collect money from users' uploads."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s19",
+   "label": "Lizzo lawsuit claims she ripped off Big Freedia's 'New Mistakes'",
+   "artists": [
+    "Lizzo",
+    "Big Freedia"
+   ],
+   "genre": "POP",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "Consequence"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-19T17:15:16+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice",
+     "link": "https://consequence.net/2026/12/big-freedia-sues-lizzo/",
+     "published": "2026-12-19T17:15:16+00:00",
+     "summary": "The singer took the hook, melody and lyrics for \"New Mistakes\" from a signature song by the New Orleans bounce artist, the lawsuit claims. Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice Travis Bland"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s44",
+   "label": "Fredo Bang must testify in YNW Melly double murder retrial",
+   "artists": [
+    "YNW Melly",
+    "Fredo Bang"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-19T16:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Fredo Bang Must Testify In YNW Melly Double Murder Retrial",
+     "link": "https://www.hotnewhiphop.com/1018651-fredo-bang-must-testify-ynw-melly-double-murder-retrial",
+     "published": "2026-12-19T16:00:00+00:00",
+     "summary": "Fredo Bang spoke with DJ Akademiks about the YNW Melly case, as prosecutors accused Fredo of picking Melly up after the alleged murders. The post Fredo Bang Must Testify In YNW Melly Double Murder Retrial appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [
+    {
+     "id": "uVJbAiQjSbs",
+     "title": "Fredo Bang - Blame Fredo (Official Video)",
+     "channel": "Fredo Bang",
+     "published": "2026-12-18T23:30:07Z",
+     "hours_since": 33,
+     "views": 246016,
+     "url": "https://www.youtube.com/watch?v=uVJbAiQjSbs",
+     "region": "US",
+     "rank": 14
+    }
+   ],
+   "video": {
+    "id": "uVJbAiQjSbs",
+    "title": "Fredo Bang - Blame Fredo (Official Video)",
+    "channel": "Fredo Bang",
+    "published": "2026-12-18T23:30:07Z",
+    "hours_since": 33,
+    "views": 246016,
+    "url": "https://www.youtube.com/watch?v=uVJbAiQjSbs",
+    "region": "US",
+    "rank": 14
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s45",
+   "label": "Taylor Swift fans harass Vanity Fair writer over article",
+   "artists": [
+    "Taylor Swift"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-19T15:30:59+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Taylor Swift Fans Force 'Vanity Fair' Writer to Relocate After Harassing Her Over Article",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTVlLTFNHUnpuOFlieHpvc2FfYmMzZnRCc0YycDBDRzhqNTJIR2t0VGdDLTBnRFh5Q0tWRXpFMWNXMmF6X3JfMFA4eXM2OE1zYTJLSE52dHFPT1pLSFRYa0NXYjRyNjlVLUhiNUdfWVd2UFZIVmNMNFF2ZUhDazAzUVVnYVduenlaU1hSSWdUcExjQTQ?oc=5",
+     "published": "2026-12-19T15:30:59+00:00",
+     "summary": "Taylor Swift Fans Force 'Vanity Fair' Writer to Relocate After Harassing Her Over Article Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s39",
+   "label": "Charlamagne Tha God dismisses Drake's Kendrick Lamar comments",
+   "artists": [
+    "Drake",
+    "Kendrick Lamar"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-19T15:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Charlamagne Tha God Dismisses Drake’s Latest Kendrick Lamar Comments",
+     "link": "https://www.hotnewhiphop.com/1018647-charlamagne-tha-god-drake-kendrick-lamar-recluse",
+     "published": "2026-12-19T15:00:00+00:00",
+     "summary": "Drake recently said the Kendrick Lamar battle almost turned him into a \"recluse,\" which led to a critical take from Charlamagne Tha God. The post Charlamagne Tha God Dismisses Drake’s Latest Kendrick Lamar Comments appeared first on HotNewH"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s7",
+   "label": "Niall Horan cancels five 2027 North American tour dates",
+   "artists": [
+    "Niall Horan"
+   ],
+   "genre": "POP",
+   "kind": "tour",
+   "talk": 1,
+   "outlets": [
+    "NME",
+    "tvgroove"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "tvgroove"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-20T02:55:36+00:00",
+   "articles": [
+    {
+     "outlet": "tvgroove",
+     "title": "ナイル・ホーラン、2027年北米ツアー５公演を中止！ 「当初思い描いていたショーを届けられない」 ファンに謝罪",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nSnZVcUtIRVpVX3dVdUhUU3A5UmIwSnltNHhvVVNzLTRlbThBeVFQSnc0WkkwT3hoLXgwQWZzZHkxb0lGYlFfSVpn?oc=5",
+     "published": "2026-12-20T02:55:36+00:00",
+     "summary": "ナイル・ホーラン、2027年北米ツアー５公演を中止！ 「当初思い描いていたショーを届けられない」 ファンに謝罪 tvgroove"
+    },
+    {
+     "outlet": "NME",
+     "title": "Niall Horan cancels five dates on 2027 US tour",
+     "link": "https://www.nme.com/news/music/niall-horan-cancels-five-dates-on-2027-us-tour-3979391",
+     "published": "2026-12-19T10:24:54+00:00",
+     "summary": "Shows in Denver, Houston, Phoenix, Hartford and New Orleans have been axed without explanation The post Niall Horan cancels five dates on 2027 US tour appeared first on NME ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s22",
+   "label": "Jay Sremm hospitalized after shooting outside Mississippi Waffle House",
+   "artists": [
+    "Rae Sremmurd"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "health",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop",
+    "Complex"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-20T01:42:33+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Jay Sremm Hospitalized After Shooting Outside Tupelo Waffle House",
+     "link": "https://allhiphop.com/news/jay-sremm-shot-tupelo-waffle-house/",
+     "published": "2026-12-20T01:42:33+00:00",
+     "summary": "Jay Sremm, Rae Sremmurd's touring DJ, is recovering from surgery after a shooting outside a Waffle House in his hometown."
+    },
+    {
+     "outlet": "Complex",
+     "title": "Rae Sremmurd’s DJ Jay Sremm Hospitalized After Being Shot Outside Mississippi Waffle House",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmljb1JndnlmTFBwM2RiWWwtU25KZEhGTWVqeXRWZDRTRVJWY0UtRkQ2dmdqRTh1amp3ZVhmYkdlMENnV3JyeFo2VWpYeDVNazdGZkxrZkRkQ3NjaFNlVXdBNUUyYVRXSVlTQkQ1djdnaEptQlhQMTV1Q1E2Z3RvTE1YRW5wcDBKN0FJckRLRHAzSGFpY2c?oc=5",
+     "published": "2026-12-19T22:07:37+00:00",
+     "summary": "Rae Sremmurd’s DJ Jay Sremm Hospitalized After Being Shot Outside Mississippi Waffle House Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s24",
+   "label": "Lil Wayne A24 biopic in development produced by Jonah Hill",
+   "artists": [
+    "Lil Wayne"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "announcement",
+   "talk": 1,
+   "outlets": [
+    "Complex",
+    "Consequence"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-19T21:18:08+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Lil Wayne A24 Biopic on the Way Produced by Jonah Hill",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VZllEM2dJVXh1Ynp2cVZ5U1Z5bDg0Sm1nSDU3MkNVRE9abGZIc0VIbGUyOFozYWVDVmpsN3dQTW80SFY3REFpcjJBZkRyQlMxZE9ySmJDeVYyRnlxYTk3dTVWT0RIWXJOVlBLMVd6bkhrRWY0cnBVbm42TzA4bms?oc=5",
+     "published": "2026-12-19T21:18:08+00:00",
+     "summary": "Lil Wayne A24 Biopic on the Way Produced by Jonah Hill Complex"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill",
+     "link": "https://consequence.net/2026/12/lil-wayne-biopic/",
+     "published": "2026-12-19T15:22:26+00:00",
+     "summary": "A film about the New Orleans rapper has been in the early stages of development for nearly two years, Weezy's agent said. A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill Travis Bland"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s2",
+   "label": "Yelawolf discusses new album '45' and creative freedom",
+   "artists": [
+    "Yelawolf"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T05:48:42+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much",
+     "link": "https://www.billboard.com/music/rb-hip-hop/yelawolf-45-album-interview-1236410759/",
+     "published": "2026-12-20T05:48:42+00:00",
+     "summary": "With his new album '45,' the Alabama artist opens up about aging in hip-hop, his creative pursuits beyond music and why he's already finished his next record."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s8",
+   "label": "Madonna and Kaytranada collaborate on 'School' remix",
+   "artists": [
+    "Madonna",
+    "Kaytranada"
+   ],
+   "genre": "POP",
+   "kind": "collab",
+   "talk": 1,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T01:40:48+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Madonna and Kaytranada Collaborate for the First Time on “School” Remix",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb0lFM2FSejZGU3pLZDhrZy1DZTFqckxmOHFONzg0SUt0U3lOQU04Vjh5WXBkcmNUR3pLNTZwWFJrUXhsTUNObS1HcWxWV2ZYYWZHa2ZNN1B3dmM0OWxJWFBYRER6ZmkzVm11Wm5mVkF0amNxR2FDdTUtWnQweTR6ajNoMFFKNzRjM1FWZHhwWkdJZ0U?oc=5",
+     "published": "2026-12-20T01:40:48+00:00",
+     "summary": "Madonna and Kaytranada Collaborate for the First Time on “School” Remix Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s20",
+   "label": "Frank Ocean cryptic post fuels Christmas album and film rumors",
+   "artists": [
+    "Frank Ocean"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-19T20:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Frank Ocean’s Cryptic Post Fuels Christmas Album & Film Rumors",
+     "link": "https://www.hotnewhiphop.com/1018659-frank-ocean-post-christmas-album-film-rumors",
+     "published": "2026-12-19T20:00:00+00:00",
+     "summary": "Is this just more delusion from Frank Ocean fans or are they really in store for a Christmas miracle in 2026? The post Frank Ocean’s Cryptic Post Fuels Christmas Album & Film Rumors appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s38",
+   "label": "Jim Jones wants to stop smoking marijuana, seeks new high",
+   "artists": [
+    "Jim Jones"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-19T17:03:06+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Jim Jones Wants to Stop Smoking Marijuana, Says He's Looking for 'New High'",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbmhYanJjX0VZNVZCSWl6eGNyV3A2MWlIMmdPQWVFVVVKMzdiREkwYURmeWJIQnFGUm84dHQ2bV96RG1tbmdDZ29YalJWSnBMTWNZYUFkeDFTdjJkdElvTVZKMEQ1dUJuYjJ5emxmTUtjQ3B3UUpHZmZPMHpWTlBJSW9qWXhPSkdpblJfYVE4eG0?oc=5",
+     "published": "2026-12-19T17:03:06+00:00",
+     "summary": "Jim Jones Wants to Stop Smoking Marijuana, Says He's Looking for 'New High' Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s33",
+   "label": "Andy King teases Fyre Festival 2.0 plans with original artists",
+   "artists": [],
+   "genre": "POP",
+   "kind": "announcement",
+   "talk": 1,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-19T11:38:56+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Andy King talks plans for Fyre Festival 2.0 and going the “extra mile” for Evian water",
+     "link": "https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395",
+     "published": "2026-12-19T11:38:56+00:00",
+     "summary": "The event producer has teased the return of artists from the original line-up – and the infamous cheese sandwich The post Andy King talks plans for Fyre Festival 2.0 and going the “extra mile” for Evian water appeared first on NME ."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s18",
+   "label": "Elton John and CMAT score UK Number One with 'Step Into Christmas'",
+   "artists": [
+    "Elton John",
+    "CMAT"
+   ],
+   "genre": "POP",
+   "kind": "chart",
+   "talk": 1,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-19T08:33:38+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Elton John and CMAT make history with ‘Step Into Christmas’ scoring Number One after 53 years",
+     "link": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381",
+     "published": "2026-12-19T08:33:38+00:00",
+     "summary": "The festive classic has broken Kate Bush’s record for the longest time taken for a song to reach the top of the UK singles chart The post Elton John and CMAT make history with ‘Step Into Christmas’ scoring Number One after 53 years appeared"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s43",
+   "label": "DJ Akademiks dares Joel Embiid to sue him",
+   "artists": [],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-19T06:00:55+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "DJ Akademiks Dares Joel Embiid to Sue Him: 'I Would Have an Amazing Time Having You Deposed'",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSmM2THBEcWZPX1RoQjhXcGlmR1duNlNMekUtd2UzMUx4aHpBQWRKYTl1TlR6X01rR1kyWllSX1RYU1pFRERna3lsSXRWNmRtNVdYNjJROFp4eXhZX3phaW81MlZZSFZwaGVQeGg5aTdRbEhSdFFnTkpiOHJNaWJ5ZmVBTUJaNlJSdktRaU5PS3NjSXVWR2FRaA?oc=5",
+     "published": "2026-12-19T06:00:55+00:00",
+     "summary": "DJ Akademiks Dares Joel Embiid to Sue Him: 'I Would Have an Amazing Time Having You Deposed' Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s0",
+   "label": "Charli XCX performs on SNL with Timothée Chalamet hosting",
+   "artists": [
+    "Charli XCX"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "Rolling Stone"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-20T08:17:17+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
+     "link": "https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/",
+     "published": "2026-12-20T08:17:17+00:00",
+     "summary": "The British singer-songwriter, who released two albums in 2026, makes her fourth SNL musical guest appearance"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’",
+     "link": "https://www.billboard.com/music/pop/charli-xcx-snl-performance-timothee-chalamet-december-2026-1236410883/",
+     "published": "2026-12-20T07:44:00+00:00",
+     "summary": "The singer pulled from Music, Fashion, Film and her Wuthering Heights soundtrack for the Dec. 19 episode hosted by Timothée Chalamet."
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Timothée Chalamet & Charli xcx on ‘SNL’: How to Watch ‘Saturday Night Live’s’ Christmas Episode Online Free",
+     "link": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-timothee-chalamet-charli-xcx-live-online-free-1236410215/",
+     "published": "2026-12-20T02:30:00+00:00",
+     "summary": "Livestream the Dune 3 actor host & English singer-songwriter perform on Dec. 19 — watch live online for free."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s50",
+   "label": "Marie Minksss Warns ‘Baddies’ Crowds After Fatal Warfield Shooting",
+   "artists": [],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T03:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Marie Minksss Warns ‘Baddies’ Crowds After Fatal Warfield Shooting",
+     "link": "https://allhiphop.com/news/marie-minksss-warns-baddies-crowds-after-fatal-warfield-shooting/",
+     "published": "2026-12-20T03:30:00+00:00",
+     "summary": "Marie Minksss describes what she saw at San Francisco's Warfield and explains why a Baddies show isn't a casting call."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s15",
+   "label": "k-os tours Europe with Drake-funded album Atlantis",
+   "artists": [
+    "k-os"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "tour",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T02:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "k-os Takes Drake-Funded Album To Europe For His First Tour There In 20 Years",
+     "link": "https://allhiphop.com/news/k-os-europe-tour-atlantis-drake-blackneck/",
+     "published": "2026-12-20T02:00:00+00:00",
+     "summary": "k-os heads back to British stages with two records in tow: the Canadian platinum album Atlantis and the LP Drake bankrolled."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s16",
+   "label": "Nelly joins Riley Green for Byron Donalds Florida inaugural concert",
+   "artists": [
+    "Nelly",
+    "Riley Green"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T01:47:52+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Nelly Joins Riley Green For Byron Donalds’ Florida Inaugural Concert",
+     "link": "https://allhiphop.com/news/nelly-riley-green-byron-donalds-florida-inaugural-concert/",
+     "published": "2026-12-20T01:47:52+00:00",
+     "summary": "Nelly shares a free Tallahassee concert bill with Riley Green the night before Byron Donalds becomes Florida governor."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s9",
+   "label": "Bruno Mars receives 11 new RIAA certifications",
+   "artists": [
+    "Bruno Mars"
+   ],
+   "genre": "POP",
+   "kind": "award",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-19T23:55:50+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Bruno Mars Snags 11 New RIAA Certifications Ahead Of Christmas",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRXFWOGNJcGNsNW96LUhxV2ljX1F1N3VFMWtJbmd5SHc3TTdCQjhuTDFQbVg1MjVxZmYwTmFHY1NTbFU5bGdVdVNCY1I4dVVfU29HYzRqZXI1cGpTVWNiUi1tZmZySk01U3hNVkJkM1dqU1Z4VkdiZW4tbHBacTBKWVlmcw?oc=5",
+     "published": "2026-12-19T23:55:50+00:00",
+     "summary": "Bruno Mars Snags 11 New RIAA Certifications Ahead Of Christmas Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s1",
+   "label": "TEENTOP announces Japan concert February 2027",
+   "artists": [
+    "TEENTOP"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Infoseek",
+    "Kstyle"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "Infoseek",
+    "Kstyle"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-20T08:10:29+00:00",
+   "articles": [
+    {
+     "outlet": "Kstyle",
+     "title": "TEENTOP、2027年2月13日に日本公演が決定！ステージに期待高まる",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51WkdPNXdjbFpLekk3NS16Q0QycG1IcFZrRmc5ZW1BQ0g0RlVOam9oMGpRcy1kX1IxQ0dSWDJDLWxITUpRa1FFVVlHRHUtMnpHX3JGdmlYSDh4WjVa?oc=5",
+     "published": "2026-12-20T08:10:29+00:00",
+     "summary": "TEENTOP、2027年2月13日に日本公演が決定！ステージに期待高まる Kstyle"
+    },
+    {
+     "outlet": "Infoseek",
+     "title": "2027 TEEN TOP in JAPANTEEN TOP WE GONNA ROCK IT DROP IT TOP IT HEY DON'T STOP IT POP IT X 3開催決定！",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJc2xwZmdaaTNoNEtRWWVXQ1hrWnF6WXFrY2g1cXRLck9EcUtmczRmTjNSOFNjMDVZZUxaNEVsdkRmak51MXVLRTIxcjluaEMtR1F2aUdMYkdQZlF1TDFGZXhGU2gzZEFfSDVOT29wb21Vdw?oc=5",
+     "published": "2026-12-20T04:15:32+00:00",
+     "summary": "2027 TEEN TOP in JAPANTEEN TOP WE GONNA ROCK IT DROP IT TOP IT HEY DON'T STOP IT POP IT X 3開催決定！ Infoseek"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s6",
+   "label": "J.Y. Park Japan concert features TWICE's Dahyun as guest",
+   "artists": [
+    "J.Y. Park",
+    "TWICE"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "ナタリー"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "ナタリー"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-20T03:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "ナタリー",
+     "title": "J.Y. Park来日公演にTWICEダヒョンがゲスト出演",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QSnNVcXNPdkpFMmVjazNtZy1iN0xvQ21HSFdxZjhaTm5sX0xUZ0dvSTh0SGFVNHNmRDV3R3lUY1RmNTkweVd4VlpPS1c?oc=5",
+     "published": "2026-12-20T03:00:00+00:00",
+     "summary": "J.Y. Park来日公演にTWICEダヒョンがゲスト出演 ナタリー"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s49",
+   "label": "Bruno Mars 2027 Japan tour hotel availability across six domes",
+   "artists": [
+    "Bruno Mars"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "HotelBank"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "HotelBank"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-20T01:04:34+00:00",
+   "articles": [
+    {
+     "outlet": "HotelBank",
+     "title": "ブルーノ・マーズ来日2027のホテル、6ドーム5km圏は125室〜10.9万室 — 札幌1/10は稼働85.7%",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORTRvN2ZLOThnbVRZM29vUW5Vc2czNWNMblItUHpqV0VmclYzdjE3M09WZ3pKbHo3eVhqMnh0SlNoWVlyc1kzTkRVcS1NMUlaT1YxRHhEMUstZmt0TUh5eGlLY3FtTnJwTzRlZUlieFlnVjI2bGMxTE95cVJSYm1uNTZLNEU2QkRBN0RWamlDWmhXbXhsV2F1THYyTHVpM1BGSWprOUlNcDZ1SUdS?oc=5",
+     "published": "2026-12-20T01:04:34+00:00",
+     "summary": "ブルーノ・マーズ来日2027のホテル、6ドーム5km圏は125室〜10.9万室 — 札幌1/10は稼働85.7% HotelBank"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s11",
+   "label": "KISS OF LIFE announces Japan fancon March 2027",
+   "artists": [
+    "KISS OF LIFE"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Kstyle"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Kstyle"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-19T09:50:37+00:00",
+   "articles": [
+    {
+     "outlet": "Kstyle",
+     "title": "KISS OF LIFE、2027年3月に日本でファンコンサート開催決定！3都市での公演に期待高まる",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10UUZxZFpra2RlVDMtLTN3OTBoRG1zVG1kaVdOMEc1Y2g0WXdxbWpabW1OSTRvTUhNQnRjbFBrN0NiVFROVDNsWkhJcERTbGlmdHQ2TE41cnhxQVhu?oc=5",
+     "published": "2026-12-19T09:50:37+00:00",
+     "summary": "KISS OF LIFE、2027年3月に日本でファンコンサート開催決定！3都市での公演に期待高まる Kstyle"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s12",
+   "label": "EHJM announces Osaka Valentine live February 2027",
+   "artists": [
+    "EHJM"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "K-POP、韓国エンタメニュース、取材レポートならコレポ！"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "K-POP、韓国エンタメニュース、取材レポートならコレポ！"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-19T03:01:31+00:00",
+   "articles": [
+    {
+     "outlet": "K-POP、韓国エンタメニュース、取材レポートならコレポ！",
+     "title": "EHJM（E.HYUK × JUNGMO）2027年2月13日・14日 大阪公演『2027 EHJM VALENTINE LIVE IN OSAKA 〜Sweet & Bitter〜』開催決定 - K-POP、韓国エンタメニュース、取材レポートならコレポ！",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPTEJRVDhJcXBVT0dyaTlBRVNWRzRmZzRuTXVXOWFZQUFyUDBFT3dXQ1hjQzVJVHpHWnI2MjZURHJleDZqTGRURldVMA?oc=5",
+     "published": "2026-12-19T03:01:31+00:00",
+     "summary": "EHJM（E.HYUK × JUNGMO）2027年2月13日・14日 大阪公演『2027 EHJM VALENTINE LIVE IN OSAKA 〜Sweet & Bitter〜』開催決定 K-POP、韓国エンタメニュース、取材レポートならコレポ！"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s25",
+   "label": "DMX's father Joe Barker recalls memories with his late son",
+   "artists": [
+    "DMX"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop",
+    "Complex"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-20T01:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "DMX’s Dad Recalls The Warning He Gave Him Before A Night Out In Philly",
+     "link": "https://allhiphop.com/news/dmx-father-joe-barker-philly-club-nights/",
+     "published": "2026-12-20T01:30:00+00:00",
+     "summary": "DMX's father Joe Barker remembers Philly club nights, calls about his son and the quiet visits when they'd share a drink."
+    },
+    {
+     "outlet": "Complex",
+     "title": "DMX's Father Remebers His Late Son As Being a 'Good Kid'",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTEF2NGJrNVJvWml6MEdaMXg0a1dMaHBEY3NuVE50ZFlCb1IyZkFLYW00akczMnhXeEx4X3BnVHBrVWE0VTJHcGI0ODZFTU1EeEt3Zy1sT19aamNJdk53Q1oteTlxaUw2R3Bsa1dPQmJ5LWpubDFIR2RTaGxwZTRUcHhIYUdXZlc3TERFR3hiMjVPdkFhVkZGYU9CZmh4VTFQ?oc=5",
+     "published": "2026-12-19T23:02:04+00:00",
+     "summary": "DMX's Father Remebers His Late Son As Being a 'Good Kid' Complex"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s28",
+   "label": "2026 best music retrospective from Guardian critic Alexis Petridis",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "The Guardian"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-19T12:00:36+00:00",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "title": "Rawness, extremes and pop stars going for broke: 2026’s best music existed far from the sluggish, broken charts | Alexis Petridis",
+     "link": "https://www.theguardian.com/music/2026/dec/19/most-thrilling-music-2026",
+     "published": "2026-12-19T12:00:36+00:00",
+     "summary": "While pop’s 1% played it safe, a crop of fearless fledgling stars and tenacious bands unleashed purgative pleasures that resonated in an era when half-measures no longer cut it On the face of it, 2026 has seemed an oddly sluggish year for m"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s32",
+   "label": "The Stylistics Japan tour 2026 setlist archive",
+   "artists": [
+    "The Stylistics"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "もとりょこblog -"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "もとりょこblog -"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-19T11:29:46+00:00",
+   "articles": [
+    {
+     "outlet": "もとりょこblog -",
+     "title": "【スタイリスティックス セトリ】 Billboard Live presents The Stylistics Japan Tour 2026 セットリストまとめ - もとりょこblog -",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ET2hOMjFOMkZWZG94OUdWa0xjSTBCbW5raFR4TEY1a0ZxSmMtSWdDN3pEWlBwT3p1a0dRamdsYmh0V3c3clFobjFn?oc=5",
+     "published": "2026-12-19T11:29:46+00:00",
+     "summary": "【スタイリスティックス セトリ】 Billboard Live presents The Stylistics Japan Tour 2026 セットリストまとめ もとりょこblog -"
+    },
+    {
+     "outlet": "もとりょこblog -",
+     "title": "スタイリスティックス 来日公演2025（ビルボードライブ） セットリストまとめ - もとりょこblog -",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPa3Nmdlk3X3FvbXV3VDJIMFZvLXNheHdzYVVSY09TNTdja0l1aGhCT0FjTW9oZXF3U0xDdGlZSmp6V2stYzdpalJ3?oc=5",
+     "published": "2026-12-19T11:29:38+00:00",
+     "summary": "スタイリスティックス 来日公演2025（ビルボードライブ） セットリストまとめ もとりょこblog -"
+    },
+    {
+     "outlet": "もとりょこblog -",
+     "title": "スタイリスティックス 来日公演2023（ビルボードライブ） セットリストまとめ - もとりょこblog -",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CWDI4MU5lLUlheWRDQTh0dzFLZHp1N3JQdHV3aDZ6MURReF8wYmN1YnhDbmxQbndPU1hTRk51Um9RSzEzb1VpbTZn?oc=5",
+     "published": "2026-12-19T11:29:31+00:00",
+     "summary": "スタイリスティックス 来日公演2023（ビルボードライブ） セットリストまとめ もとりょこblog -"
+    },
+    {
+     "outlet": "もとりょこblog -",
+     "title": "スタイリスティックス 来日公演2022（ビルボードライブ） セットリストまとめ - もとりょこblog -",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0zaEhSU3NZdXdNTHI5QXlRXzMxSTZXQTJrMTNlaEdhTGJhdkxFZGp4c0U3VjJLS3RkNEo2UFVlTGNNZDVHOHVkMHFn?oc=5",
+     "published": "2026-12-19T11:29:23+00:00",
+     "summary": "スタイリスティックス 来日公演2022（ビルボードライブ） セットリストまとめ もとりょこblog -"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s26",
+   "label": "Beatles Japanese visit history explored through found happi coat",
+   "artists": [
+    "The Beatles"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "山陽新聞"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-19T16:06:42+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "ザ・ビートルズ着用の法被を捜索→来日の舞台裏ひもとく 高嶋ちさ子の父・髙嶋弘之もエピソード語る 今夜『有吉のアレって今誰が持っているんですか？』",
+     "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPRjNzajBTMU9NSzhycGhMNzU1UGg1bUZfazNDdG1obXpsZ3Z6aVFmUkZkZGtiZFNaSkFiampxSjVJYnV5bVFmT0FESjRzRTBDTkJmMkJZUVNVLTlOMTZsbTVXdzJOazBYczBlV1RnYlZUNmRYRXJ2VG1yelRoVTA1NGFvWjhNaklHbGNnUEI1WkZrazVJZm5UREdYdWxITlc4OTRHcGEyYXlXZjlYSHNqNW8yUHJYZjdOWjZIRW5ndWhtMGtHMFBzaE5ILVJIUzlpeDdlY0Nfb2lZeG8yR0toVV9nUkJxUnRWZjRtcklwQ0xIWDFkNVFUc2FqTmU2dzZMV0pQb3JFall2NkxLMENvV3pqN1lmaVMzQ3VFZzVHVjN1TERwQUxxcG5mbEF0YzVNU3BzZFlvc1JmS1VNNWN3WW93eEtyNHlaNVN6ODBfV290cW1xNHllMW16eThvTHpLZUxGSUpWZGtpb2xxY2szbkZsdTFTRkNyMTZBUFZrX25kOEhnLTBxbjhUVlNaNTRvckFXckZ5eHE0UEpzRXZMSktfNUNyM2N5QUFEazNzc2dSSXpvUUMwWmNhTQ?oc=5",
+     "published": "2026-12-19T16:06:42+00:00",
+     "summary": "ザ・ビートルズ着用の法被を捜索→来日の舞台裏ひもとく 高嶋ちさ子の父・髙嶋弘之もエピソード語る 今夜『有吉のアレって今誰が持っているんですか？』 山陽新聞"
+    },
+    {
+     "outlet": "山陽新聞",
+     "title": "2児の父・有吉弘行、“わが子にメロメロになる瞬間”を明かす「もうあれかわいくて」「ビートルズ初来日みたいな」",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VN1BKYWZ2SjhfcVlXc0FfVUdzUDNDSXhNc0xsdGRLMmhtVWcwdHJVMGFJY0FYSDdwMjRTQXR1VWFTeE5aMmxSdFR1YWhuaWNENVV0U2YwQjdNSXFqTF93Y2s2NzNJSTg?oc=5",
+     "published": "2026-12-19T03:52:27+00:00",
+     "summary": "2児の父・有吉弘行、“わが子にメロメロになる瞬間”を明かす「もうあれかわいくて」「ビートルズ初来日みたいな」 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s29",
+   "label": "James Blake 2011-2012 first album tour and Japan debut setlist archive",
+   "artists": [
+    "James Blake"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "もとりょこblog -"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "もとりょこblog -"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-19T11:58:17+00:00",
+   "articles": [
+    {
+     "outlet": "もとりょこblog -",
+     "title": "James Blake 2011〜2012 1stアルバム期ツアー・初来日公演 セットリストまとめ - もとりょこblog -",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10eUd5U1JvS0VCTDVSakFDaU4wSTdxTVBaTFlDNkE3alpGLTRtUmJIMmxtcTkzYTRIYkJOa3dhazhRR0ZmWkE5bllB?oc=5",
+     "published": "2026-12-19T11:58:17+00:00",
+     "summary": "James Blake 2011〜2012 1stアルバム期ツアー・初来日公演 セットリストまとめ もとりょこblog -"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s30",
+   "label": "James Blake 'The Colour in Anything' tour 2016-2017 setlist archive",
+   "artists": [
+    "James Blake"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "もとりょこblog -"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "もとりょこblog -"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-19T11:58:17+00:00",
+   "articles": [
+    {
+     "outlet": "もとりょこblog -",
+     "title": "James Blake The Colour in Anything Tour セットリストまとめ【2016〜2017】 - もとりょこblog -",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ibjQ2TEtJcUVacFRkcmFPVFA2NURhMzFuR1VjbDNHeU9FbGdiZlNlTHpRTFYyQjFhUGlfMTV5YnlSTXR4SDVEUlBR?oc=5",
+     "published": "2026-12-19T11:58:17+00:00",
+     "summary": "James Blake The Colour in Anything Tour セットリストまとめ【2016〜2017】 もとりょこblog -"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s31",
+   "label": "Cat Power 'Sun' tour 2012-2013 setlist archive",
+   "artists": [
+    "Cat Power"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "もとりょこblog -"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "もとりょこblog -"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-19T11:37:08+00:00",
+   "articles": [
+    {
+     "outlet": "もとりょこblog -",
+     "title": "Cat Power「Sun」Tour 2012-2013 セットリストまとめ - もとりょこblog -",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FNHV1OXh1RHhGN2J4bTV6TlNmQ3RvSTZiWHJIbUcyTkFlSmJ2NE11VHhaNkxDd3RNRzJpWEZHYzhXaWF5U3p2OG13?oc=5",
+     "published": "2026-12-19T11:37:08+00:00",
+     "summary": "Cat Power「Sun」Tour 2012-2013 セットリストまとめ もとりょこblog -"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s25",
+   "label": "DMX's father Joe Barker recalls memories with his late son",
+   "artists": [
+    "DMX"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop",
+    "Complex"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-20T01:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "DMX’s Dad Recalls The Warning He Gave Him Before A Night Out In Philly",
+     "link": "https://allhiphop.com/news/dmx-father-joe-barker-philly-club-nights/",
+     "published": "2026-12-20T01:30:00+00:00",
+     "summary": "DMX's father Joe Barker remembers Philly club nights, calls about his son and the quiet visits when they'd share a drink."
+    },
+    {
+     "outlet": "Complex",
+     "title": "DMX's Father Remebers His Late Son As Being a 'Good Kid'",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTEF2NGJrNVJvWml6MEdaMXg0a1dMaHBEY3NuVE50ZFlCb1IyZkFLYW00akczMnhXeEx4X3BnVHBrVWE0VTJHcGI0ODZFTU1EeEt3Zy1sT19aamNJdk53Q1oteTlxaUw2R3Bsa1dPQmJ5LWpubDFIR2RTaGxwZTRUcHhIYUdXZlc3TERFR3hiMjVPdkFhVkZGYU9CZmh4VTFQ?oc=5",
+     "published": "2026-12-19T23:02:04+00:00",
+     "summary": "DMX's Father Remebers His Late Son As Being a 'Good Kid' Complex"
+    }
+   ],
+   "shortlisted": false
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 0
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 0
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 28
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ayouredm.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 5,
+   "kept": 0
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 15
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 5
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 2
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 1
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 4
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 30,
+   "kept": 0
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 3
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 0
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 19
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 0
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 9
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 15
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 0
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 39,
+   "kept": 8
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 25,
+   "kept": 3
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 30,
+   "kept": 1
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 24
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 1
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.creativeman.co.jp/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 9,
+   "kept": 3
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 24,
+   "kept": 9
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 0
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 43,
+   "kept": 12
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 55,
+   "kept": 11
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 7,
+   "kept": 0
+  }
+ ],
+ "cost": {
+  "usd": 0.2361,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 14342,
+    "output_tokens": 5971
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 17097,
+    "output_tokens": 6176
+   }
+  ]
+ }
+}
