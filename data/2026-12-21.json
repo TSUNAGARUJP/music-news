@@ -1,0 +1,2139 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T09:19:58.256731+00:00",
+ "article_count": 242,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "今日は、Frankie Valliの訃報やRihannaの証言記録の公開など、一般メディアも報じる重い話題が中心です。あわせて、The Chainsmokersのドローン事故やUMGの広告訴訟など、ライブの安全管理と楽曲の使用ルールを考えられる話題も並びました。",
+  "top": [
+   {
+    "id": "s0",
+    "title_ja": "Frankie Valli、92歳で死去 The Four Seasonsのフロントマン",
+    "genre": "POP",
+    "summary_ja": "The Four Seasonsのリーダーで「Can't Take My Eyes Off You」を歌ったFrankie Valliが、92歳で亡くなったと報じられている。各メディアに追悼の声が寄せられ、「彼のような声はほかになかった」という言葉も伝えられている。",
+    "why_ja": "BBC・CNN・The Guardianなどの一般メディアを含む10媒体が報じた。日本でもBillboard JAPANとNME Japanが伝えている。",
+    "debate_ja": "60年前の曲が今も愛される理由は何だと思う？",
+    "line_point": "The Four SeasonsのFrankie Valliが92歳で死去。「Can't Take My Eyes Off You」の歌声に追悼が続く",
+    "reels": [
+     {
+      "hook": "この曲、なぜ今も歌い継がれる？",
+      "angle": "訃報を丁寧に伝える→1983年の「ノスタルジアは永遠」という発言を紹介→名曲が世代を超える理由を考察→思い出の1曲をコメントで募る"
+     },
+     {
+      "hook": "92年の生涯と、あの名曲の歌声",
+      "angle": "The Four Seasonsのフロントマンとしての歩みと代表曲を振り返る。BBCやCNNなどの一般メディアも報じたことから、その影響の大きさを伝える"
+     }
+    ]
+   },
+   {
+    "id": "s40",
+    "title_ja": "Rihanna、自宅銃撃で「弾痕は数インチ先だった」と証言",
+    "genre": "POP",
+    "summary_ja": "Rihannaが6月にロサンゼルスの大陪審で行った証言の記録が、このほど公開された。自宅への銃撃でできた弾痕は自分から数インチの位置にあったと証言し、心の平穏を「奪われた」と語ったと報じられている。",
+    "why_ja": "一般メディアのCNNが報じ、HotNewHipHopも伝えている。音楽ファン以外にも届く重大な事件の続報。",
+    "debate_ja": "有名人の安全とプライバシー、社会はどう守るべき？",
+    "line_point": "Rihannaの大陪審での証言記録が公開。自宅銃撃の弾痕は数インチ先、平穏を奪われたと語る",
+    "reels": [
+     {
+      "hook": "スターの日常、ここまで危険なの？",
+      "angle": "公開された証言の内容を事実ベースで整理→有名人の安全と私生活をどう守るかという論点→慎重に自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "大陪審の証言って、そもそも何？",
+      "angle": "大陪審という仕組みと、証言記録が公開されることの意味を解説する。そのうえで、報じられている事件の経緯を、推測を交えずに整理する"
+     }
+    ]
+   },
+   {
+    "id": "s41",
+    "title_ja": "The ChainsmokersのDrew、フェス中にドローンが頭に直撃",
+    "genre": "Dance",
+    "summary_ja": "インドのIndian Sneaker Festivalで、無許可のドローンがステージに入り込み、Drew Taggartの頭に当たったと報じられている。本人はその場で驚きの声を上げた。主催者は謝罪し、調査を始めた。",
+    "why_ja": "NMEとConsequenceの2媒体が報じた。演奏エリアに無許可のドローンが入ったことで、ライブの安全管理が問われている。",
+    "debate_ja": "ライブ会場でのドローン撮影、全面禁止にすべき？",
+    "line_point": "The ChainsmokersのDrew Taggart、インドのフェスで無許可ドローンが頭に直撃。主催者が謝罪し調査",
+    "reels": [
+     {
+      "hook": "ライブ中にドローン直撃、ありえる？",
+      "angle": "事故の経緯→撮影技術の広がりとステージの安全という論点→自分の見解→ドローン規制に賛成か反対かをコメントで募る"
+     },
+     {
+      "hook": "主催者の謝罪、何が問題だった？",
+      "angle": "無許可のドローンが演奏エリアに入った点と、謝罪・調査開始という主催者の対応を整理する。観客側のマナーも含めて、ライブの安全を考える"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title_ja": "Olivia Rodrigo、最新作のために約250曲を書いていた",
+    "genre": "POP",
+    "summary_ja": "Olivia Rodrigoが、最新アルバムのために約250曲を書き、その多くは世に出ることがないと明かした。アルバムの制作中は、毎日1曲書くようにしていると語っている。",
+    "why_ja": "NMEが報じ、関連するYouTube動画は約27.5万回再生されている。同作はBillboard 200で通算6週目の1位となり、2026年で最も長く1位を守ったアルバムになった。",
+    "debate_ja": "ボツになった曲、公開してほしい派？しない派？",
+    "line_point": "Olivia Rodrigo、最新作のために約250曲を制作。毎日1曲書くスタイルで、多くは未発表のまま",
+    "reels": [
+     {
+      "hook": "250曲書いて、ほとんどボツ？",
+      "angle": "約250曲、毎日1曲という事実→未発表曲は出すべきかという論点→自分の見解→公開してほしいかをコメントで募る"
+     },
+     {
+      "hook": "毎日1曲、ヒットの作り方",
+      "angle": "毎日書き続ける制作スタイルと、Billboard 200で通算6週1位という結果を並べて、曲を書く量と作品の質の関係を数字で読み解く"
+     }
+    ]
+   },
+   {
+    "id": "s44",
+    "title_ja": "UMG、Nicki MinajらのヒットをSNS広告に使われRyzeを提訴",
+    "genre": "Hip-Hop",
+    "summary_ja": "Universal Musicが、コーヒーブランドRyzeのSNS広告にNicki MinajやSnoop Doggのヒット曲が使われたとして提訴したと報じられている。広告の取り下げと、対象作品1曲あたり最大15万ドルの支払いを求めている。",
+    "why_ja": "AllHipHopが報じた。1曲あたり最大15万ドルという請求額で、SNS広告での楽曲使用という身近なルールが問われている。",
+    "debate_ja": "SNS広告でヒット曲を使う、どこからアウト？",
+    "line_point": "UMGがコーヒーブランドRyzeを提訴。SNS広告にNicki MinajやSnoop Doggの曲、1曲最大15万ドル請求",
+    "reels": [
+     {
+      "hook": "流行りの曲を広告に使うの、実は危ない？",
+      "angle": "提訴の事実→企業の広告と個人の投稿は何が違うかという論点→自分の見解→どこまでOKだと思うかをコメントで募る"
+     },
+     {
+      "hook": "1曲15万ドル、この数字の意味",
+      "angle": "1曲あたり最大15万ドルという請求額を軸に、対象曲が増えれば金額がどう膨らむかを読み解き、楽曲ライセンスの重さを解説する"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [],
+   "POP": [
+    {
+     "id": "s1",
+     "title_ja": "Olivia Rodrigo、Billboard 200で6週目の1位に返り咲き",
+     "note": "2026年で最も長く1位を守ったアルバムになった。"
+    },
+    {
+     "id": "s7",
+     "title_ja": "Charli XCX、SNLで「Wall of Sound」などを披露",
+     "note": "Dev Hynesのチェロを迎えた、ゴシックなクリスマス演出が話題になった。"
+    }
+   ],
+   "Hip-Hop": [
+    {
+     "id": "s35",
+     "title_ja": "Migos、QuavoとOffsetのフェス出演で再集結へ",
+     "note": "少なくとも2つのフェス出演で、Migosとしての姿を見せると報じられている。"
+    },
+    {
+     "id": "s42",
+     "title_ja": "Wu-Tang Clan幻の1枚の訴訟、Shkreli側弁護士が離脱希望",
+     "note": "報酬の未払いを理由に弁護士が離脱を望み、Shkreliは新たな代理人を探していると報道。"
+    }
+   ],
+   "Other": [
+    {
+     "id": "s17",
+     "title_ja": "「The Christmas Song」は猛暑の夏に生まれた",
+     "note": "Nat King Coleの冬の名曲が、1945年の猛暑の夏に作られたという意外な誕生秘話。"
+    },
+    {
+     "id": "s2",
+     "title_ja": "Queen『A Day at the Races』50周年、今も熱狂を生む理由",
+     "note": "名盤の50周年に、Queenが今も愛される理由を人力と自由さから読み解く。"
+    },
+    {
+     "id": "s14",
+     "title_ja": "Paul McCartney、ドキュメンタリーでBeatles後を語る",
+     "note": "グラミー賞ノミネート作『Man on the Run』で明かされる、Beatles解散後の素顔。"
+    }
+   ]
+  },
+  "japan_tours": [
+   {
+    "id": "s6",
+    "title_ja": "Hiatus Kaiyote、3月に豊洲PITで一夜限りの単独公演",
+    "note": "ボーカルNai Palmの9年ぶりのソロ公演も、ブルーノート東京で開催決定。"
+   },
+   {
+    "id": "s34",
+    "title_ja": "Olivia Dean、横浜公演の注釈付きSS指定席を追加販売",
+    "note": "主催はCREATIVEMAN PRODUCTIONS。"
+   },
+   {
+    "id": "s29",
+    "title_ja": "Bon Jovi、来日記念でオリジナル・アルバム16作を再発売",
+    "note": "来日記念リリースの第1弾として、1月27日に再発売。"
+   },
+   {
+    "id": "s33",
+    "title_ja": "Kim Pil、2月に初の日本公演決定",
+    "note": "「梨泰院クラス」など、韓国ドラマのOSTを歌うシンガー。"
+   },
+   {
+    "id": "s31",
+    "title_ja": "Vader、2027年3月に再来日公演決定",
+    "note": ""
+   },
+   {
+    "id": "s30",
+    "title_ja": "Rata Blanca、KEEP IT TRUE JAPAN出演で初来日決定",
+    "note": "アルゼンチンのバンド。"
+   },
+   {
+    "id": "s27",
+    "title_ja": "State Champs、2027年3月に2年ぶりの来日ツアー",
+    "note": ""
+   },
+   {
+    "id": "s24",
+    "title_ja": "Oh Changsok、2027年1月に大阪で日本初のソロファンミ",
+    "note": "2027年1月30日、大阪で開催。"
+   },
+   {
+    "id": "s32",
+    "title_ja": "SIMILE LAND、初来日公演を開催",
+    "note": "韓国発の5人組バンド。初来日公演の様子とメンバーの思いが報じられた。"
+   }
+  ],
+  "tour_candidates": 15
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s0",
+   "label": "Frankie Valli dies aged 92",
+   "artists": [
+    "Frankie Valli"
+   ],
+   "genre": "POP",
+   "kind": "death",
+   "talk": 1,
+   "outlets": [
+    "BBC",
+    "Billboard",
+    "Billboard JAPAN",
+    "CNN",
+    "Consequence",
+    "NME",
+    "NME Japan",
+    "Rolling Stone",
+    "The Guardian",
+    "Variety"
+   ],
+   "n_outlets": 10,
+   "jp_outlets": [
+    "Billboard JAPAN",
+    "NME Japan"
+   ],
+   "mainstream_outlets": [
+    "BBC",
+    "CNN",
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 8,
+   "score": 12,
+   "latest": "2026-12-21T18:10:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "フランキー・ヴァリが92歳で死去、ザ・フォー・シーズンズのリーダーで「Can’t Take My Eyes Off You」のシンガー",
+     "link": "https://www.billboard-japan.com/d_news/detail/168664",
+     "published": "2026-12-21T18:10:00+09:00",
+     "summary": "「あの頃に良かったものは、いつまでも良いものです。ノスタルジアは永遠なんです」と、1983年のインタビューでフランキ…"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "フランキー・ヴァリが逝去。享年92歳",
+     "link": "https://nme-jp.com/news/175494/",
+     "published": "2026-12-21T09:00:52+00:00",
+     "summary": "フランキー・ヴァリが亡くなった。享年92歳だった。"
+    },
+    {
+     "outlet": "NME",
+     "title": "Tributes paid as Four Seasons frontman Frankie Valli dies aged 92: “There was no other voice like his”",
+     "link": "https://www.nme.com/news/music/tributes-four-seasons-frankie-valli-dies-aged-92-no-other-voice-like-his-3979459",
+     "published": "2026-12-21T07:24:14+00:00",
+     "summary": "The legendary singer, whose life inspired the hit musical 'Jersey Boys', is remembered for classics including 'Can't Take My Eyes Off You', 'December '63 (Oh What A Night)' and 'Beggin' The post Tributes paid as Four Seasons frontman Franki"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Four Seasons singer Frankie Valli has died aged 92",
+     "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T05:35:00+00:00",
+     "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Frankie Valli: a life in pictures",
+     "link": "https://www.theguardian.com/music/gallery/2026/dec/21/frankie-valli-a-life-in-pictures",
+     "published": "2026-12-21T05:05:53+00:00",
+     "summary": "The powerful singer, famous for fronting vocal group the Four Seasons, has died aged 92 Frankie Valli, frontman with vocal group the Four Seasons, dies aged 92 Continue reading..."
+    },
+    {
+     "outlet": "CNN",
+     "title": "Frankie Valli, The Four Seasons frontman and ‘Jersey Boys’ inspiration, dies at 92",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMllZSlBqenFPSU56NTM4eU1sX0lBOXluaGZ6RHBiUFFnVEVLWWZndDFkRnpMTEVBWlZGV1pEUGlDemtnZ0VveWVwXzhnREVIazY0bTQtME9fd2RJb0x0ZmZNY1RSVTNVTWlJNVlfMWpjaXYzMTJFbFhTTjZkbEZUOUQ4bUFhVWlB?oc=5",
+     "published": "2026-12-21T05:01:39+00:00",
+     "summary": "Frankie Valli, The Four Seasons frontman and ‘Jersey Boys’ inspiration, dies at 92 CNN"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Frankie Valli, The Four Seasons frontman, dies at 92",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNjd2M1BrTUVzM3RhWWtKcHd5QTZTNDkzdGR0QU4zR3d6RDdvOGswOWxHSzJRTkVwOU5hU3Q5SW43WFBFdkpfeTN2bkFpNGNJR05rLV9WUk1RWEY3MjdNZ1ZJN2Z0MlpzZ3VJRWR0aWpkamdGc1lVQmtxZ0l0TGNYLWROd3BaQ2Fo?oc=5",
+     "published": "2026-12-21T05:01:39+00:00",
+     "summary": "Frankie Valli, The Four Seasons frontman, dies at 92 CNN"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Frankie Valli, Four Seasons Leader and ‘Can’t Take My Eyes Off You’ Singer, Dies at 92",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMjFwclVIRlM2WkdUd3Q0clpXNC1jUkZZOWE4MlRic0p3TDFHU1dtOFlqRTZXTWRvOEllM0xneWJKSG96RjBfaXFCNlVRYmFPQ0RXZUNUZTVSVEI0SUJEemduR2t3LWFmRDFQaHhMZUw5b2lwb1RkdEFpdFl2aGZuLXdGVVlDaWZBUFV1VjJHOTc?oc=5",
+     "published": "2026-12-21T04:51:16+00:00",
+     "summary": "Frankie Valli, Four Seasons Leader and ‘Can’t Take My Eyes Off You’ Singer, Dies at 92 Billboard"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
+     "link": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T04:50:40+00:00",
+     "summary": "Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You."
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Doo-wop, psychedelia, disco … Frankie Valli had a sound for every season of American pop | Alexis Petridis",
+     "link": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-four-seasons-tribute",
+     "published": "2026-12-21T04:46:04+00:00",
+     "summary": "Blessed with an otherworldly falsetto, the Four Seasons frontman predated rock’n’roll – but kept pace with pop’s changing fashions better than anyone of his era Frankie Valli, frontman with vocal group the Four Seasons, dies aged 92 Frankie"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "n92QS03wOoo",
+    "title": "Frankie Valli, 92, Moved to Intensive Care — Sending Love to a Legend",
+    "channel": "Jams 'N' Cocktails",
+    "published": "2026-12-16T20:14:36Z",
+    "hours_since": 109,
+    "views": 69571,
+    "url": "https://www.youtube.com/watch?v=n92QS03wOoo",
+    "views_per_hour": 638
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s40",
+   "label": "Rihanna testifies bullet holes from home shooting were inches away",
+   "artists": [
+    "Rihanna"
+   ],
+   "genre": "POP",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "CNN",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "CNN"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-12-20T14:20:16+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Rihanna Testified That Bullet Holes From Home Shooting Were Inches Away From Her",
+     "link": "https://www.hotnewhiphop.com/1018668-rihanna-testified-bullet-holes-home-shooting-inches-away",
+     "published": "2026-12-20T14:20:16+00:00",
+     "summary": "Court documents from Rihanna's June testimony in front of a Los Angeles grand jury were recently made available to the public. The post Rihanna Testified That Bullet Holes From Home Shooting Were Inches Away From Her appeared first on HotNe"
+    },
+    {
+     "outlet": "CNN",
+     "title": "In newly unsealed testimony, Rihanna says she’s been ‘robbed’ of her peace after shooting",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aSW8tUnhYb2s5aDR4TTlseWRVbzY3LUdaVml0TVB6NEx2YjdKUjRPOGlhSWFGYm50X1BvNW42U1hOQkNDM3BBMDF2eGRQWkFyMHRyNnFub3d3NEdlcTZMeXMteEkwS3c4ejlxb3cwODNqTS1mV0UzdVZHWQ?oc=5",
+     "published": "2026-12-20T10:00:20+00:00",
+     "summary": "In newly unsealed testimony, Rihanna says she’s been ‘robbed’ of her peace after shooting CNN"
+    }
+   ],
+   "chart": [
+    {
+     "id": "RPdxVpaHjHA",
+     "title": "Rihanna - Stay (Gravagerz REMIX)",
+     "channel": "Gravagerz",
+     "published": "2026-12-01T16:18:31Z",
+     "hours_since": 473,
+     "views": 2105898,
+     "url": "https://www.youtube.com/watch?v=RPdxVpaHjHA",
+     "region": "GB",
+     "rank": 17
+    }
+   ],
+   "video": {
+    "id": "RPdxVpaHjHA",
+    "title": "Rihanna - Stay (Gravagerz REMIX)",
+    "channel": "Gravagerz",
+    "published": "2026-12-01T16:18:31Z",
+    "hours_since": 473,
+    "views": 2105898,
+    "url": "https://www.youtube.com/watch?v=RPdxVpaHjHA",
+    "region": "GB",
+    "rank": 17
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s41",
+   "label": "The Chainsmokers Drew Taggart hit in head by drone at festival",
+   "artists": [
+    "The Chainsmokers"
+   ],
+   "genre": "Dance",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "Consequence",
+    "NME"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-21T08:01:11+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Festival apologises after The Chainsmokers’ Drew Taggart hit in the head by drone",
+     "link": "https://www.nme.com/news/music/festival-apologises-chainsmokers-drew-taggart-hit-in-head-by-drone-3979463",
+     "published": "2026-12-21T08:01:11+00:00",
+     "summary": "An investigation has been launched after an unauthorised drone entered the performance space at the Indian Sneaker Festival The post Festival apologises after The Chainsmokers’ Drew Taggart hit in the head by drone appeared first on NME ."
+    },
+    {
+     "outlet": "Consequence",
+     "title": "The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival",
+     "link": "https://consequence.net/2026/12/the-chainsmokers-guy-hit-by-drone/",
+     "published": "2026-12-20T16:12:01+00:00",
+     "summary": "\"You guys just flew a drone into my head!\" The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival Alex Young"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s44",
+   "label": "Universal Music sues Ryze over Nicki Minaj and Snoop Dogg ads",
+   "artists": [
+    "Nicki Minaj",
+    "Snoop Dogg"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-21T04:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Universal Music Sues Ryze Over Nicki Minaj And Snoop Dogg Songs In Coffee Ads",
+     "link": "https://allhiphop.com/news/universal-music-ryze-nicki-minaj-snoop-dogg-copyright-lawsuit/",
+     "published": "2026-12-21T04:30:00+00:00",
+     "summary": "Universal Music wants Ryze to pull social media ads set to hit songs and seeks up to $150,000 for each eligible work."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s43",
+   "label": "Rae Sremmurd DJ Jay Sremm hospitalized after shooting",
+   "artists": [
+    "Rae Sremmurd"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "health",
+   "talk": 2,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T17:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Rae Sremmurd’s DJ Jay Sremm Hospitalized After Waffle House Shooting",
+     "link": "https://www.hotnewhiphop.com/1018682-rae-sremmurd-dj-jay-sremm-hospitalized-waffle-house-shooting",
+     "published": "2026-12-20T17:00:00+00:00",
+     "summary": "Jay Sremm, the DJ for Rae Sremmurd, was reportedly injured after catching a stray bullet that wasn't meant for him. The post Rae Sremmurd’s DJ Jay Sremm Hospitalized After Waffle House Shooting appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s42",
+   "label": "Wu-Tang Clan 'Once Upon A Time In Shaolin' lawsuit continues",
+   "artists": [
+    "Wu-Tang Clan"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T09:43:18+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Martin Shkreli’s lawyers reportedly want out of Wu-Tang Clan ‘Once Upon A Time In Shaolin’ lawsuit due to unpaid bills",
+     "link": "https://www.nme.com/news/music/martin-shkreli-lawyers-want-out-wu-tang-shaolin-lawsuit-unpaid-bills-3979406",
+     "published": "2026-12-20T09:43:18+00:00",
+     "summary": "The former pharmaceutical executive is said to be seeking new legal representation in the dispute over the one-of-a-kind album The post Martin Shkreli’s lawyers reportedly want out of Wu-Tang Clan ‘Once Upon A Time In Shaolin’ lawsuit due t"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s7",
+   "label": "Charli XCX performs 'Camera' and 'Wall of Sound' on SNL",
+   "artists": [
+    "Charli XCX"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Consequence",
+    "NME",
+    "NME Japan",
+    "Pitchfork"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 4,
+   "latest": "2026-12-21T04:00:49+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "チャーリーXCX、『サタデー・ナイト・ライヴ』で披露したパフォーマンス映像が公開",
+     "link": "https://nme-jp.com/news/175477/",
+     "published": "2026-12-21T04:00:49+00:00",
+     "summary": "チャーリーXCXはアメリカのテレビ番組『サタデー・ナイト・ライヴ』で披露したパフォーマンス映像が公開されている。"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Watch Charli XCX Play the Last SNL of the Year",
+     "link": "https://pitchfork.com/story/watch-charli-xcx-play-the-last-snl-of-the-year/",
+     "published": "2026-12-20T14:40:54+00:00",
+     "summary": "With Dev Hynes on cello"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Charli xcx Gives Saturday Night Live a Gothic Christmas",
+     "link": "https://consequence.net/2026/12/charli-xcx-performs-on-saturday-night-live-watch/",
+     "published": "2026-12-20T14:21:18+00:00",
+     "summary": "The UK pop star staged performances of \"Camera\" and a medley of \"Wall of Sound\" and \"House.\" Charli xcx Gives Saturday Night Live a Gothic Christmas Paolo Ragusa"
+    },
+    {
+     "outlet": "NME",
+     "title": "Watch Charli XCX perform ‘Camera’, ‘Wall Of Sound’ and ‘House’ on ‘Saturday Night Live’",
+     "link": "https://www.nme.com/news/music/watch-charli-xcx-camera-wall-of-sound-house-saturday-night-live-3979410",
+     "published": "2026-12-20T10:38:33+00:00",
+     "summary": "The singer showcased both of her 2026 Number One albums on the Timothée Chalamet-hosted episode The post Watch Charli XCX perform ‘Camera’, ‘Wall Of Sound’ and ‘House’ on ‘Saturday Night Live’ appeared first on NME ."
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "8hRJ4niq4lQ",
+    "title": "Charli xcx: Wall of Sound/House Medley (Live) - SNL",
+    "channel": "Saturday Night Live",
+    "published": "2026-12-20T06:51:51Z",
+    "hours_since": 26,
+    "views": 444168,
+    "url": "https://www.youtube.com/watch?v=8hRJ4niq4lQ",
+    "views_per_hour": 17083
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s1",
+   "label": "Billboard 200 chart: Olivia Rodrigo returns to number one",
+   "artists": [
+    "Olivia Rodrigo"
+   ],
+   "genre": "POP",
+   "kind": "chart",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "Billboard JAPAN",
+    "Variety"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "Billboard JAPAN"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-12-21T10:30:00+09:00",
+   "articles": [
+    {
+     "outlet": "Billboard JAPAN",
+     "title": "【米ビルボード・アルバム・チャート】オリヴィア・ロドリゴ返り咲き首位、故ビング・クロスビーは自己最高位",
+     "link": "https://www.billboard-japan.com/d_news/detail/168637",
+     "published": "2026-12-21T10:30:00+09:00",
+     "summary": "今週（2026年12月26日付）の米ビルボード・アルバム・チャート“Billboard 200”は、オリヴィア・ロド…"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Olivia Rodrigo’s ‘You Seem Pretty Sad for a Girl So in Love’ Becomes Longest-Running No. 1 Album of 2026",
+     "link": "https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/",
+     "published": "2026-12-20T20:36:33+00:00",
+     "summary": "Olivia Rodrigo returns to No. 1 on the Billboard 200 as “You Seem Pretty Sad for a Girl So in Love” spends a sixth week atop the chart. The pop singer’s third album, which was released in June, rises from No. 3 to the chart summit with 80,0"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’",
+     "link": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-6th-wk-no1-billboard200-you-seem-pretty-sad-1236410914/",
+     "published": "2026-12-20T20:00:08+00:00",
+     "summary": "The set surpasses SOUR ’s five-week run in 2021."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s3",
+   "label": "Olivia Rodrigo wrote 250 songs for latest album",
+   "artists": [
+    "Olivia Rodrigo"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-21T08:52:48+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Olivia Rodrigo wrote around 250 songs for latest album that “will never see the light of day”",
+     "link": "https://www.nme.com/news/music/olivia-rodrigo-wrote-250-songs-latest-album-will-never-see-light-of-day-3979467",
+     "published": "2026-12-21T08:52:48+00:00",
+     "summary": "The singer revealed that she tries to write a song every day when working on a new album The post Olivia Rodrigo wrote around 250 songs for latest album that “will never see the light of day” appeared first on NME ."
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "jg3HAd-ETUw",
+    "title": "Olivia Rodrigo has 250 unreleased songs 😭💔 #oliviarodrigo #livies #yspsfagsil #60minutes",
+    "channel": "Curiously",
+    "published": "2026-12-17T10:58:58Z",
+    "hours_since": 94,
+    "views": 275466,
+    "url": "https://www.youtube.com/watch?v=jg3HAd-ETUw",
+    "views_per_hour": 2930
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s35",
+   "label": "Migos reunite at Quavo and Offset festival performances",
+   "artists": [
+    "Migos"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "announcement",
+   "talk": 1,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T23:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Migos Will Reunite Via Quavo & Offset’s Upcoming Festival Performances",
+     "link": "https://www.hotnewhiphop.com/1018690-migos-reunite-quavo-offset-festival-performances",
+     "published": "2026-12-20T23:00:00+00:00",
+     "summary": "We heard a lot of Migos teases from Quavo and Offset this year, and we now know of at least two instances in which they will manifest them. The post Migos Will Reunite Via Quavo & Offset’s Upcoming Festival Performances appeared first on Ho"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s37",
+   "label": "Kendrick Lamar drops South Park film project",
+   "artists": [
+    "Kendrick Lamar"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "business",
+   "talk": 1,
+   "outlets": [
+    "Pitchfork"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T17:42:16+00:00",
+   "articles": [
+    {
+     "outlet": "Pitchfork",
+     "title": "Kendrick Lamar’s Movie with the South Park Guys Is No More",
+     "link": "https://pitchfork.com/story/kendrick-lamars-movie-with-the-south-park-guys-is-no-more/",
+     "published": "2026-12-20T17:42:16+00:00",
+     "summary": "Lamar and Dave Free’s company pgLang has dropped out of an untitled film with Matt Stone and Trey Parker"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "FzuzYicxnTc",
+    "title": "Kendrick Lamar and pgLang Walk Away From Movie With South Park Creators, Explained",
+    "channel": "ABSAFCKNLUTELY ",
+    "published": "2026-12-19T17:03:12Z",
+    "hours_since": 40,
+    "views": 19027,
+    "url": "https://www.youtube.com/watch?v=FzuzYicxnTc",
+    "views_per_hour": 476
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s38",
+   "label": "Lil Wayne biopic in development with Jonah Hill and A24",
+   "artists": [
+    "Lil Wayne"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "business",
+   "talk": 1,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T16:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Lil Wayne Is Getting His Own Biopic Produced By Jonah Hill & A24",
+     "link": "https://www.hotnewhiphop.com/1018677-lil-wayne-biopic-jonah-hill-a24",
+     "published": "2026-12-20T16:00:00+00:00",
+     "summary": "Elegance Bratton, who wrote and directed A24's \"The Inspection,\" is reportedly writing the script for this Jonah Hill-backed Lil Wayne film. The post Lil Wayne Is Getting His Own Biopic Produced By Jonah Hill & A24 appeared first on HotNewH"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s46",
+   "label": "Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecoming: Review + Setlist",
+   "artists": [],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Consequence"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T21:56:00+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecoming: Review + Setlist",
+     "link": "https://consequence.net/2026/12/six-sex-buenos-aires-homecoming-review/",
+     "published": "2026-12-20T21:56:00+00:00",
+     "summary": "The Argentine club music star and her devoted audience turned C Art Media into a playground for fantasy and self-expression. Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecoming: Review + Setlist Jorge Farah"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s47",
+   "label": "Fans Choose Stray Kids’ ‘Irreplaceable’ as This Week’s Favorite New Music",
+   "artists": [],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T21:34:19+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Fans Choose Stray Kids’ ‘Irreplaceable’ as This Week’s Favorite New Music",
+     "link": "https://www.billboard.com/music/music-news/stray-kids-irreplaceable-best-new-music-poll-results-1236410864/",
+     "published": "2026-12-20T21:34:19+00:00",
+     "summary": "The group's new single brought in more than 92% of the vote."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s19",
+   "label": "LISA and ROSALÍA 'New Woman' earns gold certifications",
+   "artists": [
+    "LISA",
+    "ROSALÍA"
+   ],
+   "genre": "POP",
+   "kind": "chart",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T15:15:02+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "LISA and ROSALÍA’s “New Woman” surpassed 60,000 units in Canada and 140,000 in France — qualifying or Gold certification in both countries 🇨🇦🇫🇷 : BLACKPINK",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yZVRjUkhsd05zaVVKWWsxTEVvUEFfNGQ0RDBqd1EybTluWGJlVUVXb3BsdngtSS1xTnh5dGJIVXZMdHZtd0IwUC1fX25CQ3RyaUhMYVdEYVFzeFVlR1hKWmFvS3dlVDdQaklneVhxTQ?oc=5",
+     "published": "2026-12-20T15:15:02+00:00",
+     "summary": "LISA and ROSALÍA’s “New Woman” surpassed 60,000 units in Canada and 140,000 in France — qualifying or Gold certification in both countries 🇨🇦🇫🇷 : BLACKPINK Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s36",
+   "label": "J. Cole 'The Fall-Off' tour grosses $140 million",
+   "artists": [
+    "J. Cole"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "tour",
+   "talk": 0,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T15:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "J. Cole’s “The Fall-Off” Tour Grossed $140 Million Across Entire Run",
+     "link": "https://www.hotnewhiphop.com/1018673-j-cole-the-fall-off-tour-gross-140-million",
+     "published": "2026-12-20T15:00:00+00:00",
+     "summary": "J. Cole already had the highest-grossing rap tour of 2026. His full gross numbers from \"The Fall-Off\" world tour are even more impressive. The post J. Cole’s “The Fall-Off” Tour Grossed $140 Million Across Entire Run appeared first on HotNe"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s48",
+   "label": "Jisoo’s “CLICK” performance teaser for 'NPOP' is out. The performance releases on December 21 at 1PM KST.",
+   "artists": [],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-20T14:55:01+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Jisoo’s “CLICK” performance teaser for 'NPOP' is out. The performance releases on December 21 at 1PM KST.",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LQkRxU0cydzJzRUl5MDd4WXF5S2RWOXhkMXNka3F2bHBtT2JUTGVZN214VWVlOE4ydHVjRzJDci1RMFZYc1ZuaFR4MDZEYXRWZTIzREIxOUhnNXRsWU4zNnFvMXpOV0c2cE5XZ3kyRQ?oc=5",
+     "published": "2026-12-20T14:55:01+00:00",
+     "summary": "Jisoo’s “CLICK” performance teaser for 'NPOP' is out. The performance releases on December 21 at 1PM KST. Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s6",
+   "label": "Hiatus Kaiyote announces Japan tour at Toyosu PIT in March",
+   "artists": [
+    "Hiatus Kaiyote",
+    "Ney Parm"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Excite エキサイト",
+    "NiEW",
+    "Yahoo!ニュース",
+    "エンタメラッシュ",
+    "ｄメニューニュース"
+   ],
+   "n_outlets": 5,
+   "jp_outlets": [
+    "Excite エキサイト",
+    "NiEW",
+    "Yahoo!ニュース",
+    "エンタメラッシュ",
+    "ｄメニューニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-21T07:45:00+00:00",
+   "articles": [
+    {
+     "outlet": "Excite エキサイト",
+     "title": "ハイエイタス・カイヨーテによる一夜限りの単独公演が豊洲PITにて開催！そして、ボーカル ネイ・パームの9年ぶりの単独ライブもブルーノート東京で行われることが決定！",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WcGFJUDRKVE5tbnFxQ0tNcFlqRl9wRTUtLXJ6N1B3SVRfQTd0T2dFS01TWjgySldoZzFyeHdzT0hweXJVQU5SSjNtR05xNjNTMlhRNGwtczNVai0zZnVTMkw5ZERjM3hoT3h5S2ZicWFIRnhj?oc=5",
+     "published": "2026-12-21T07:45:00+00:00",
+     "summary": "ハイエイタス・カイヨーテによる一夜限りの単独公演が豊洲PITにて開催！そして、ボーカル ネイ・パームの9年ぶりの単独ライブもブルーノート東京で行われることが決定！ Excite エキサイト"
+    },
+    {
+     "outlet": "NiEW",
+     "title": "Hiatus Kaiyoteとネイ・パーム、東京で単独公演が決定",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKVm1Ka2RqTVlZUjQ3WkgwUTNiRzR4bkFLZURVY0Z5VElSNjZNbmpMN2lObGw2Mjc5bktKY09oSy14ZWl6S0dLLW1aVDU1TU9HMHZmVUl6WXc?oc=5",
+     "published": "2026-12-21T06:13:00+00:00",
+     "summary": "Hiatus Kaiyoteとネイ・パーム、東京で単独公演が決定 NiEW"
+    },
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "ハイエイタス・カイヨーテ、豊洲PITで単独来日公演 ネイ・パームの9年ぶりソロ公演も（Rolling Stone Japan）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YNmxEekxUTWxaMGctdWdNTDh5RVBPaVlmNEkxRGszOUtvSEFVLXM1VksxVGtzWW5ERTFVR21nbzJXclpYOHZxRWVITDRVbDJvWW1hU1RXNVY3eW1BMklRdXQyXzJFMF8yV2NPdTFEQlBOWUNzZVdma01ZTlBzeWs?oc=5",
+     "published": "2026-12-21T06:00:00+00:00",
+     "summary": "ハイエイタス・カイヨーテ、豊洲PITで単独来日公演 ネイ・パームの9年ぶりソロ公演も（Rolling Stone Japan） Yahoo!ニュース"
+    },
+    {
+     "outlet": "ｄメニューニュース",
+     "title": "ハイエイタス・カイヨーテ、来日公演を2027年3月に東京・豊洲PITで開催 ボーカルのネイ・パームによる9年ぶり単独ライブも決定",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wNWk4NnNONVFxTi1yX1JwSXNwUXBPS3FZZk1GNnE4X2xPY0dfZDBaWXJGX1FNN2ZwLUV0V2NrWmJUeEUzV2RtdGNWZTA2d0xldDVYQ1lvSnhmS1VSZ0NXR3dHUnkzUXBjUm5KMGRCNEFuVnc4LU1lbzFxQ0Q?oc=5",
+     "published": "2026-12-21T06:00:00+00:00",
+     "summary": "ハイエイタス・カイヨーテ、来日公演を2027年3月に東京・豊洲PITで開催 ボーカルのネイ・パームによる9年ぶり単独ライブも決定 ｄメニューニュース"
+    },
+    {
+     "outlet": "エンタメラッシュ",
+     "title": "ハイエイタス・カイヨーテによる一夜限りの単独公演が豊洲PITにて開催！そして、ボーカル ネイ・パームの9年ぶりの単独ライブもブルーノート東京で行われることが決定！",
+     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE96VEE5TWRHYVVkdlFIREJfNC1nbVRLcEVOeTdPX2VON2ZZbkJRM0dXWUJHaktYY2xrNl9ycXpwb21RTzg?oc=5",
+     "published": "2026-12-21T06:00:00+00:00",
+     "summary": "ハイエイタス・カイヨーテによる一夜限りの単独公演が豊洲PITにて開催！そして、ボーカル ネイ・パームの9年ぶりの単独ライブもブルーノート東京で行われることが決定！ エンタメラッシュ"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s20",
+   "label": "J.Y. Park Japan concert with TWICE Dahyun as guest",
+   "artists": [
+    "J.Y. Park",
+    "TWICE"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Hwaiting!/ファイティン！",
+    "Yahoo!ニュース",
+    "ライブドアニュース",
+    "ｄメニューニュース"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [
+    "Hwaiting!/ファイティン！",
+    "Yahoo!ニュース",
+    "ライブドアニュース",
+    "ｄメニューニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-21T01:10:46+00:00",
+   "articles": [
+    {
+     "outlet": "ライブドアニュース",
+     "title": "TWICEダヒョン、J.Y. Park来日公演にゲスト参加が決定 (2026年12月21日掲載)",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52b25VdUEyRzh3VWFSZ0dsclk5UzZRNFJ2UFp1bi1Wem9FM3FRWDJyN0JnUTBoUDdORjRLMUMyaWo5NjRhZHg2YXV0S3FkQkVaZVR3cHBQWUN0dFhRY1E?oc=5",
+     "published": "2026-12-21T01:10:46+00:00",
+     "summary": "TWICEダヒョン、J.Y. Park来日公演にゲスト参加が決定 (2026年12月21日掲載) ライブドアニュース"
+    },
+    {
+     "outlet": "ライブドアニュース",
+     "title": "TWICEダヒョン、J.Y. Park来日公演にゲスト参加が決定",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SaUxvdHA1REJ3NVBXWG1XWERxU3hyalRGaVZod2Y3Z2dEaWVvU011ejNWcGhfRGZlM0NEcUlzRUpwdF9TVndNbzZiTUEzZlZBeDdsT2RvUlNaRGRWSzJR?oc=5",
+     "published": "2026-12-21T01:10:46+00:00",
+     "summary": "TWICEダヒョン、J.Y. Park来日公演にゲスト参加が決定 ライブドアニュース"
+    },
+    {
+     "outlet": "Hwaiting!/ファイティン！",
+     "title": "J.Y. Park来日公演にダヒョン（TWICE）のゲスト出演が決定！",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OVDZOemdRVWZmR1I0dTRmWTEzaDQ2MElCSDItWENEUFVmQWhoSHQwMHgxQkxOZDhjSnlwZUd2NWRoam11ZzRSUjFob1BvVi1tWmZNMFJJRQ?oc=5",
+     "published": "2026-12-21T01:07:00+00:00",
+     "summary": "J.Y. Park来日公演にダヒョン（TWICE）のゲスト出演が決定！ Hwaiting!/ファイティン！"
+    },
+    {
+     "outlet": "ｄメニューニュース",
+     "title": "J.Y. Park来日公演にダヒョン（TWICE）のゲスト出演が決定！",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtkaHVfd0xkVDBidHBBVUZvMkJZRVZJM21SeVNYZXM4R0p5ZUVoa2tVVGR5WUFfcXU5RnZ1NXFwT2lMdzVsVkVoY1ZLMkxLQ1NqVWExdkd1S3VxWHV0QVllZFNhTVl3SERBRGVmZU1YREhfcXNITFRhemxGYnllMW4xMFJ2dnFtMllyVHJjd01RRFU1aXNnWtIBlAFBVV95cUxQUU53SlpWYkVmcFVNcHBJZVlrLXY4cUpDUVM1RUNKYmdaMDd1UjA2WWZ6bm1IcWhvajd4d0djOGJpc1NlR2MtUVZnM3VYYnlfaGx5TmhBcURUT09xMjQ1R3dUa2hacll4M1Zic0hBb19nQ1c3Mi1meVN2YjhRQ1hUOS01RUVzN0sybjBjc0JQY1BLZVJt?oc=5",
+     "published": "2026-12-21T01:07:00+00:00",
+     "summary": "J.Y. Park来日公演にダヒョン（TWICE）のゲスト出演が決定！ ｄメニューニュース"
+    },
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "J.Y. Park来日公演にTWICEダヒョンがゲスト出演 (音楽ナタリー)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2RwS1VyTkJqTi1MQ0NFSWlmVWpxT3JqX3JEYXVQdEY5QnBLcFFlVGpNQWZVUXN5eGVTcnc5Q1pmaG0yNFBqT0NJSEZjRmdHUTdwWGNIRGk1SEpSaG9ELUg1b1BjOXlPYXRELVZObThVMXlrd0N1aXMzME1sM2QyUGxxSVNzZ0xESk1kaVpB?oc=5",
+     "published": "2026-12-20T04:06:11+00:00",
+     "summary": "J.Y. Park来日公演にTWICEダヒョンがゲスト出演 (音楽ナタリー) Yahoo!ニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s34",
+   "label": "Olivia Dean adds tickets for Yokohama concert",
+   "artists": [
+    "Olivia Dean"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "CREATIVEMAN PRODUCTIONS",
+    "クリエイティブマン"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "CREATIVEMAN PRODUCTIONS",
+    "クリエイティブマン"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-21T03:15:45+00:00",
+   "articles": [
+    {
+     "outlet": "CREATIVEMAN PRODUCTIONS",
+     "title": "OLIVIA DEAN 横浜公演 注釈付きSS指定席の追加販売が決定！",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UVEFhSTZoUUNua19iVnRrZkFkc2F5bnMxN3d2dnZPRUk1SS1pX1lYc0FjVW5NYTd2SVBOazNWUmlhbjV2djQzb3VrUFFmVi1ueEZsTFlwRmtPMHh6?oc=5",
+     "published": "2026-12-21T03:15:45+00:00",
+     "summary": "OLIVIA DEAN 横浜公演 注釈付きSS指定席の追加販売が決定！ CREATIVEMAN PRODUCTIONS"
+    },
+    {
+     "outlet": "クリエイティブマン",
+     "title": "OLIVIA DEAN 横浜公演 注釈付きSS指定席の追加販売が決定！",
+     "link": "https://www.creativeman.co.jp/2026/12/21/110425/",
+     "published": "2026-12-21T03:00:00+00:00",
+     "summary": "先週末からチケット一般発売となったオリヴィア・ディーン来日公演で、 注釈付きSS指定席チケットの追加販売が決定！ 本日12/21(月)15時からイープラスにて販売がスタートとなります。 ※注釈付き指定席は演出、出演者が見 […] The post OLIVIA DEAN 横浜公演 注釈付きSS指定席の追加販売が決定！ first appeared on CREATIVEMAN PRODUCTIONS ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s21",
+   "label": "Teen Top announces February 2027 Japan concert",
+   "artists": [
+    "Teen Top"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "ライブドアニュース",
+    "ｄメニューニュース"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "ライブドアニュース",
+    "ｄメニューニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-21T00:58:00+00:00",
+   "articles": [
+    {
+     "outlet": "ｄメニューニュース",
+     "title": "「TEEN TOP」、2027年2月に日本公演「2027 TEEN TOP in JAPAN TEEN TOP WE GONNA ROCK IT DROP IT TOP IT HEY DON'T STOP IT POP IT X 3」開催決定！",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdjE5OGduc3AwMEExNlNlMG5McGF4ZUR3bE9NZHJiM1FRNVlWM25BNXB1dDN0NFFMdUduV0NiNlBldDM3OHBVNHA3QkRvSlhjMDhpXzFZd2RPNmZmNk4tNTJfZl9XOGlnYnlnZUYyb1dwUHdkWU41ZVpXSk9Ic2kyVU1xSjZIc25rZU5BMUJhd9IBlAFBVV95cUxNVnhCdDRZMUdRUlQ5bEthaEpUMjdmMlF0ekJKVkdKUDlrbUI5d3g2bXpTN3hadjJaSVZCWDlJQ19vdi1ocURKbElvZUpMLWpScEdjN1pkY0F4ZE1oTkgyNjdMNnQ2dFk4a25keHBMVHNwajBxUWptdUlFODRuODI5djRqRmZSRDNmN0FHTEg1VHZUTWs5?oc=5",
+     "published": "2026-12-21T00:58:00+00:00",
+     "summary": "「TEEN TOP」、2027年2月に日本公演「2027 TEEN TOP in JAPAN TEEN TOP WE GONNA ROCK IT DROP IT TOP IT HEY DON'T STOP IT POP IT X 3」開催決定！ ｄメニューニュース"
+    },
+    {
+     "outlet": "ライブドアニュース",
+     "title": "TEENTOP、2027年2月13日に日本公演が決定！ステージに期待高まる",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nNlZCcnF5VXpRQUlEOGlWdEVVZkl5SmdTOTJFS0lhZmk2VDVxcGZkeUpqUUI0ZUxNTkhFVkQyN0laeWJKRmxwNWt6WkQ0R2JKU2JFdS14bF9Xdl9IMEk0?oc=5",
+     "published": "2026-12-20T08:10:29+00:00",
+     "summary": "TEENTOP、2027年2月13日に日本公演が決定！ステージに期待高まる ライブドアニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s33",
+   "label": "Kim Pil from Korean dramas performs initial Japan concert February",
+   "artists": [
+    "Kim Pil"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "ｄメニューニュース"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "ｄメニューニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-21T07:09:00+00:00",
+   "articles": [
+    {
+     "outlet": "ｄメニューニュース",
+     "title": "「梨泰院クラス」など韓国ドラマのOSTを歌うキム・ピル、来年2月に初の日本公演開催決定！",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazlDWnp5WlB1TFp2RHJMUWk2a2sxT2VXUkhFVHM2R3BvLUd6bjg4RTlMM0RtTTBYRm1aSENDWkh5YXdaZVlnbEpxcWJtNVZCVUFIOFZ1U0pua0VaLUpEeHpWYlViU195Qm1hY3BSQVhPczRydmFEUHpoMS1KMnNObmwzYlJZdGx1RjVlSWNVY9IBlAFBVV95cUxPYk1PRUpoRlV5YXIwTWt1ZTUwaDZnM1B1QWtRemRNRHItY0pKWGpfRmp4X3R4TWtLeHF4ZklPcGF5Mko4ekhJME5DWHdETXV3SDV4SWticDZVYzJDbElDd0dsR0VJRTRSeDVWeEU3dlNTQm9JNU8yMTFFREhmOV8ybXNCdjNnY3BCVjFNX0pNQkVDOXVD?oc=5",
+     "published": "2026-12-21T07:09:00+00:00",
+     "summary": "「梨泰院クラス」など韓国ドラマのOSTを歌うキム・ピル、来年2月に初の日本公演開催決定！ ｄメニューニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s31",
+   "label": "Vader announces March 2027 Japan return",
+   "artists": [
+    "Vader"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "BURRN! ONLINE"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "BURRN! ONLINE"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-21T06:43:44+00:00",
+   "articles": [
+    {
+     "outlet": "BURRN! ONLINE",
+     "title": "VADERの再来日公演が2027年３月に決定",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1NFpvYzlSTDFGZmlYck94dUVxbzlqWUxMbmJNNWVOZS1FV0NSTmpLYkF3clNJTGlwOWtrU29hemFYejc3eWVqZlVIWUlDOHZyTHNjMzdB?oc=5",
+     "published": "2026-12-21T06:43:44+00:00",
+     "summary": "VADERの再来日公演が2027年３月に決定 BURRN! ONLINE"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s29",
+   "label": "Bon Jovi reissues 16 original albums for Japan visit",
+   "artists": [
+    "Bon Jovi"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "音楽業界総合情報サイト"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "音楽業界総合情報サイト"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-21T06:40:52+00:00",
+   "articles": [
+    {
+     "outlet": "音楽業界総合情報サイト",
+     "title": "ボン・ジョヴィ、来日記念リリース第1弾としてオリジナル・アルバム16タイトルを1/27に再発売決定",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NaXRRR2dlS3NaV2RtZE44Z3JnTy1BcDNuVXRLVkl3M1lSRHQ4cW9SX0YwYkJuMjRKYXNSVXVKQVdsRHhFRnpPb3hsdWV4ZVpKS0E?oc=5",
+     "published": "2026-12-21T06:40:52+00:00",
+     "summary": "ボン・ジョヴィ、来日記念リリース第1弾としてオリジナル・アルバム16タイトルを1/27に再発売決定 音楽業界総合情報サイト"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s30",
+   "label": "Rata Blanca announces initial Japan performance at Keep It True",
+   "artists": [
+    "Rata Blanca"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "BURRN! ONLINE"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "BURRN! ONLINE"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-21T06:06:03+00:00",
+   "articles": [
+    {
+     "outlet": "BURRN! ONLINE",
+     "title": "アルゼンチンのRATA BLANCAが “KEEP IT TRUE JAPAN” 出演にて初来日決定！",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvcE1vWFprVjdFZlJNemI5Mm1td1ZrU2Z3RXd1b1Y0S2hITGVjUUZEd2JmSHhGcGluZlpvLXpfRXlZX25sY19hZVR2ZDNSbHBrb2FOTnJR?oc=5",
+     "published": "2026-12-21T06:06:03+00:00",
+     "summary": "アルゼンチンのRATA BLANCAが “KEEP IT TRUE JAPAN” 出演にて初来日決定！ BURRN! ONLINE"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s32",
+   "label": "Simile Land Korean band discusses music future after debut Japan show",
+   "artists": [
+    "Simile Land"
+   ],
+   "genre": "Other",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "ぴあ関西版WEB"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "ぴあ関西版WEB"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-21T02:28:53+00:00",
+   "articles": [
+    {
+     "outlet": "ぴあ関西版WEB",
+     "title": "「おじいちゃんになっても5人で音楽を続けたい」 韓国発の新進気鋭バンド・SIMILE LANDが初来日で魅せた、圧倒的熱量と絆",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8ycThXblF4VFIxU2MtNUc4akZmNTYzdWZweE9laXVjNy1IM2REblUwQWpoYmEzeUJEcGdzYUFoNXVGOUo1X1VqVldjNHpNVE5BWGJnOG9wZ0JOTUFBR2tCRjdBQmpCenhZZW1Rbnh3MU9EM1U?oc=5",
+     "published": "2026-12-21T02:28:53+00:00",
+     "summary": "「おじいちゃんになっても5人で音楽を続けたい」 韓国発の新進気鋭バンド・SIMILE LANDが初来日で魅せた、圧倒的熱量と絆 ぴあ関西版WEB"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s22",
+   "label": "EHJM Korean rock unit announces February 2027 Osaka show",
+   "artists": [
+    "EHJM"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "ｄメニューニュース"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "ｄメニューニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-21T00:40:00+00:00",
+   "articles": [
+    {
+     "outlet": "ｄメニューニュース",
+     "title": "韓国の実力派ボーカリストE.HYUKとギタリストJUNGMOによるロックユニット「EHJM」、2027年2月バレンタイン大阪公演開催決定！",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnFKMVd6TTJ0SFNDX0tYV1ZWdXZUVWw1U0t5R0dpR3d4d1o5eUJEbENvSjRsbFN3MmRmR3FJbzdMbU9JUVlEaVRsY2NSajVEN0x0T2hINHJORmc5bXhIeDV4a29lQXRPNWtmZ3FqTV82MXhTelpJaFBJZHlSUUZjYXBSYWJLV3BxREpjZ3A4VdIBlAFBVV95cUxQMFdpa0N5YS1qMkNsLVRCZS03c2xwYWNFMVNuMjdfRktJX1hmb3dHSm9IRWJhbFh3Q0ZNVWx3TzRLYmYzMU5mS3llWkNkaHNnYmhDOGwyamJ1Y1FmRkZTWUszYUVpUlo4bHZTdXlBclgwS0w4em9LRkF4cmdINjNqVEFYZElic2JaZVlPSDBqMlZOU2hn?oc=5",
+     "published": "2026-12-21T00:40:00+00:00",
+     "summary": "韓国の実力派ボーカリストE.HYUKとギタリストJUNGMOによるロックユニット「EHJM」、2027年2月バレンタイン大阪公演開催決定！ ｄメニューニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s23",
+   "label": "Kiss of Life announces 2027 fancon in 3 Japanese cities",
+   "artists": [
+    "Kiss of Life"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Infoseek"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Infoseek"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-21T00:29:40+00:00",
+   "articles": [
+    {
+     "outlet": "Infoseek",
+     "title": "韓国ガールズグループ「KISS OF LIFE」、2027 FANCON開催決定！大阪・福岡・横浜の3都市へ！",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Od0dZbmlXYlg0UmFVSWFJUDdLWk9FUDlvQjVjX0VQRF90NklnLWFZRE9tOTJkWGVRY1Z6Y2ZmZVJUbE1vczA4am95cmhCaFVfZ3pFeV90X2dBUnNmbEJPR193?oc=5",
+     "published": "2026-12-21T00:29:40+00:00",
+     "summary": "韓国ガールズグループ「KISS OF LIFE」、2027 FANCON開催決定！大阪・福岡・横浜の3都市へ！ Infoseek"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s28",
+   "label": "Jet announces 9-year comeback Japan tour",
+   "artists": [
+    "Jet"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "山陽新聞"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-20T15:45:00+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "JET、9年ぶり来日ツアー決定 代表曲「Are You Gonna Be My Girl」など名曲満載の特別公演に",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HSzQwODJtZEh5Vm5ReXRFWjN2MWRzN3JxcFVERHFpZVRyOFBCLWVBa1hTUWNtZUlEQXgyN0NMdzVUcjUzU2ZfVjNPX192THQ4UWZIQnNkYnFUYVdzRlhYczZjRGZGaEJH?oc=5",
+     "published": "2026-12-20T15:45:00+00:00",
+     "summary": "JET、9年ぶり来日ツアー決定 代表曲「Are You Gonna Be My Girl」など名曲満載の特別公演に 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s27",
+   "label": "State Champs announces March 2027 Japan tour",
+   "artists": [
+    "State Champs"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "PUNKLOID"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "PUNKLOID"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-20T11:29:46+00:00",
+   "articles": [
+    {
+     "outlet": "PUNKLOID",
+     "title": "STATE CHAMPS、2年ぶりの来日ツアー 2027年3月開催決定！",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1adFVuc3M5RFZVejRuT2l6RnlLYV9VVDBKR3NhOWNTbGl1VTIzZUppVVJud0JOa2NNTnMwdC1mZGZONnQ1Uk1la3JiejNUWlN1dWNlQUpnRFU4MlljNi14S3FmVDY?oc=5",
+     "published": "2026-12-20T11:29:46+00:00",
+     "summary": "STATE CHAMPS、2年ぶりの来日ツアー 2027年3月開催決定！ PUNKLOID"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s26",
+   "label": "MEUTE marching techno band announces February 2027 Shibuya show",
+   "artists": [
+    "MEUTE"
+   ],
+   "genre": "Dance",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "カワコレメディア"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "カワコレメディア"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-20T08:35:49+00:00",
+   "articles": [
+    {
+     "outlet": "カワコレメディア",
+     "title": "MEUTE来日公演が決定！テクノ・マーチングバンドが2027年2月に渋谷で初ライブ",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94bE05M0JsYmM5aGw2Rm03TDlCaWczdnZmQkVMVnZOZVBtUUh2MFBBVGJ4Yy1SREk5a2NPNlBMX2VONnJhSDF0by1KdVR1RWI4UG9fczB6ejc?oc=5",
+     "published": "2026-12-20T08:35:49+00:00",
+     "summary": "MEUTE来日公演が決定！テクノ・マーチングバンドが2027年2月に渋谷で初ライブ カワコレメディア"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s24",
+   "label": "Oh Changsok holds first solo fanmeeting in Osaka January 2027",
+   "artists": [
+    "Oh Changsok"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "韓流エンターテインメント"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "韓流エンターテインメント"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-20T08:08:18+00:00",
+   "articles": [
+    {
+     "outlet": "韓流エンターテインメント",
+     "title": "オ・チャンソク、日本初のソロ・ファンミーティングを大阪で開催 2027年1月30日開催決定",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1cWowb1NWM2JBOERhQmJidkZyUzBsLWNiWFJjeFZtUHJGcUZNUWlGNWdkNDdFdVI3U2ZNemhGb0g3ZDRadkVLT2pENA?oc=5",
+     "published": "2026-12-20T08:08:18+00:00",
+     "summary": "オ・チャンソク、日本初のソロ・ファンミーティングを大阪で開催 2027年1月30日開催決定 韓流エンターテインメント"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s14",
+   "label": "Paul McCartney post-Beatles documentary 'Man on the Run'",
+   "artists": [
+    "Paul McCartney"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "AP通信"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "AP通信"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-21T05:01:00+00:00",
+   "articles": [
+    {
+     "outlet": "AP通信",
+     "title": "Paul McCartney gets real about his post-Beatles era in Grammy-nominated documentary 'Man on the Run'",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWJsSVNpaHF2STRMajVoZHRidndZSDVsLWVWRHB0Q1cyYzdHOFc4NHFzMk1Kc01ZcUxDcGVzVldpNzljRUJBM2NJcTR0YUtBWE5rTXJqeUlqbUt1TlF6OWItbU5QWW43bTdXYVUzY21hNkJOYUhWLWtVQ09wc1dTWEREUVhMUkxmendCQ0dIMHJwVTNrUWZ2aXVpV1BIQQ?oc=5",
+     "published": "2026-12-21T05:01:00+00:00",
+     "summary": "Paul McCartney gets real about his post-Beatles era in Grammy-nominated documentary 'Man on the Run' AP News"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s2",
+   "label": "Queen album 'A Day at the Races' 50th anniversary retrospective",
+   "artists": [
+    "Queen"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "Mikiki by TOWER RECORDS"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Mikiki by TOWER RECORDS"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-21T09:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Mikiki by TOWER RECORDS",
+     "title": "クイーン（Queen）はなぜ今も熱狂を生む? 名盤『華麗なるレース』50周年に再考する〈人力〉と〈自由さ〉",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ody1YMVBDbnJyaXo2Zm1MblhtQkU5M1ozaTNQd2ZveE9KcnFyRWFDZHVoZjR2Y3RVcWZyUHZwNkhPTzRIVm5xNXZzVVNJd2tWU1E?oc=5",
+     "published": "2026-12-21T09:00:00+00:00",
+     "summary": "クイーン（Queen）はなぜ今も熱狂を生む? 名盤『華麗なるレース』50周年に再考する〈人力〉と〈自由さ〉 Mikiki by TOWER RECORDS"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s15",
+   "label": "Beatles Japan performance 60th anniversary article",
+   "artists": [
+    "The Beatles"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Yahoo!ニュース"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Yahoo!ニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-21T00:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "ビートルズ日本公演から60年…主催したCBCが知る舞台裏(6)（CBCテレビ）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IN0IzZ1YxcmFLQWl5UzdDXzlWa3VLM2ZPbmh0R2lWaGtGanNXeUEycjh6WnhKVjQ3M25lOHJhSzE4bUVRQktmUkowVWsyZVlMbmtZWFV5MzVEeW9fQ09RMUhfNmJsZUVZTjNZRlpSaTZ3TVFHY1lpTHU5QWlSUlU?oc=5",
+     "published": "2026-12-21T00:30:00+00:00",
+     "summary": "ビートルズ日本公演から60年…主催したCBCが知る舞台裏(6)（CBCテレビ） Yahoo!ニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s17",
+   "label": "Nat King Cole 'The Christmas Song' birth story",
+   "artists": [
+    "Nat King Cole"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-20T14:57:44+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "ナット・キング・コール「The Christmas Song」誕生秘話：猛暑の夏に生まれたクリスマスの名曲",
+     "link": "https://www.udiscovermusic.jp/stories/the-christmas-song-nat-king-cole-feature",
+     "published": "2026-12-20T14:57:44+00:00",
+     "summary": "ナット・キング・コールのクリスマス名曲「The Christmas Song」は、1945年の猛暑の夏に誕生した。メル・トーメとボブ・ウェルズの作曲秘話から、1946〜1961年の4回の録音、全米録音資料登録簿への選定までを解説。 The post ナット・キング・コール「The Christmas Song」誕生秘話：猛暑の夏に生まれたクリスマスの名曲 appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s18",
+   "label": "All-American Rejects 'When The World Comes Down' retrospective",
+   "artists": [
+    "All-American Rejects"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-20T14:50:40+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "オール・アメリカン・リジェクツ『When The World Comes Down』解説：成長を刻んだ2008年の3作目",
+     "link": "https://www.udiscovermusic.jp/stories/the-all-american-rejects-when-the-world-comes-down-album",
+     "published": "2026-12-20T14:50:40+00:00",
+     "summary": "オール・アメリカン・リジェクツの2008年作『When The World Comes Down』の制作秘話。全米4位の「Gives You Hell」を生んだ3作目に刻まれたバンドの成長を振り返る。 The post オール・アメリカン・リジェクツ『When The World Comes Down』解説：成長を刻んだ2008年の3作目 appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s16",
+   "label": "Jay-Z 'The Blueprint' 20th anniversary retrospective",
+   "artists": [
+    "Jay-Z"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-20T13:33:45+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "ジェイ・Z『The Blueprint』解説：時代と共鳴し、名盤の型を作ったアルバム",
+     "link": "https://www.udiscovermusic.jp/columns/jay-z-the-blueprint-review",
+     "published": "2026-12-20T13:33:45+00:00",
+     "summary": "第61回スーパーボウルのハーフタイムショーでジェイ・Z（JAŸ-Z）がヘッドライナーを務めることが発表となった。これを記念してジェイ・Zの集中連載をお届け。第6回は、2001年9月11日に発売された6枚目のアルバム『The Blueprint』について。 The post ジェイ・Z『The Blueprint』解説：時代と共鳴し、名盤の型を作ったアルバム appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s9",
+   "label": "Liam Gallagher comments on Noel's 50+ new songs",
+   "artists": [
+    "Liam Gallagher",
+    "Noel Gallagher"
+   ],
+   "genre": "Other",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "NME",
+    "NME Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-21T02:59:48+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "リアム・ギャラガー、ノエル・ギャラガーがソロ作のために50曲以上を制作しているという報道に言及",
+     "link": "https://nme-jp.com/news/175471/",
+     "published": "2026-12-21T02:59:48+00:00",
+     "summary": "リアム・ギャラガーは兄のノエル・ギャラガーがソロ・アルバムに向けて50曲以上を制作しているという報道に言及している。"
+    },
+    {
+     "outlet": "NME",
+     "title": "Liam Gallagher responds to reports of Noel working on over 50 tracks for new solo album",
+     "link": "https://www.nme.com/news/music/liam-gallagher-responds-reports-noel-working-over-50-tracks-new-solo-album-3979402",
+     "published": "2026-12-20T08:43:51+00:00",
+     "summary": "“He can afford to hire me now to sing a few of his songs” The post Liam Gallagher responds to reports of Noel working on over 50 tracks for new solo album appeared first on NME ."
+    }
+   ],
+   "shortlisted": false
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 0
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 0
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 17
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "failed",
+   "method": "取得できず",
+   "url": "",
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 21
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 4
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 2
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 2
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 7
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 30,
+   "kept": 2
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 6
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 0
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 17
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 0
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 9
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 9
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 29
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 4
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 32,
+   "kept": 14
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 17,
+   "kept": 6
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 29,
+   "kept": 4
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 26
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 0
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.creativeman.co.jp/feed/",
+   "fetched": 10,
+   "kept": 1
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 5,
+   "kept": 1
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 23,
+   "kept": 14
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 1
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 36,
+   "kept": 18
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 49,
+   "kept": 18
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 6,
+   "kept": 0
+  }
+ ],
+ "cost": {
+  "usd": 0.305,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 20031,
+    "output_tokens": 6456
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 18075,
+    "output_tokens": 9018
+   }
+  ]
+ }
+}
