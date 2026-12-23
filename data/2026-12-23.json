@@ -1,0 +1,2459 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T08:58:34.491564+00:00",
+ "article_count": 292,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "今日は、作曲クレジットをめぐるCharli XCXとSky Ferreiraの対立、50 Centへの恩赦、Olivia Rodrigoの社会的な発言など、アーティストの発言や過去の受け止め方を語れる話題が目立つ。ゲームのスコアがチャート1位になったJusticeのように、業界の変化を考えられるネタもある。",
+  "top": [
+   {
+    "id": "s4",
+    "title_ja": "Charli XCX、Sky Ferreiraの作曲クレジット主張に反論",
+    "genre": "POP",
+    "summary_ja": "Sky FerreiraがSNSで、Charli XCXの「Chains of Love」は自分が何年も前に取り組んでいた素材が大きな元になっていると主張した。Charli XCXはこれに「傷つけるし、破壊的だ」と反論した。Ferreiraは4月にも同じ疑問を投げかけていたと報じられている。",
+    "why_ja": "Billboard、Rolling Stone、NME、Varietyなど海外の音楽メディア6媒体が報じた。作曲クレジットという業界の仕組みに関わる話題でもある。",
+    "debate_ja": "曲の元になったアイデアは、どこまでクレジットされるべき？",
+    "line_point": "Charli XCX、「Chains of Love」は自分の素材が元だとするSky Ferreiraの主張に反論",
+    "reels": [
+     {
+      "hook": "この曲、誰のアイデアだと思う？",
+      "angle": "両者の主張を事実として整理→デモやアイデアの段階でクレジットはどう決まるかを論点に→自分の見解を話し→コメントで意見を募る"
+     },
+     {
+      "hook": "作曲クレジットって実はこう決まる",
+      "angle": "共作でのクレジット配分の一般的な仕組みを解説し、今回の主張がどこに当てはまるのかを中立的に読み解く"
+     }
+    ]
+   },
+   {
+    "id": "s10",
+    "title_ja": "Olivia Rodrigo「90年代の女性の方が権利があった」と語る",
+    "genre": "POP",
+    "summary_ja": "Olivia Rodrigoが、アメリカで性と生殖に関する権利が後退していることについて、女性は90年代の方がいまより身体の自己決定権を持っていたと語った。「母の方が、いまの私より多くの権利を持っていたのは本当にクレイジー」とも話している。",
+    "why_ja": "NMEに加えてNME Japanも報じており、日本でも関心がある。トップアーティストが社会問題を語ることには、歓迎する声も慎重な声もある。",
+    "debate_ja": "人気アーティストが社会問題を語ること、あなたはどう思う？",
+    "line_point": "Olivia Rodrigo、米国の女性の身体の自己決定権は90年代より後退していると発言",
+    "reels": [
+     {
+      "hook": "ポップスターが社会を語る、アリ？",
+      "angle": "発言の内容を事実として紹介→アーティストの社会的な発言をどう受け止めるかを論点に→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "「母の方が権利があった」の意味",
+      "angle": "発言の背景にある米国での議論を、複数の立場があることも含めて中立的に解説し、歌詞やキャリアとの関係にも触れる"
+     }
+    ]
+   },
+   {
+    "id": "s17",
+    "title_ja": "50 Cent、19歳のときの薬物所持の罪に恩赦",
+    "genre": "Hip-Hop",
+    "summary_ja": "ニューヨーク州のKathy Hochul知事が、50 Centの薬物所持の有罪判決に恩赦を与えた。罪は本人が19歳のときのもので、非暴力の罪でも人生とキャリアに現実的な障壁があったと本人は語っている。知事には「30年以上前の過ちが今の自分を決めるわけではないと認めてくれた」と感謝を述べた。",
+    "why_ja": "BBCを含む5媒体が報道し、関連動画は投稿から8時間で約4.7万回再生された。",
+    "debate_ja": "若い頃の過ちは、どこまで人生についてまわるべき？",
+    "line_point": "NY州知事が50 Centの19歳時の薬物所持の有罪判決に恩赦。本人は感謝を表明",
+    "reels": [
+     {
+      "hook": "30年前の罪、許されるべき？",
+      "angle": "恩赦の事実と本人のコメントを紹介→過去の罪と更生をどう考えるかを論点に→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "同じ日にShyneにも恩赦",
+      "angle": "同じ知事がShyneにも恩赦を与えたと報じられていることを紹介し、2人のケースの違いと共通点を事実ベースで比較"
+     }
+    ]
+   },
+   {
+    "id": "s15",
+    "title_ja": "Justin Timberlake、飲酒運転での逮捕と「お酒との決別」を語る",
+    "genre": "POP",
+    "summary_ja": "Apple TVのドキュメンタリー『Timberlake』で、Justin Timberlakeが2024年6月の飲酒運転での逮捕後に「最低な気分だった」と語った。お酒とは「別れた」とも明かしたと報じられている。作品ではBritney SpearsやJanet Jacksonについても語っている。",
+    "why_ja": "CNN、The Guardian、Billboardなど5媒体が報じ、Britney Spearsへの言及を扱った動画は約17万回再生された。過去の告白に加え、今回は逮捕と飲酒についての新しい話も出ている。",
+    "debate_ja": "スターの告白ドキュメンタリー、あなたは本音と受け取る？",
+    "line_point": "Justin Timberlake、ドキュメンタリーで飲酒運転での逮捕後の心境とお酒との「決別」を語る",
+    "reels": [
+     {
+      "hook": "この告白、心に響いた？",
+      "angle": "逮捕と飲酒について語った内容を事実として紹介→告白型のドキュメンタリーをどう受け止めるかを論点に→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "監督は最初、彼が苦手だった",
+      "angle": "Fisher Stevens監督がどうやって本人に語らせたのかという制作の裏側を軸に、作品の見どころを解説"
+     }
+    ]
+   },
+   {
+    "id": "s57",
+    "title_ja": "Justiceの『GTA VI』スコア、全米ダンスアルバム1位",
+    "genre": "Dance",
+    "summary_ja": "Justiceが手がけたゲーム『Grand Theft Auto VI』のスコアが、BillboardのTop Dance Albumsチャートで初登場1位になった。収録曲「Flower In A Hurricane」にはTame Impala、SZA、King Gizzard & The Lizard Wizardが参加している。",
+    "why_ja": "「Flower In A Hurricane」はYouTubeで約480万回再生され、YouTube音楽チャートで英国18位、米国30位に入っている。",
+    "debate_ja": "ゲーム音楽が音楽チャートで勝つ時代、なぜだと思う？",
+    "line_point": "Justiceの『GTA VI』スコアが全米ダンスアルバム1位。Tame ImpalaやSZAが参加",
+    "reels": [
+     {
+      "hook": "ゲームのサントラが1位って事件じゃない？",
+      "angle": "チャート1位と参加アーティストを紹介→ゲーム音楽がヒットする理由を論点に→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "この豪華メンバー、1曲に集結",
+      "angle": "「Flower In A Hurricane」の参加陣とYouTubeでの再生数・チャート順位を読み解き、ゲームとのタイアップの影響力を解説"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [
+    {
+     "id": "s60",
+     "title_ja": "Dom Dolla、BeatportのAI生成音楽に反対の声",
+     "note": "Dom DollaがBeatport上のAI生成音楽に反対の声を上げたと報じられている。"
+    },
+    {
+     "id": "s62",
+     "title_ja": "ロンドン市長、ナイトライフ支援の新たな許認可方針",
+     "note": "ロンドンの全自治体が共通の指針に従う。一世代で最大の改革とされる。"
+    }
+   ],
+   "POP": [
+    {
+     "id": "s51",
+     "title_ja": "ChairliftのPatrick Wimberly、新アルバム形式「ALBM」発表",
+     "note": "スマホでアルバムを体験する新しいデジタル形式で、経済的な利点もあると語った。"
+    },
+    {
+     "id": "s27",
+     "title_ja": "Phoebe Bridgers「昔の曲は子どもの人生を歌うよう」",
+     "note": "「Motion Sickness」の相手に触れ、Ryan Adamsへの皮肉とも報じられた。"
+    }
+   ],
+   "Hip-Hop": [
+    {
+     "id": "s16",
+     "title_ja": "Shyne、1999年のナイトクラブ発砲事件の判決に恩赦",
+     "note": "NY州知事が判決から25年以上を経て恩赦を与え、本人は深い感謝を表明。"
+    },
+    {
+     "id": "s30",
+     "title_ja": "Meek Mill、DJ Akademiksへのディス曲「AK-47」",
+     "note": "DJ Akademiksに向けたディス曲のプレビューを公開。金曜にリリース予定。"
+    }
+   ],
+   "Other": [
+    {
+     "id": "s55",
+     "title_ja": "新入社員の最初の担当はBeatlesの名作だった",
+     "note": "元東芝EMIの洋楽ディレクターが、新人時代にBeatlesの名作を担当した裏話。"
+    },
+    {
+     "id": "s14",
+     "title_ja": "Solange、『A Seat at the Table』10周年アーカイブ",
+     "note": "公演で膝から血が出た過酷な舞台裏を、貴重な映像や写真とともに振り返る。"
+    },
+    {
+     "id": "s54",
+     "title_ja": "Rosalía『Lux』をグラミー候補に押し上げた戦略",
+     "note": "難解なオーケストラ作品を世界に届けた、手の込んだキャンペーンの裏側。"
+    }
+   ]
+  },
+  "japan_tours": [
+   {
+    "id": "s6",
+    "title_ja": "Bon Jovi、2月に9年ぶりの来日公演決定",
+    "note": "東京ドームで2Days。声帯手術からの復活公演。来日記念盤も2月に発売。"
+   },
+   {
+    "id": "s26",
+    "title_ja": "MEGADETH、2月にフェアウェル・ジャパン・ツアー",
+    "note": "来日記念ベスト盤『Fast Hits』を2/10に発売。ゲキクロで公式グッズを1/4まで予約受付中。"
+   }
+  ],
+  "tour_candidates": 3
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s15",
+   "label": "Justin Timberlake Apple TV documentary revelations",
+   "artists": [
+    "Justin Timberlake"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "Billboard",
+    "CNN",
+    "Rolling Stone",
+    "The Guardian",
+    "Variety"
+   ],
+   "n_outlets": 5,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "CNN",
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 5,
+   "score": 7,
+   "latest": "2026-12-23T03:45:00+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "Inside ‘Timberlake’: How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences",
+     "link": "https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/",
+     "published": "2026-12-23T03:45:00+00:00",
+     "summary": "Before he first worked with him, Fisher Stevens admittedly didn’t care for Justin Timberlake. He had seen him in “The Social Network” and “Inside Llewyn Davis” and was impressed by his acting skills, but that’s about as far as it went. “I w"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest",
+     "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-talks-dwi-arrest-new-documentary-1235676793/",
+     "published": "2026-12-23T02:08:32+00:00",
+     "summary": "The star discussed his June 2024 stop in Apple TV documentary Timberlake"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Justin Timberlake says he’s had a ‘breakup’ with alcohol",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQjVZNF9uSDIwUi1BdEdyWnRLWVZRWjBGNmd6NzJaWExWa0VIdGwtenVvRnhsVlRGRUw2NVo0cWs5YXVpekp4Yk9UelBWNFdISGRuVmpiUGZQSnVOdmxGZzNQNldqNUE3aFZGRDZwMHpSeGFzcFRGOWJnOS01OGZET0FrNmFMS2xO?oc=5",
+     "published": "2026-12-23T02:01:00+00:00",
+     "summary": "Justin Timberlake says he’s had a ‘breakup’ with alcohol CNN"
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Justin Timberlake reflects further on alleged abuse as a toddler: ‘I was having destructive thoughts’",
+     "link": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts",
+     "published": "2026-12-23T02:00:19+00:00",
+     "summary": "Singer and actor makes candid revelations in Timberlake docuseries, linking childhood trauma to alcohol use and a poor relationship with his father later in life Justin Timberlake has reflected further on the abuse he allegedly faced at the"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "‘This Is My Last World Tour’: 6 Biggest Revelations From Final Episode of ‘Timberlake’",
+     "link": "https://www.billboard.com/lists/justin-timberlake-episode-4-recap-documentary-revelations/",
+     "published": "2026-12-23T02:00:00+00:00",
+     "summary": "Justin Timberlake addresses his rocky relationship with alcohol and his plans to retire from the road in fourth and final episode."
+    },
+    {
+     "outlet": "Variety",
+     "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’",
+     "link": "https://variety.com/2026/music/news/justin-timberlake-struggles-alcohol-cheating-dui-arrest-1236983290/",
+     "published": "2026-12-23T02:00:00+00:00",
+     "summary": "SPOILER ALERT: The following story contains details from the fourth and final episode of “Timberlake,” now streaming on Apple TV. Justin Timberlake has opened up about his struggles with alcohol that led to cheating allegations and his DUI "
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "Yg41OxNeJgo",
+    "title": "Watch How Justin Timberlake Addressed the Britney Spears Abortion in His New Documentary",
+    "channel": "Megyn Kelly",
+    "published": "2026-12-19T00:00:18Z",
+    "hours_since": 105,
+    "views": 169620,
+    "url": "https://www.youtube.com/watch?v=Yg41OxNeJgo",
+    "views_per_hour": 1615
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s4",
+   "label": "Charli XCX vs Sky Ferreira songwriting credits論争",
+   "artists": [
+    "Charli XCX",
+    "Sky Ferreira"
+   ],
+   "genre": "POP",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "Billboard",
+    "Complex",
+    "Consequence",
+    "NME",
+    "Rolling Stone",
+    "Variety"
+   ],
+   "n_outlets": 6,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 6,
+   "score": 6,
+   "latest": "2026-12-23T08:19:01+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Charli XCX responds to Sky Ferreira’s ‘Wuthering Heights’ songwriting credits claims: “It’s hurtful and destructive”",
+     "link": "https://www.nme.com/news/music/charli-xcx-responds-sky-ferreira-wuthering-heights-songwriting-credits-claims-hurtful-destructive-3979717",
+     "published": "2026-12-23T08:19:01+00:00",
+     "summary": "Ferreira has alleged that ‘Chains Of Love’ was largely based on material she had worked on years earlier The post Charli XCX responds to Sky Ferreira’s ‘Wuthering Heights’ songwriting credits claims: “It’s hurtful and destructive” appeared "
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Charli XCX Hits Back at Sky Ferreira’s Claims That ‘Wuthering Heights’ Song Lifts From Earlier Demo",
+     "link": "https://www.billboard.com/music/music-news/charli-xcx-sky-ferreira-wuthering-heights-allegations-1236412315/",
+     "published": "2026-12-23T05:30:21+00:00",
+     "summary": "Ferreira's social posts this week expand on her questions raised back in April."
+    },
+    {
+     "outlet": "Variety",
+     "title": "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
+     "link": "https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/",
+     "published": "2026-12-23T03:57:59+00:00",
+     "summary": "Charli xcx and Sky Ferreira engaged in a back-and-forth on Tuesday over original credits for the former’s “Wuthering Heights” soundtrack, with each party laying claim to the song “Chains of Love.” The dispute originated in April 2026 when F"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Charli XCX Responds to Sky Ferreira’s ‘Chains’ Missing Credits Claim: ‘It’s Hurtful and Destructive’",
+     "link": "https://www.rollingstone.com/music/music-news/charli-xcx-responds-sky-ferreira-chains-of-love-1235682581/",
+     "published": "2026-12-23T02:45:04+00:00",
+     "summary": "Fereirra alleged that “Chains of Love” on the Wuthering Heights soundtrack was based largely on her old demos"
+    },
+    {
+     "outlet": "Complex",
+     "title": "Charli XCX Responds to Sky Ferreira's Latest 'Wuthering Heights' Soundtrack Claims",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU1dhYnV5akh5SWdMb004NkJERGc4MjJtSkVvRnRrNlQ5cko5VDk3bHB0Y3hXT2hpaGhoek1GRWFnQl90TDljZXJzQXJOTEFscmFTRGY0RVJfX3kyb2o2MVlubzc1M1FJNlhNMXVuNS1uZ0lFVEhRVGozNmF6Uzc3UEY2TWdkM1MwUDlZenN6YUFVaDF6SXNqNXRlanRsRnBrdDF1Rg?oc=5",
+     "published": "2026-12-23T02:40:01+00:00",
+     "summary": "Charli XCX Responds to Sky Ferreira's Latest 'Wuthering Heights' Soundtrack Claims Complex"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Sky Ferreira Claims Charli XCX’s ‘Chains of Love’ Was Based on Her Old Demos",
+     "link": "https://www.rollingstone.com/music/music-news/sky-ferreira-charli-xcx-chains-of-love-demo-1235682294/",
+     "published": "2026-12-22T22:39:09+00:00",
+     "summary": "Ferreira renewed allegations that she wasn't properly credited for her Wuthering Heights contributions, and claimed she was \"treated like garbage\""
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated]",
+     "link": "https://consequence.net/2026/12/sky-ferreira-blasts-charli-xcx-wuthering-hieghts/",
+     "published": "2026-12-22T21:37:18+00:00",
+     "summary": "Ferriera also posted audio snippets, lyric drafts, and what seem to be private texts between her and Charli XCX to back up her claims. Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated] Jo"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s18",
+   "label": "Clint Eastwood death at 96",
+   "artists": [],
+   "genre": "Other",
+   "kind": "death",
+   "talk": 0,
+   "outlets": [
+    "AP通信",
+    "BBC",
+    "Billboard",
+    "CNN",
+    "Complex",
+    "Consequence"
+   ],
+   "n_outlets": 6,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "AP通信",
+    "BBC",
+    "CNN"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 6,
+   "score": 9,
+   "latest": "2026-12-23T07:01:00+00:00",
+   "articles": [
+    {
+     "outlet": "AP通信",
+     "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlRiSHVJWGhCV0RuU2FTSW8wcjZOSEJBRzRTR2l1MkFSNl84bGxiaFo1dV9FWmdpNnZMRjJsLURxS2pLREVtSHZmU1JYZkFzcFYzQ0liem9ZY3FSMlJIWUNGTFp5STNoSHRqV2VDeUNlWWNXLVpxeUlZNURVc0VONzBFOS16Zw?oc=5",
+     "published": "2026-12-23T07:01:00+00:00",
+     "summary": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96 AP News"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+     "link": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T05:21:15+00:00",
+     "summary": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar."
+    },
+    {
+     "outlet": "Complex",
+     "title": "Hollywood Legend Clint Eastwood Dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PVkY3VXBZQWlCbmVScG5uWWRRUXZrbXBSdzZPRWVLcTNacWVqdGg2c0VxWGJqV3dONWhnM3hvU3Vrblg2MTBoT0ZlN2tDazZBck5KZFhYcE9kUURNTEV5aW1ZWXVkcHl2U25FV2pFMFBaTUlBaXVET3ZNZw?oc=5",
+     "published": "2026-12-23T05:08:21+00:00",
+     "summary": "Hollywood Legend Clint Eastwood Dies at 96 Complex"
+    },
+    {
+     "outlet": "BBC",
+     "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+     "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T04:51:32+00:00",
+     "summary": "Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes."
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Hollywood Pays Tribute to Clint Eastwood: “He Made Some of the Best Movies of the Past 55 Years”",
+     "link": "https://consequence.net/2026/12/clint-eastwood-tributes/",
+     "published": "2026-12-23T03:31:19+00:00",
+     "summary": "Arnold Schwarzenegger, Steven Spielberg, Emmy Rossum, and more have honored the late actor and director. Hollywood Pays Tribute to Clint Eastwood: “He Made Some of the Best Movies of the Past 55 Years” Consequence Staff"
+    },
+    {
+     "outlet": "BBC",
+     "title": "In pictures: Clint Eastwood's life on screen and off",
+     "link": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T02:35:21+00:00",
+     "summary": "See images from his most famous films and a life that took him from the Oscars to the White House."
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Inside Clint Eastwood’s Low-Key, Lifelong Musical Career",
+     "link": "https://www.billboard.com/music/music-news/clint-eastwood-dead-music-history-8528875/",
+     "published": "2026-12-23T02:33:54+00:00",
+     "summary": "Eastwood’s professional musical career began, much like his ascent to stardom, with Rawhide ."
+    },
+    {
+     "outlet": "BBC",
+     "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+     "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T02:27:39+00:00",
+     "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Clint Eastwood, Iconic Movie Star & Oscar-Winning Director, Dies at 96",
+     "link": "https://www.billboard.com/culture/tv-film/clint-eastwood-death-1236412278/",
+     "published": "2026-12-23T02:20:54+00:00",
+     "summary": "The Hollywood legend also scored a Hot Country Songs chart-topper and often contributed music to his own movies."
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Clint Eastwood, Hollywood’s Defining Antihero and Director, Dead at 96",
+     "link": "https://consequence.net/2026/12/clint-eastwood-dead/",
+     "published": "2026-12-23T01:50:34+00:00",
+     "summary": "Eastwood worked in Hollywood for over seven decades and was an acclaimed star on both sides of the camera. Clint Eastwood, Hollywood’s Defining Antihero and Director, Dead at 96 Carys Anderson"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s17",
+   "label": "50 Cent drug possession conviction pardoned",
+   "artists": [
+    "50 Cent"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 1,
+   "outlets": [
+    "BBC",
+    "HotNewHipHop",
+    "Rolling Stone",
+    "Vibe",
+    "XXL"
+   ],
+   "n_outlets": 5,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 5,
+   "score": 6,
+   "latest": "2026-12-22T22:37:13+00:00",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+     "link": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T22:37:13+00:00",
+     "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career."
+    },
+    {
+     "outlet": "Vibe",
+     "title": "50 Cent’s Drug Possession Conviction Pardoned by New York Governor",
+     "link": "https://www.vibe.com/news/entertainment/50-cent-drug-charges-pardoned-new-york-governor-1235208625/",
+     "published": "2026-12-22T22:27:16+00:00",
+     "summary": "The rapper thanked Kathy Hochul “for recognizing that mistakes made more than three decades ago do not define the person I am today”"
+    },
+    {
+     "outlet": "XXL",
+     "title": "50 Cent Granted Pardon for Years-Old Drug Possession Convictions",
+     "link": "https://www.xxlmag.com/50-cent-pardon-drug-possession-convictions/",
+     "published": "2026-12-22T20:12:18+00:00",
+     "summary": "50 was convicted of criminal possession and attempted criminal sale of a controlled substance 32 years ago. Continue reading…"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "50 Cent’s Drug Possession Conviction Pardoned by New York Governor",
+     "link": "https://www.rollingstone.com/music/music-news/50-cent-pardoned-drug-charges-new-york-governor-1235681807/",
+     "published": "2026-12-22T18:36:36+00:00",
+     "summary": "The rapper thanked Kathy Hochul “for recognizing that mistakes made more than three decades ago do not define the person I am today”"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "50 Cent Receives Drug Possession Conviction Pardon 32 Years After Initial Arrest",
+     "link": "https://www.hotnewhiphop.com/1018787-50-cent-drug-possession-pardon",
+     "published": "2026-12-22T18:20:27+00:00",
+     "summary": "When 50 Cent was just a teenager, he got hit with a drug possession conviction, which has since been pardoned. The post 50 Cent Receives Drug Possession Conviction Pardon 32 Years After Initial Arrest appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "Cf2LPnU3M8U",
+    "title": "Governor Kathy Hochul just pardoned 50 Cent, and unlike Donald Trump, who freed a former president",
+    "channel": "Real Awais",
+    "published": "2026-12-23T00:45:23Z",
+    "hours_since": 8,
+    "views": 47373,
+    "url": "https://www.youtube.com/watch?v=Cf2LPnU3M8U",
+    "views_per_hour": 5922
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s16",
+   "label": "Shyne drug conviction pardon by New York Governor",
+   "artists": [
+    "Shyne"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 1,
+   "outlets": [
+    "Billboard",
+    "Complex",
+    "Rolling Stone",
+    "XXL"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 4,
+   "score": 4,
+   "latest": "2026-12-23T01:51:42+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Shyne Pardoned by New York Governor 25 Years After Prison Sentence for Nightclub Shooting: ‘I Am Deeply Grateful’",
+     "link": "https://www.billboard.com/music/rb-hip-hop/shyne-pardoned-new-york-governor-nightclub-shooting-1236412257/",
+     "published": "2026-12-23T01:51:42+00:00",
+     "summary": "The rapper expressed his gratitude to the governor, saying the pardon \"lifts a tremendous burden\" from him."
+    },
+    {
+     "outlet": "XXL",
+     "title": "Shyne Receives Pardon for 1999 Nightclub Shooting 25+ Years Later",
+     "link": "https://www.xxlmag.com/shyne-pardoned-1999-nightclub-shooting/",
+     "published": "2026-12-23T00:59:49+00:00",
+     "summary": "Shyne is no longer a Bad Boy, thanks to pardon. Continue reading…"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’",
+     "link": "https://www.rollingstone.com/music/music-news/moses-shyne-barrow-pardoned-governor-kathy-hochul-1235682451/",
+     "published": "2026-12-23T00:22:42+00:00",
+     "summary": "The former rapper was 23 when he was convicted of firing a gun in a packed New York City nightclub in 1999"
+    },
+    {
+     "outlet": "Complex",
+     "title": "Shyne Pardoned By New York Governor, 25 Years After He Was Sentenced To Prison",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnFrNVF3c3ZvbkdNQVRqOGVYQlNuWDFsdDNacElCbUJ5WkFFNE44SVRNeFR6cGdwcnJjalFiNnZhWlU2Y0tjRmE0eWJtZDcwbTFOc2c5S05xZWFKSnpvVV9URmdZMFBoRXdFSk9ha3VCMTk5Q3MzM3lCMGRuTlRqNA?oc=5",
+     "published": "2026-12-23T00:21:37+00:00",
+     "summary": "Shyne Pardoned By New York Governor, 25 Years After He Was Sentenced To Prison Complex"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "Tp-G5wFZF_A",
+    "title": "SHYNE RECEIVEs Pardon  For infamous1999  Night club shooting",
+    "channel": "DOWN 2 EARTH  NetWork",
+    "published": "2026-12-22T12:28:40Z",
+    "hours_since": 20,
+    "views": 16997,
+    "url": "https://www.youtube.com/watch?v=Tp-G5wFZF_A",
+    "views_per_hour": 850
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s10",
+   "label": "Olivia Rodrigo女性の身体的自由について言及",
+   "artists": [
+    "Olivia Rodrigo"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "NME",
+    "NME Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-23T03:00:32+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "オリヴィア・ロドリゴ、アメリカでは90年代のほうが現在よりも身体の自己決定権が大きかったと語る",
+     "link": "https://nme-jp.com/news/175557/",
+     "published": "2026-12-23T03:00:32+00:00",
+     "summary": "オリヴィア・ロドリゴはアメリカにおいて性と生殖に関する権利が後退していることについて女性は1990年代のほうが現在よりも身体の自己決定権が大きかったと語っている。"
+    },
+    {
+     "outlet": "NME",
+     "title": "Olivia Rodrigo says “women had more autonomy and rights over their bodies in America in the ’90s” than they do today",
+     "link": "https://www.nme.com/news/music/olivia-rodrigo-women-more-autonomy-rights-bodies-america-90s-than-today-3979650",
+     "published": "2026-12-22T13:18:06+00:00",
+     "summary": "“It’s really crazy that my mother had more rights than I get to enjoy today in America” The post Olivia Rodrigo says “women had more autonomy and rights over their bodies in America in the ’90s” than they do today appeared first on NME ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s62",
+   "label": "London Mayor Sadiq Khan nightlife licensing policy",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "business",
+   "talk": 2,
+   "outlets": [
+    "DJ Mag",
+    "Mixmag"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-22T15:06:09+00:00",
+   "articles": [
+    {
+     "outlet": "DJ Mag",
+     "title": "New pro-nightlife licensing policy launched by London Mayor Sadiq Khan",
+     "link": "https://djmag.com/news/new-pro-nightlife-licensing-policy-launched-london-mayor-sadiq-khan",
+     "published": "2026-12-22T15:06:09+00:00",
+     "summary": "The new Strategic Licensing Policy is the \"biggest licensing reforms London has seen in a generation\""
+    },
+    {
+     "outlet": "Mixmag",
+     "title": "Sadiq Khan introduces new London-wide nightlife licensing policy",
+     "link": "https://mixmag.net/read/sadiq-khan-introduces-new-london-wide-nightlife-licensing-policy-news",
+     "published": "2026-12-22T14:23:00+00:00",
+     "summary": "All councils will now follow the same strategic guidelines around nightlife as set by London City Hall Continue reading..."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s30",
+   "label": "Meek Mill DJ Akademiks diss track「AK-47」",
+   "artists": [
+    "Meek Mill"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T20:09:02+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Meek Mill Hits DJ Akademiks With New Diss Track “AK-47”: Listen To The Preview",
+     "link": "https://www.hotnewhiphop.com/1018799-meek-mill-dj-akademiks-diss-track-ak-47",
+     "published": "2026-12-22T20:09:02+00:00",
+     "summary": "Meek Mill has had it out for DJ Akademiks for a while, and on Friday, he will be releasing a diss track called \"AK-47.\" The post Meek Mill Hits DJ Akademiks With New Diss Track “AK-47”: Listen To The Preview appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s39",
+   "label": "Sexyy Red physical abuse pregnancy experience語る",
+   "artists": [
+    "Sexyy Red"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T16:27:52+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Sexyy Red Shares Disturbing Details Of Physical Abuse She Experienced While Pregnant",
+     "link": "https://www.hotnewhiphop.com/1018782-sexyy-red-abuse-pregnancy",
+     "published": "2026-12-22T16:27:52+00:00",
+     "summary": "Sexyy Red allegedly suffered physical abuse during her pregnancy, and now, she is sharing her story with the world. The post Sexyy Red Shares Disturbing Details Of Physical Abuse She Experienced While Pregnant appeared first on HotNewHipHop"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s60",
+   "label": "Dom Dolla AI-generated music Beatport statement",
+   "artists": [
+    "Dom Dolla"
+   ],
+   "genre": "Dance",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "Your EDM"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T12:33:05+00:00",
+   "articles": [
+    {
+     "outlet": "Your EDM",
+     "title": "Dom Dolla Speaks Out Against AI-Generated Music on Beatport",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQnJXQjBvNU1lMWZTN1ItNjVwdkZRMDZBYVk3QjlCRHVpdVgyZjZaT3I1c1JGdlVzaTFoTnMyX2QyV2FtQnJkemRjNXdIdndGYUVQclhOd0M4RTgzOGY2RzgzclpHVzJ5NXdwNkR5TEpyeEJIYklocU5tdU9OeXZaT3pLNV9IQlVqS0Z1TGVsS3R2Y09uZURXbGVScw?oc=5",
+     "published": "2026-12-22T12:33:05+00:00",
+     "summary": "Dom Dolla Speaks Out Against AI-Generated Music on Beatport Your EDM"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s51",
+   "label": "Chairlift Patrick Wimberly ALBM digital album format",
+   "artists": [
+    "Chairlift"
+   ],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 2,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T10:26:46+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Chairlift’s Patrick Wimberly launches new digital album format, ALBM: “We’re solving a creative problem that comes with economic upside”",
+     "link": "https://www.nme.com/news/music/chairlift-patrick-wimberly-new-digital-album-format-albm-3979620",
+     "published": "2026-12-22T10:26:46+00:00",
+     "summary": "The musician/producer believes “it’s a dramatically better way to experience an album on your phone” The post Chairlift’s Patrick Wimberly launches new digital album format, ALBM: “We’re solving a creative problem that comes with economic u"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s31",
+   "label": "Offset death rapping philosophy語る",
+   "artists": [
+    "Offset"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-23T04:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Offset Explains Why He Won’t Rap About His Own Death",
+     "link": "https://allhiphop.com/news/offset-lyrics-death-mothers-advice/",
+     "published": "2026-12-23T04:30:00+00:00",
+     "summary": "Offset remembers the dreams he put in his early songs and the warning from his mother that still guides him in the studio."
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Offset Reveals Why He Won’t Rap About Death In His Music",
+     "link": "https://www.hotnewhiphop.com/1018784-offset-death-raps",
+     "published": "2026-12-22T17:00:03+00:00",
+     "summary": "Offset was on the latest episode of \"Friends Keep Secrets\" and offered some information pertaining to his philosophy. The post Offset Reveals Why He Won’t Rap About Death In His Music appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s9",
+   "label": "Frost Children & Kim Petras EP「FC vs. KP」リリース",
+   "artists": [
+    "Frost Children",
+    "Kim Petras"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "NME Japan",
+    "Pitchfork",
+    "The Fader"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2026-12-23T04:00:51+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "フロスト・チルドレン＆キム・ペトラス、3曲を収録したEPをサプライズでリリース",
+     "link": "https://nme-jp.com/news/175562/",
+     "published": "2026-12-23T04:00:51+00:00",
+     "summary": "フロスト・チルドレンとキム・ペトラスは3曲を収録したEP『FC vs. KP』を現地時間12月22日にリリースしている。"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Frost Children and Kim Petras Link Up for New EP",
+     "link": "https://pitchfork.com/story/frost-children-and-kim-petras-link-up-for-new-ep/",
+     "published": "2026-12-22T17:26:14+00:00",
+     "summary": "The three-track FC vs. KP is out now"
+    },
+    {
+     "outlet": "The Fader",
+     "title": "Kim Petras and Frost Children surprise drop new EP FC vs. KP",
+     "link": "https://www.thefader.com/2026/12/22/kim-petras-frost-children-surprise-ep-fc-vs-kp",
+     "published": "2026-12-22T13:11:51-05:00",
+     "summary": "The joint release follows Frost Children’s extensive production work on Detour and the trio’s 2025 collab “RADIO.”"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s33",
+   "label": "Jaz The Rapper Global Reset battles about",
+   "artists": [
+    "Jaz The Rapper"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-23T06:00:10+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Jaz The Rapper Says Global Reset Should Have Kept Three Battles",
+     "link": "https://allhiphop.com/news/jaz-the-rapper-says-global-reset-should-have-kept-three-battles/",
+     "published": "2026-12-23T06:00:10+00:00",
+     "summary": "Jaz The Rapper says three New York battles could have gone ahead after her withdrawal from the postponed Global Reset event."
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "J9ivsT0e7Zg",
+    "title": "Jaz The Rapper addresses Global Reset for the first time | Almost A pod",
+    "channel": "Last Second Sea",
+    "published": "2026-12-22T14:00:10Z",
+    "hours_since": 19,
+    "views": 22810,
+    "url": "https://www.youtube.com/watch?v=J9ivsT0e7Zg",
+    "views_per_hour": 1201
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s13",
+   "label": "Jill Scott新しいパートナーについて語る",
+   "artists": [
+    "Jill Scott"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-23T05:00:48+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Jill Scott Confirms She Has A Partner After CBS Clip About Life Alone",
+     "link": "https://allhiphop.com/news/jill-scott-partner-cbs-life-alone/",
+     "published": "2026-12-23T05:00:48+00:00",
+     "summary": "Jill Scott answers viewers who took her remarks about living alone to mean the Philadelphia singer no longer believes in love."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s32",
+   "label": "Daylyt Eminem rhyme trick battle rapで使用",
+   "artists": [
+    "Daylyt"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-23T04:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Daylyt Breaks Down The Eminem Rhyme Trick He Brought To Battles",
+     "link": "https://allhiphop.com/news/daylyt-eminem-word-morphing-battle-rap/",
+     "published": "2026-12-23T04:00:00+00:00",
+     "summary": "Daylyt explains how Eminem switches sounds without breaking the rhyme and why he borrowed that trick for battle rap."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s34",
+   "label": "Nick Cannon Trump meeting skipping reason",
+   "artists": [
+    "Nick Cannon"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-23T02:30:51+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Nick Cannon Explains Why He’d Skip A Trump Meeting With Bill Maher",
+     "link": "https://allhiphop.com/news/nick-cannon-explains-why-hed-skip-a-trump-meeting-with-bill-maher/",
+     "published": "2026-12-23T02:30:51+00:00",
+     "summary": "Nick Cannon recalls Donald Trump's rap connections and explains to Bill Maher why he would turn down an invitation to meet him."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s37",
+   "label": "La La Anthony men dating work ethic語る",
+   "artists": [
+    "La La Anthony"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-23T01:02:40+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "La La Anthony Says Men Aren't 'Putting the Work In' While Dating",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc0l6dXlnRDFJV0FhcXBsTnVKRzJZQVVSdnpfZ2JsTGNBc2E2NkNDdld2SWlUN3JRb3hJTzhGYkU2bnRkaElyQkRQUUxqZzJCblBvLTd1ZjFzSjRGVDMxTVVTanVlOF9yX0wtX2FHMUNCd2xrRzVnMmZHR21tNXM3a21GRWZ3alJWcnlwV2xmWDgwRVNEaGZrQ1NZZTIwUzF6RzVIZnNPUE8?oc=5",
+     "published": "2026-12-23T01:02:40+00:00",
+     "summary": "La La Anthony Says Men Aren't 'Putting the Work In' While Dating Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s35",
+   "label": "Westside Gunn solo career pause new project",
+   "artists": [
+    "Westside Gunn"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "announcement",
+   "talk": 1,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T23:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Westside Gunn Puts Solo Career On Pause And Reveals New Creative Endeavor",
+     "link": "https://www.hotnewhiphop.com/1018793-westside-gunn-new-music-solo-career-over",
+     "published": "2026-12-22T23:00:00+00:00",
+     "summary": "Westside Gunn recently did an interview with Elsie not Elise, where he revealed what's next for him after \"HEELMATIC.\" The post Westside Gunn Puts Solo Career On Pause And Reveals New Creative Endeavor appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s40",
+   "label": "Monica ex Shannon Brown schizophrenia prayer request",
+   "artists": [
+    "Monica"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T19:40:36+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Monica Says Ex Shannon Brown Has Schizophrenia, Asks for Prayers After Instagram Rant",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQmUzVU9DaW53N0l5aXBkVHdyMjQ3YkJROTlRcFBwUDFZZFJ4Wi0yYXlvalB1SzFFRXNnWUZQSnpCQi1DZk1mR18yNWZ0U0NFeExoLWdLMEpZbzQ3aHl0RUp4bmVRUUJlN2R6ams2X3gyZE4yTGcxS3V0RXJ3VG9yakJyRTlvTExadnVB?oc=5",
+     "published": "2026-12-22T19:40:36+00:00",
+     "summary": "Monica Says Ex Shannon Brown Has Schizophrenia, Asks for Prayers After Instagram Rant Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s36",
+   "label": "Meek Mill producer stops sending beats reason",
+   "artists": [
+    "Meek Mill"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T17:31:39+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Meek Mill Says Producer Stopped Sending Him Hits Because He ‘Got 2 Baby Moms Now’",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaWNrd0stTFJ0REJYc0s3N21nVURyX1Radkd1SHlVdmgzX0dGa2J0d0E2QlFsOVc4cFdyTHJ2VzJkZlRZMzVRSmZNaFppM1J0ejRyMUI4QU96MWJLZmN3ZTdDLS16NzNyblkzMzFfTEVKdzNNV3JTMGNsZXpVcmhOSWJXQ3FoQQ?oc=5",
+     "published": "2026-12-22T17:31:39+00:00",
+     "summary": "Meek Mill Says Producer Stopped Sending Him Hits Because He ‘Got 2 Baby Moms Now’ Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s41",
+   "label": "Alyssa Scott Nick Cannon therapy after callout",
+   "artists": [
+    "Alyssa Scott"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T15:44:05+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Alyssa Scott Opens Up About Therapy With Nick Cannon After Calling Him Out Over Daughter",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVVjWWlYekVWZS1PdkxldXNWQ1g3aFlzNlcxVjhZbkZNU0xSQ0tIcmlUTW1qVnBDX1BlR3E5WmdzWF9UZFZYNWR2amNpa2ZYNWZCQjZ0NmVvbm4xXzcyOGt2blZ5RHBUVkdza0pQV1VPSklhSzRnVll2a2ltdm9ZNUczQjNtQnFncGdEQ1YzX2ZGSmJJVXpF?oc=5",
+     "published": "2026-12-22T15:44:05+00:00",
+     "summary": "Alyssa Scott Opens Up About Therapy With Nick Cannon After Calling Him Out Over Daughter Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s27",
+   "label": "Phoebe Bridgers old songs about Ryan Adams",
+   "artists": [
+    "Phoebe Bridgers"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T15:40:12+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Phoebe Bridgers says performing her old songs “feels like singing about a kid’s life” as she makes dig at Ryan Adams",
+     "link": "https://www.nme.com/news/music/phoebe-bridgers-says-performing-her-old-songs-feels-like-im-singing-about-a-kids-life-3979671",
+     "published": "2026-12-22T15:40:12+00:00",
+     "summary": "She seemingly commented on her ex's engagement when referring to \"the guy I wrote ‘Motion Sickness’ about\" The post Phoebe Bridgers says performing her old songs “feels like singing about a kid’s life” as she makes dig at Ryan Adams appeare"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s42",
+   "label": "Cara Delevingne songs shaped life interview",
+   "artists": [
+    "Cara Delevingne"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Rolling Stone"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T14:03:52+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Cara Delevingne Shares the Songs That Shaped Her Life: ‘I Hate Boxes, It’s Not My Shape’",
+     "link": "https://www.rollingstone.com/music/music-news/cara-delevingne-life-in-top-songs-video-1235681405/",
+     "published": "2026-12-22T14:03:52+00:00",
+     "summary": "The Beatles, Cat Stevens, Spice Girls, Eminem, and Notorious B.I.G. are among the artists who made the model/actor/musician’s list"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s65",
+   "label": "Silva Bumpa and Kepler Team Up on New Single ‘Test Us’",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Your EDM"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T19:16:58+00:00",
+   "articles": [
+    {
+     "outlet": "Your EDM",
+     "title": "Silva Bumpa and Kepler Team Up on New Single ‘Test Us’",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmdhVjV2RUJWQXFnalUxTEZ1OVktbHVTZTNxSHNuZmEzQXNiUC1aYjAtdDlPandVOE9iU0tTekxRNGVSQmZRMS1aX2ppVG80Q19NNF9UNHRsR0szaWVhZVVqSE1tc19XOUZ0V0tPMnlfOTBoT0RwaUw2VmJ1VERBazVWUS1aSGYyM2hsU1E4RHlidw?oc=5",
+     "published": "2026-12-22T19:16:58+00:00",
+     "summary": "Silva Bumpa and Kepler Team Up on New Single ‘Test Us’ Your EDM"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s57",
+   "label": "Justice GTA VI score number 1 dance albums",
+   "artists": [
+    "Justice"
+   ],
+   "genre": "Dance",
+   "kind": "chart",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T16:49:25+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Justice’s ‘Grand Theft Auto VI’ Score Debuts at No. 1 on Top Dance Albums Chart",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEUtYko0M3h3QWhTSUM0azR5clZjdXU3Y0Jnai1FMVNQZVlOTklwaWhXN3NpVmVQU3lsT19yVjJVZUV5YUEzdjc0dVhEUGNsakJPbDNrWXAxUlFDdFBJX0RBNFdlTWU5OWJ6ckUwX1NkNk85T2tpU01KY1pvVVJ4QnFIcFZYZkwyZWRvTDYtRmFXTGJVWXZLVUpOWk1ZS1dmWjZwSk5XTHRrMVZ6cnp6aHJJUQ?oc=5",
+     "published": "2026-12-22T16:49:25+00:00",
+     "summary": "Justice’s ‘Grand Theft Auto VI’ Score Debuts at No. 1 on Top Dance Albums Chart Billboard"
+    }
+   ],
+   "chart": [
+    {
+     "id": "-Hi8eywg9cE",
+     "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
+     "channel": "Justice - Topic",
+     "published": "2026-12-12T00:53:19Z",
+     "hours_since": 272,
+     "views": 4806348,
+     "url": "https://www.youtube.com/watch?v=-Hi8eywg9cE",
+     "region": "GB",
+     "rank": 18
+    },
+    {
+     "id": "-Hi8eywg9cE",
+     "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
+     "channel": "Justice - Topic",
+     "published": "2026-12-12T00:53:19Z",
+     "hours_since": 272,
+     "views": 4806348,
+     "url": "https://www.youtube.com/watch?v=-Hi8eywg9cE",
+     "region": "US",
+     "rank": 30
+    }
+   ],
+   "video": {
+    "id": "-Hi8eywg9cE",
+    "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
+    "channel": "Justice - Topic",
+    "published": "2026-12-12T00:53:19Z",
+    "hours_since": 272,
+    "views": 4806348,
+    "url": "https://www.youtube.com/watch?v=-Hi8eywg9cE",
+    "region": "GB",
+    "rank": 18
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s6",
+   "label": "Bon Jovi 9年ぶり来日公演決定",
+   "artists": [
+    "Bon Jovi"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "MUSIC LIFE CLUB",
+    "NME Japan",
+    "USENの音楽情報サイト",
+    "山陽新聞"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [
+    "MUSIC LIFE CLUB",
+    "NME Japan",
+    "USENの音楽情報サイト",
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-23T07:22:17+00:00",
+   "articles": [
+    {
+     "outlet": "USENの音楽情報サイト",
+     "title": "ボン・ジョヴィ、来日記念リリース第2弾として「7インチ紙ジャケット仕様CD」6タイトルと『オール・タイム・ベスト 1984-2024』アナログ盤を2月に発売決定",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQWlA4dmJ0dnRMZWVZbl9jcGVINnhZUkN2eDV5YkdxbTdnQ2xhN0xWMTBqQjkwb2VQTUU1VWJGVHM3VzVVNGhmQndUTFhoV0NZZnBGSWprdFQ5aDRjTzd6RERjX2ZwOHNuaFE?oc=5",
+     "published": "2026-12-23T07:22:17+00:00",
+     "summary": "ボン・ジョヴィ、来日記念リリース第2弾として「7インチ紙ジャケット仕様CD」6タイトルと『オール・タイム・ベスト 1984-2024』アナログ盤を2月に発売決定 USENの音楽情報サイト"
+    },
+    {
+     "outlet": "山陽新聞",
+     "title": "ボン・ジョヴィ、9年ぶり来日公演決定 声帯手術から奇跡の復活、来年2月に東京ドーム2Days",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sQkVIUU1QaklwalZIZklBdTRDR1ZMYl9pUVZVVUd4TW9fV2dfUVRJVFFFcVBvem51UGlTdkxiUjdnQ2hCTUE0RXBWeFVRVFFOMWxVS0k2RVRNcWFmMWJIN19EM1lGeXRwLVJYTFhMWTBYMzg?oc=5",
+     "published": "2026-12-22T19:43:05+00:00",
+     "summary": "ボン・ジョヴィ、9年ぶり来日公演決定 声帯手術から奇跡の復活、来年2月に東京ドーム2Days 山陽新聞"
+    },
+    {
+     "outlet": "MUSIC LIFE CLUB",
+     "title": "ボン・ジョヴィ来日記念リリース第2弾は7インチ紙ジャケ仕様CD6タイトルと『オール・タイム・ベスト 1984-2024』アナログ盤",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QcEpPcmdLNVA4QzZUTVhieWR4MXVJbnNmUW9aZjBEcUdKeGxsSHZjbDBUZm9PQk1Hd1E1V0FXenJtbWlOd0RMVjAyUUUyajVmQ0Y1OU1raU9EX1BkMkU5dE9R?oc=5",
+     "published": "2026-12-22T09:24:02+00:00",
+     "summary": "ボン・ジョヴィ来日記念リリース第2弾は7インチ紙ジャケ仕様CD6タイトルと『オール・タイム・ベスト 1984-2024』アナログ盤 MUSIC LIFE CLUB"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "ボン・ジョヴィ、6タイトルの7インチ紙ジャケット仕様CD＆ベスト盤のアナログ盤が発売決定",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1LTW5td01zY056NVRmMTNoVUxhZVhJTEhmR3BicEpBNmRHVkJoRzc3TzlGM294ZDJteHNmYlpQYzl5T3pjSmc?oc=5",
+     "published": "2026-12-22T09:00:48+00:00",
+     "summary": "ボン・ジョヴィ、6タイトルの7インチ紙ジャケット仕様CD＆ベスト盤のアナログ盤が発売決定 NME Japan"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s26",
+   "label": "MEGADETH Farewell Japan Tour来日記念ベスト盤リリース",
+   "artists": [
+    "MEGADETH"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "激ロック"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "激ロック"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-22T09:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "激ロック",
+     "title": "MEGADETH、来日記念ベスト盤『Fast Hits』2/10リリース！ゲキクロでは2月のフェアウェル・ジャパン・ツアーに向け公式バンド・マーチ予約受付開始！\"Budokan\"デザインのバンドTシャツやパーカーなど全50型がラインナップ！ご予約は1/4（月）23:59まで！",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4bVNhQXJfeGdMTUZSOFMxT3RIYUc3S3pXQ2dyS2xpXzVfM1BVclMtZzA1VHV3U3lVcEFRYW5qcEZqOHM2aUpUY2lxb3dNd01vREVlY3JyejBkZXViWDE1bmlEdHdTWU9HcVgweEtoV094QQ?oc=5",
+     "published": "2026-12-22T09:00:00+00:00",
+     "summary": "MEGADETH、来日記念ベスト盤『Fast Hits』2/10リリース！ゲキクロでは2月のフェアウェル・ジャパン・ツアーに向け公式バンド・マーチ予約受付開始！\"Budokan\"デザインのバンドTシャツやパーカーなど全50型がラインナップ！ご予約は1/4（月）23:59まで！ 激ロック"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s25",
+   "label": "Karate & Codeine 2027年3月来日公演決定",
+   "artists": [
+    "Karate & Codeine"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "NME Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-22T07:00:41+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "カラテ＆コデイン、2027年3月に来日公演が決定",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8xZGJLd3BabWh2OVBZZXI5UVlqVXJnMUxtQUUyVGVuNmhtYlkzOFpwQ3N0UHV4WHA5bTJ6MmNoeng0MjFkd1E?oc=5",
+     "published": "2026-12-22T07:00:41+00:00",
+     "summary": "カラテ＆コデイン、2027年3月に来日公演が決定 NME Japan"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s14",
+   "label": "Solange「A Seat at the Table」10周年記念アーカイブ立ち上げ",
+   "artists": [
+    "Solange"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop",
+    "Pitchfork",
+    "Rolling Stone"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2026-12-23T03:30:28+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Solange Recalls Her Knees Bleeding After “A Seat At The Table” Shows",
+     "link": "https://allhiphop.com/news/solange-recalls-her-knees-bleeding-after-a-seat-at-the-table-shows/",
+     "published": "2026-12-23T03:30:28+00:00",
+     "summary": "Solange revisits the grueling journey behind her award-winning album with rare concert footage, photographs and reflections."
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Solange Launches Artistic ‘A Seat at the Table’ 10th Anniversary Site Featuring Reissues for Charity",
+     "link": "https://www.rollingstone.com/music/music-news/solange-a-seat-at-the-table-10-anniversary-reissues-charity-1235681688/",
+     "published": "2026-12-22T17:19:58+00:00",
+     "summary": "Artist will donate all of her royalties to “organizations dedicated to advancing research and providing support for people, specifically women of color, living with autoimmune diseases”"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Solange Launches A Seat at the Table Archive",
+     "link": "https://pitchfork.com/story/solange-launches-a-seat-at-the-table-archive/",
+     "published": "2026-12-22T15:20:10+00:00",
+     "summary": "“Seven States” arrives with never-before-seen performance clips, photos, and rehearsal videos"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s43",
+   "label": "New York Mayor Zohran Mamdani top 10 songs 2026",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "NME",
+    "NME Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-23T02:59:42+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "ニューヨーク市長のゾーラン・マムダニ、2026年の10曲を発表",
+     "link": "https://nme-jp.com/news/175554/",
+     "published": "2026-12-23T02:59:42+00:00",
+     "summary": "ニューヨーク市長のゾーラン・マムダニは2026年の10曲を発表している。"
+    },
+    {
+     "outlet": "NME",
+     "title": "Check out New York Mayor Zohran Mamdani’s top 10 songs of 2026",
+     "link": "https://www.nme.com/news/music/check-out-new-york-mayor-zohran-mamdanis-top-10-songs-of-2026-3979643",
+     "published": "2026-12-22T14:16:55+00:00",
+     "summary": "\"The city is a cacophony of noise, music, movement and expression,\" said Mamdani, who included tracks by the likes of Drake and Kim Petras The post Check out New York Mayor Zohran Mamdani’s top 10 songs of 2026 appeared first on NME ."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s48",
+   "label": "Best hip-hop songs 2026",
+   "artists": [],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "Vibe"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-22T19:14:20+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "The 10 Best Rap Songs of 2026: Staff Picks",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJZDljTENSNWt2NTFlQW1OTVlvcnhCNERWblJtYS0zOFMxYnVRZ05fTjVnNlNSc2ZzS0xvRjRiejlOcjF4Vkp5UXNfdUVOWTlmU1NEaUh3WFJmSkl0WDRYWFB3?oc=5",
+     "published": "2026-12-22T19:14:20+00:00",
+     "summary": "The 10 Best Rap Songs of 2026: Staff Picks Billboard"
+    },
+    {
+     "outlet": "Vibe",
+     "title": "The 26 Best Hip-Hop Songs of 2026",
+     "link": "https://www.vibe.com/lists/best-hip-hop-songs-2026/",
+     "published": "2026-12-22T16:30:47+00:00",
+     "summary": "Baby Keem and Kendrick Lamar compared notes on flirting, and French Montana and Max B gave the Knicks a championship anthem."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s47",
+   "label": "Best jazz albums 2026",
+   "artists": [],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "The Guardian"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-22T14:00:05+00:00",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "title": "The 10 best jazz albums of 2026",
+     "link": "https://www.theguardian.com/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
+     "published": "2026-12-22T14:00:05+00:00",
+     "summary": "Enrico Rava fuses improv and lyricism, Maria Schneider considers our noisy digital world and Julie Campiche’s jazz harp vaults genres • More on the best music of 2026 • More on the best culture of 2026 The UK-born bass virtuoso and 1960s Th"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s55",
+   "label": "Beatles album industry retrospective",
+   "artists": [],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-23T03:00:02+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "とある新入社員の最初の担当作品はザ・ビートルズのあの名作アルバムだった",
+     "link": "https://www.udiscovermusic.jp/columns/a-new-employees-first-assignment-was-that-classic-beatles-album",
+     "published": "2026-12-23T03:00:02+00:00",
+     "summary": "1980年代から20年以上にわたって東芝EMIの洋楽ディレクターを務め 俊一郎さんが、“吉野家七味”として音楽出版社フジパシフィックミュージックの公式noteにて連載を執筆中 The post とある新入社員の最初の担当作品はザ・ビートルズのあの名作アルバムだった appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s49",
+   "label": "Musicians died 2026 retrospective",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-23T02:39:09+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Gone But Not Forgotten: Musicians We Lost in 2026",
+     "link": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186/",
+     "published": "2026-12-23T02:39:09+00:00",
+     "summary": "From Dolly Parton and Don McLean to Frankie Valli, Mike Love and beyond, Billboard remembers the artists who left us this year."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s45",
+   "label": "Best concerts 2026 retrospective",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T19:50:49+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "The Best Concerts of 2026",
+     "link": "https://variety.com/lists/best-concerts-of-2026/",
+     "published": "2026-12-22T19:50:49+00:00",
+     "summary": "The only thing soaring higher than ticket prices this year: everyone’s hearts, once they got inside the building. The joy of seeing a favorite brilliant performer in the flesh is still arguably your best entertainment value, at (almost) any"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s53",
+   "label": "El Madrileño 5th anniversary retrospective",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "Consequence"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T18:26:30+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "“Tangana Did It First”: The Enduring Legacy of El Madrileño in the Eyes of Four Latin American Artists",
+     "link": "https://consequence.net/2026/12/c-tangana-el-madrileno-legacy-latin-america-interview/",
+     "published": "2026-12-22T18:26:30+00:00",
+     "summary": "Five years after its release, Jorge Drexler, Gepe, Conociendo Rusia, and Ed Maverick reflect on the album that reconciled musical tradition with contemporary pop. “Tangana Did It First”: The Enduring Legacy of El Madrileño in the Eyes of Fo"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s54",
+   "label": "Rosalía「Lux」Grammy contender campaign",
+   "artists": [
+    "Rosalía"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "Variety"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T16:51:19+00:00",
+   "articles": [
+    {
+     "outlet": "Variety",
+     "title": "Bringing Rosalía’s ‘Lux’ to the World: Inside the Elaborate Campaign That Helped Make a Complex Orchestral Album a Top Grammy Contender",
+     "link": "https://variety.com/2026/music/news/rosalia-lux-inside-the-campaign-1236982819/",
+     "published": "2026-12-22T16:51:19+00:00",
+     "summary": "Rosalía’s fourth album, “Lux,” is one of the most ambitious albums to arise in the realm of popular music in decades, if not ever. A challenging, symphonic album with lyrics based on the lives of female saints — and sung in 14 different lan"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s56",
+   "label": "Four Seasons「Sherry」chart history",
+   "artists": [
+    "Four Seasons"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-22T16:01:19+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Forever No. 1: The Four Seasons' \"Sherry\"",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSENRX3ZYUENRVmVjNlFuWld1Y19saXI3c0FRUDdfUVl1QzhxdUp6eDlUblk1OVlaVXlvcjhiR2djclAtWVpSUzh2cTlBRkI2ZGNzMEZ4RkphamxfQTZSWjA0RUs5elNITksyYmx4VHhnZXRKM2ZqLTFBSWtlWF9fYjRlVjlmSnlVM0pBdUdvTi0yTGNJRWNSejd6UFZ1UU5VN1doZUhJUlZiUjA?oc=5",
+     "published": "2026-12-22T16:01:19+00:00",
+     "summary": "Forever No. 1: The Four Seasons' \"Sherry\" Billboard"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s14",
+   "label": "Solange「A Seat at the Table」10周年記念アーカイブ立ち上げ",
+   "artists": [
+    "Solange"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop",
+    "Pitchfork",
+    "Rolling Stone"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2026-12-23T03:30:28+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Solange Recalls Her Knees Bleeding After “A Seat At The Table” Shows",
+     "link": "https://allhiphop.com/news/solange-recalls-her-knees-bleeding-after-a-seat-at-the-table-shows/",
+     "published": "2026-12-23T03:30:28+00:00",
+     "summary": "Solange revisits the grueling journey behind her award-winning album with rare concert footage, photographs and reflections."
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Solange Launches Artistic ‘A Seat at the Table’ 10th Anniversary Site Featuring Reissues for Charity",
+     "link": "https://www.rollingstone.com/music/music-news/solange-a-seat-at-the-table-10-anniversary-reissues-charity-1235681688/",
+     "published": "2026-12-22T17:19:58+00:00",
+     "summary": "Artist will donate all of her royalties to “organizations dedicated to advancing research and providing support for people, specifically women of color, living with autoimmune diseases”"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Solange Launches A Seat at the Table Archive",
+     "link": "https://pitchfork.com/story/solange-launches-a-seat-at-the-table-archive/",
+     "published": "2026-12-22T15:20:10+00:00",
+     "summary": "“Seven States” arrives with never-before-seen performance clips, photos, and rehearsal videos"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s8",
+   "label": "Sault surprise album「Untitled (Courage)」リリース",
+   "artists": [
+    "Sault"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "NME Japan",
+    "Pitchfork"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-23T05:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "ソー、ニュー・アルバム『アンタイトルド（カリッジ）』をサプライズでリリース",
+     "link": "https://nme-jp.com/news/175565/",
+     "published": "2026-12-23T05:00:00+00:00",
+     "summary": "ソーは通算14作目となるニュー・アルバム『アンタイトルド（カリッジ）』をサプライズで現地時間12月22日にリリースしている。"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Sault Return With Surprise Album Untitled (Courage)",
+     "link": "https://pitchfork.com/story/sault-return-with-surprise-album-untitled-courage/",
+     "published": "2026-12-22T16:30:31+00:00",
+     "summary": "It’s the collective’s second release of 2026"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s43",
+   "label": "New York Mayor Zohran Mamdani top 10 songs 2026",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "NME",
+    "NME Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-23T02:59:42+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "ニューヨーク市長のゾーラン・マムダニ、2026年の10曲を発表",
+     "link": "https://nme-jp.com/news/175554/",
+     "published": "2026-12-23T02:59:42+00:00",
+     "summary": "ニューヨーク市長のゾーラン・マムダニは2026年の10曲を発表している。"
+    },
+    {
+     "outlet": "NME",
+     "title": "Check out New York Mayor Zohran Mamdani’s top 10 songs of 2026",
+     "link": "https://www.nme.com/news/music/check-out-new-york-mayor-zohran-mamdanis-top-10-songs-of-2026-3979643",
+     "published": "2026-12-22T14:16:55+00:00",
+     "summary": "\"The city is a cacophony of noise, music, movement and expression,\" said Mamdani, who included tracks by the likes of Drake and Kim Petras The post Check out New York Mayor Zohran Mamdani’s top 10 songs of 2026 appeared first on NME ."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s20",
+   "label": "Tragedy Khadafi death at 55",
+   "artists": [
+    "Tragedy Khadafi"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "death",
+   "talk": 0,
+   "outlets": [
+    "Complex",
+    "XXL"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-22T23:09:17+00:00",
+   "articles": [
+    {
+     "outlet": "XXL",
+     "title": "Tragedy Khadafi Dead at 55, Havoc and Others Pay Tribute - Report",
+     "link": "https://www.xxlmag.com/tragedy-khadafi-dead-at-55/",
+     "published": "2026-12-22T23:09:17+00:00",
+     "summary": "R.I.P. to a QB legend. Continue reading…"
+    },
+    {
+     "outlet": "Complex",
+     "title": "Tragedy Khadafi, Queensbridge Rap Pioneer, Dies at 55",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YYWFfenhpdFpkbUZVZWJVazdaLUxMbFYzMjkwMlVBQnNmNmFJTWU1cW13ODZwQ2pNY2JqNUFTdmhjaHNUQ1BFMGFLeVVNb2RQNlZnd1phcURUbXNzY2p2YzZQbnk3SFhmSkxCZVBMVUxPOGNDMGc?oc=5",
+     "published": "2026-12-22T22:39:43+00:00",
+     "summary": "Tragedy Khadafi, Queensbridge Rap Pioneer, Dies at 55 Complex"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s23",
+   "label": "BTS André 3000 backstage session",
+   "artists": [
+    "BTS",
+    "André 3000"
+   ],
+   "genre": "POP",
+   "kind": "collab",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "Complex"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-22T22:21:37+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "BTS and André 3000 Link Up for a Backstage Dance Session",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM0lIMGtIcjdBLUt2QjUtM0JuWHdsYWMwc1puNUd4Zl9GZFUxZ0wzLUtidXJpaS05VWxJcEhhbUtKUWxyY3VHNlNHdHc2aElILVVxSU42QWQ0a2V6V3B2dy1vdlFhRmNxLXBkWXBSU2pwek5HSWhQX0FjUzBicDhJZTNyTnloZ29WUkE?oc=5",
+     "published": "2026-12-22T22:21:37+00:00",
+     "summary": "BTS and André 3000 Link Up for a Backstage Dance Session Complex"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "André 3000 Has BTS Shaking It Like a Polaroid Picture in New ‘Hey Ya!’-Soundtracked TikTok",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaTUtU0dpc2NBUXNCMlZ3ZUNmQXFLTjZROXJiaGNaemlyaUMxeUlLR1JSTWx1UDFEaXEzMzRWbkFJemJweks3d0w3V1RuU05IeFBOUWUtTnpIZnlrYzYtaDdxcF9VUVBwX3h3OUZ1OGVHc0VoazRiSExuZ1dwV1NKb1JJdXptYXllNEE?oc=5",
+     "published": "2026-12-22T22:21:11+00:00",
+     "summary": "André 3000 Has BTS Shaking It Like a Polaroid Picture in New ‘Hey Ya!’-Soundtracked TikTok Billboard"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s48",
+   "label": "Best hip-hop songs 2026",
+   "artists": [],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "Vibe"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-22T19:14:20+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "The 10 Best Rap Songs of 2026: Staff Picks",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJZDljTENSNWt2NTFlQW1OTVlvcnhCNERWblJtYS0zOFMxYnVRZ05fTjVnNlNSc2ZzS0xvRjRiejlOcjF4Vkp5UXNfdUVOWTlmU1NEaUh3WFJmSkl0WDRYWFB3?oc=5",
+     "published": "2026-12-22T19:14:20+00:00",
+     "summary": "The 10 Best Rap Songs of 2026: Staff Picks Billboard"
+    },
+    {
+     "outlet": "Vibe",
+     "title": "The 26 Best Hip-Hop Songs of 2026",
+     "link": "https://www.vibe.com/lists/best-hip-hop-songs-2026/",
+     "published": "2026-12-22T16:30:47+00:00",
+     "summary": "Baby Keem and Kendrick Lamar compared notes on flirting, and French Montana and Max B gave the Knicks a championship anthem."
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s7",
+   "label": "Cooler Shaker『K』30周年完全再録盤発売",
+   "artists": [
+    "Cooler Shaker"
+   ],
+   "genre": "Other",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Infoseek",
+    "NME Japan"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "Infoseek",
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-23T07:15:00+00:00",
+   "articles": [
+    {
+     "outlet": "Infoseek",
+     "title": "クーラ・シェイカーがタワレコ渋谷店でサイン会開催 名盤『K』の30周年記念完全再録盤を発売",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mSUxDbldQbm92cUgzTGI3dzduazdnYVNNNGdaM1lzNVJVcFVMR3VPczhrT2NCTExoSFRRLUxJV3JIeWZRR1hkbjI4aU1rQlBhOFVwRXJURF9ad3JmR1N5UA?oc=5",
+     "published": "2026-12-23T07:15:00+00:00",
+     "summary": "クーラ・シェイカーがタワレコ渋谷店でサイン会開催 名盤『K』の30周年記念完全再録盤を発売 Infoseek"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "クーラ・シェイカー、1月11日にタワーレコード渋谷店でサイン会の開催が決定",
+     "link": "https://nme-jp.com/news/175574/",
+     "published": "2026-12-23T06:00:34+00:00",
+     "summary": "クーラ・シェイカーは『K - リインカネート』の発売を祝して、2027年1月11日にタワーレコード渋谷店でサイン会が開催されることが決定している。"
+    }
+   ],
+   "shortlisted": false
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 3
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 3
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 38
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ayouredm.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 6,
+   "kept": 4
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 21
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 8
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 5
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 30,
+   "kept": 3
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 10
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 2
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 15
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 4
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 2
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 23
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 2
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 49,
+   "kept": 11
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 20,
+   "kept": 11
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 30,
+   "kept": 5
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 26
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索・該当なし",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.creativeman.co.jp/feed/",
+   "fetched": 10,
+   "kept": 1
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 4,
+   "kept": 2
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 32,
+   "kept": 11
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 2,
+   "kept": 0
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 44,
+   "kept": 14
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 41,
+   "kept": 15
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 9,
+   "kept": 3
+  }
+ ],
+ "cost": {
+  "usd": 0.2854,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 22718,
+    "output_tokens": 7947
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 18467,
+    "output_tokens": 7456
+   }
+  ]
+ }
+}
