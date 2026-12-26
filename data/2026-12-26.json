@@ -1,0 +1,1613 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T08:53:26.291800+00:00",
+ "article_count": 190,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "今日はHip-Hop勢の発言や企画の話題が中心です。一方で、Wham!「Last Christmas」の全英クリスマス1位は、BBCも報じる大きなニュースになりました。確執の再燃、レーベル経済、リリース戦略など、業界の仕組みについて語れる話題がそろっています。",
+  "top": [
+   {
+    "id": "s8",
+    "title_ja": "Wham!「Last Christmas」、全英クリスマス1位で歴史的記録",
+    "genre": "POP",
+    "summary_ja": "Wham!の「Last Christmas」が英国のクリスマス・ナンバーワンを獲得しました。通算75作目のクリスマス1位で、同曲としては3度目と報じられています。George Michaelの死去からちょうど10年の日に達成されました。",
+    "why_ja": "BBCを含む3媒体が報じ、英国のYouTube音楽チャートでも29位に入っています。",
+    "debate_ja": "なぜ昔のクリスマス曲が今も新曲を抑えて1位を取れるのか？",
+    "line_point": "Wham!「Last Christmas」が全英クリスマス1位に。George Michael没後10年の日に3度目の快挙。",
+    "reels": [
+     {
+      "hook": "昔のクリスマス曲がまた1位、なぜ？",
+      "angle": "1位獲得の事実→新曲が勝ちにくい構造は健全か→毎年定番曲が戻ることへの自分の見解→あなたの冬の定番曲をコメントで募る"
+     },
+     {
+      "hook": "George Michael没後10年の日に1位",
+      "angle": "命日と重なった背景を紹介。3度目のクリスマス1位、通算75作目という数字を整理し、他のクリスマス定番曲の記録と比べて解説"
+     }
+    ]
+   },
+   {
+    "id": "s27",
+    "title_ja": "50 Cent、Floyd Mayweatherのドキュメンタリーを予告",
+    "genre": "Hip-Hop",
+    "summary_ja": "50 Centが、Floyd Mayweatherを題材にしたドキュメンタリーを予告しました。両者は法廷で争っているとされ、14年にわたる確執が再燃した形です。Diddyを扱った彼のシリーズに匹敵するのかにも注目が集まっていると報じられています。",
+    "why_ja": "AllHipHopが報じ、関連するYouTube動画は投稿から11時間で約1.5万回再生されています。",
+    "debate_ja": "確執のある相手をドキュメンタリーで描くのはアリ？ナシ？",
+    "line_point": "50 CentがMayweatherのドキュメンタリーを予告。法廷闘争中で、14年の確執が再燃か。",
+    "reels": [
+     {
+      "hook": "因縁の相手をドキュメンタリーに？",
+      "angle": "予告の事実→作品づくりか確執の延長かという論点→表現の自由と公平性についての自分の見解→アリかナシかをコメントで募る"
+     },
+     {
+      "hook": "50 Centはなぜ次々とドキュメンタリーを作るのか",
+      "angle": "Diddyを扱ったシリーズとの比較を軸に、ラッパーが映像プロデューサーとして影響力を持つようになった流れを解説"
+     }
+    ]
+   },
+   {
+    "id": "s32",
+    "title_ja": "Chance The Rapper、地元の店主がレーベルを支える未来を予測",
+    "genre": "Hip-Hop",
+    "summary_ja": "Chance The Rapperが、シカゴの店主たちが将来、新しいレーベルに出資する可能性があると語りました。実践的なスキルを学ぶ学生や、自分の店を開く人たちが、地元の音楽経済の未来につながるという考えです。",
+    "why_ja": "AllHipHopが報じた発言で、レーベルや契約の仕組みをめぐる議論につながる話題です。",
+    "debate_ja": "地元の店がレーベルに出資する時代は本当に来る？",
+    "line_point": "Chance The Rapperが、シカゴの店主が新レーベルに出資する未来を予測。地元発の音楽経済に注目。",
+    "reels": [
+     {
+      "hook": "メジャーレーベル、もう要らなくなる？",
+      "angle": "発言の内容→地元資本のレーベルは成り立つかという論点→メリットと課題についての自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "音楽ビジネスを街ぐるみで回す発想",
+      "angle": "学生のスキルや個人店の開業が音楽経済とどう結びつくのか、Chanceの発言を図解しながら読み解く"
+     }
+    ]
+   },
+   {
+    "id": "s28",
+    "title_ja": "Jon Batiste、Michael B. Jordanとの制作秘話を語る",
+    "genre": "POP",
+    "summary_ja": "Jon Batisteが、Michael B. Jordanが監督を務める『The Thomas Crown Affair』での創作パートナーシップについて語りました。スタジオでのセッションは感情のこもったものだったと報じられています。",
+    "why_ja": "AllHipHopが報じた話題で、俳優として知られるMichael B. Jordanが監督として音楽とどう向き合うかが語れます。",
+    "debate_ja": "俳優出身の監督と組むと、映画音楽はどう変わる？",
+    "line_point": "Jon Batisteが、Michael B. Jordan監督作『The Thomas Crown Affair』の感情的なスタジオ制作を語る。",
+    "reels": [
+     {
+      "hook": "俳優が監督だと、音楽は変わると思う？",
+      "angle": "制作の事実→俳優出身の監督との共同作業の強みという論点→自分の見解→好きな映画音楽をコメントで募る"
+     },
+     {
+      "hook": "Jon Batiste、今度は映画の現場へ",
+      "angle": "ミュージシャンが映画音楽に関わる意味を、監督との関係性に注目して解説"
+     }
+    ]
+   },
+   {
+    "id": "s24",
+    "title_ja": "2 Chainz、2027年に出すアルバム2作をすでに用意",
+    "genre": "Hip-Hop",
+    "summary_ja": "2 Chainzが、2027年にリリースするアルバム2作がすでに準備できていると明かしました。大きな1年を過ごした勢いをさらに続けたい考えだと報じられています。",
+    "why_ja": "ComplexとHotNewHipHopの2媒体が報じています。",
+    "debate_ja": "1年にアルバム2枚、量と質のどっちが大事？",
+    "line_point": "2 Chainzが、2027年に出すアルバム2作をすでに完成済みと明かす。",
+    "reels": [
+     {
+      "hook": "1年にアルバム2枚、多すぎない？",
+      "angle": "発表の事実→リリース量と作品の質という論点→ストリーミング時代の戦略についての自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "ラッパーの大量リリース戦略、その狙いは",
+      "angle": "アルバムを短い間隔で出すことのメリットとリスクを、ストリーミング時代の聴かれ方から読み解く"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [
+    {
+     "id": "s35",
+     "title_ja": "ベルリンのÆDENでパーティー「GROOVE STREET」",
+     "note": "ベルリンの会場ÆDENでのパーティーをResident Advisorが掲載。"
+    }
+   ],
+   "POP": [],
+   "Hip-Hop": [
+    {
+     "id": "s30",
+     "title_ja": "Shyne、最高傑作はまだこれからと語る",
+     "note": "Shyneが、自分の最高の作品はまだ世に出ていないと語った。"
+    },
+    {
+     "id": "s31",
+     "title_ja": "Jadakiss、音楽以外でいちばん好きなのはMs. Pac-Man",
+     "note": "Jadakissが、音楽以外で最も好きなものとしてゲーム『Ms. Pac-Man』を挙げた。"
+    }
+   ],
+   "Other": [
+    {
+     "id": "s29",
+     "title_ja": "「I Got 5 On It」、リリースまで2年半待った裏話",
+     "note": "LunizのNumskullが、代表曲の発売まで2年半待った経緯と、今も海外で仕事が続いていることを語る裏話。"
+    },
+    {
+     "id": "s9",
+     "title_ja": "U2が2026年の2枚のEPで伝えたかったこと",
+     "note": "9年ぶりの新作『Carnaval De Luz』に向けた2枚のEPの意図を、元ロッキング・オン編集長が読み解く連載。"
+    },
+    {
+     "id": "s34",
+     "title_ja": "NMEが選ぶアルバム・オブ・ザ・イヤー2026",
+     "note": "若手のブレイク、苦労の末の成功、カムバックという3つの流れから2026年を振り返るランキングネタ。"
+    }
+   ]
+  },
+  "japan_tours": [
+   {
+    "id": "s11",
+    "title_ja": "i-dleのMiyeon、2027年2月に初のソロファンコン",
+    "note": "2027年2月11日、東京・豊洲PITで17時開演。チケットは後日発表。"
+   },
+   {
+    "id": "s1",
+    "title_ja": "BIGBANG、20周年ツアー東京ドーム公演の放送・配信決定",
+    "note": "デビュー20周年ワールドツアーの東京ドーム公演を放送・配信。"
+   },
+   {
+    "id": "s5",
+    "title_ja": "tripleS、パシフィコ横浜公演のチケット販売",
+    "note": "S席5000円とSS席を先着販売。2万5000円の最上位席は先行で受け付け。"
+   },
+   {
+    "id": "s6",
+    "title_ja": "BINIらのASIA POP GIRL FEST 2027日本公演",
+    "note": "HANA・4EVE・BINIが出演。タイムテーブルを公開し、特別コラボステージも決定。"
+   }
+  ],
+  "tour_candidates": 8
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s27",
+   "label": "50 Cent plans Floyd Mayweather documentary",
+   "artists": [
+    "50 Cent"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "announcement",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T00:40:32+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "50 Cent Plots Floyd Mayweather Doc Bigger Than Diddy Doc",
+     "link": "https://allhiphop.com/rumors/50-cent-floyd-mayweather-the-goat-documentary-diddy-feud/",
+     "published": "2026-12-26T00:40:32+00:00",
+     "summary": "50 Cent teases a Floyd Mayweather documentary amid their legal battle, reopening a 14-year feud and raising questions about whether it could rival his Diddy series."
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "Okn8nCkF-A4",
+    "title": "🔴BREAKING!! 50 CENT RELEASING DOCUMENTARY ON FLOYD MAYWEATHER WORSE THAN DIDDY!!",
+    "channel": "TICKETtv",
+    "published": "2026-12-25T22:04:45Z",
+    "hours_since": 11,
+    "views": 14968,
+    "url": "https://www.youtube.com/watch?v=Okn8nCkF-A4",
+    "views_per_hour": 1361
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s26",
+   "label": "Future accused of rape in lawsuit",
+   "artists": [
+    "Future"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-25T13:47:24+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Future Accused Of Rape In New Sexual Assault Lawsuit",
+     "link": "https://www.hotnewhiphop.com/1018942-future-rape-allegations-new-lawsuit",
+     "published": "2026-12-25T13:47:24+00:00",
+     "summary": "Brittni Mealy, the mother of Future's son Prince, is accusing the rapper of rape, grooming, and emotional manipulation. The post Future Accused Of Rape In New Sexual Assault Lawsuit appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s25",
+   "label": "Meek Mill releases DJ Akademiks diss track AK-47",
+   "artists": [
+    "Meek Mill"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-25T13:07:01+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Meek Mill Delivers Brutal Disses Against DJ Akademiks On “AK-47”",
+     "link": "https://www.hotnewhiphop.com/1018935-meek-mill-dj-akademiks-diss-ak-47",
+     "published": "2026-12-25T13:07:01+00:00",
+     "summary": "Meek Mill has officially delivered his DJ Akademiks diss, \"AK-47,\" and there are some brutal disses throughout. The post Meek Mill Delivers Brutal Disses Against DJ Akademiks On “AK-47” appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [
+    {
+     "id": "hszft1Y5atQ",
+     "title": "Meek Mill - AK47 (Official Video)",
+     "channel": "Meek Mill",
+     "published": "2026-12-25T05:00:09Z",
+     "hours_since": 28,
+     "views": 534401,
+     "url": "https://www.youtube.com/watch?v=hszft1Y5atQ",
+     "region": "US",
+     "rank": 15
+    }
+   ],
+   "video": {
+    "id": "hszft1Y5atQ",
+    "title": "Meek Mill - AK47 (Official Video)",
+    "channel": "Meek Mill",
+    "published": "2026-12-25T05:00:09Z",
+    "hours_since": 28,
+    "views": 534401,
+    "url": "https://www.youtube.com/watch?v=hszft1Y5atQ",
+    "region": "US",
+    "rank": 15
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s8",
+   "label": "Wham! Last Christmas becomes UK Christmas number one",
+   "artists": [
+    "Wham!"
+   ],
+   "genre": "POP",
+   "kind": "chart",
+   "talk": 0,
+   "outlets": [
+    "BBC",
+    "Complex",
+    "NME"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 4,
+   "latest": "2026-12-25T16:06:59+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Wham!'s \"Last Christmas\" Makes History 10 Years to the Day After George Michael's Death",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSkh3djlUemhJemcxSEtPUHZuWjg3Q09CX3YtZE9WaVd6dlZCSTBLZWk4bm0tT25aZTRGQUtSRWNTUEZhTEE3cG92ZWZnWEs2ZHZDenF2cUFaSFNJTWJkRU9kODgzU25KSURBTG10QzRDaGFlV0tqQ0RaazZKUHZRWWhkRFEtM2tXenh0eVBaSzVOb0RIUGNGT2J3ekNtMDhJdmxoREVRUHJfeUU?oc=5",
+     "published": "2026-12-25T16:06:59+00:00",
+     "summary": "Wham!'s \"Last Christmas\" Makes History 10 Years to the Day After George Michael's Death Complex"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+     "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T15:19:36+00:00",
+     "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death."
+    },
+    {
+     "outlet": "NME",
+     "title": "Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One",
+     "link": "https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908",
+     "published": "2026-12-25T15:10:10+00:00",
+     "summary": "The festive classic returns to the top spot on the 10th anniversary of George Michael’s death The post Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One appeared first on NME ."
+    }
+   ],
+   "chart": [
+    {
+     "id": "Zgipp2HoiGY",
+     "title": "Last Christmas",
+     "channel": "Wham! - Topic",
+     "published": "2026-12-17T10:03:37Z",
+     "hours_since": 215,
+     "views": 235892,
+     "url": "https://www.youtube.com/watch?v=Zgipp2HoiGY",
+     "region": "GB",
+     "rank": 29
+    }
+   ],
+   "video": {
+    "id": "Zgipp2HoiGY",
+    "title": "Last Christmas",
+    "channel": "Wham! - Topic",
+    "published": "2026-12-17T10:03:37Z",
+    "hours_since": 215,
+    "views": 235892,
+    "url": "https://www.youtube.com/watch?v=Zgipp2HoiGY",
+    "region": "GB",
+    "rank": 29
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s28",
+   "label": "Jon Batiste discusses collaboration with Michael B. Jordan",
+   "artists": [
+    "Jon Batiste"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T04:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Jon Batiste Describes Emotional Studio Sessions With Michael B. Jordan",
+     "link": "https://allhiphop.com/news/jon-batiste-michael-b-jordan-thomas-crown-affair-score/",
+     "published": "2026-12-26T04:00:00+00:00",
+     "summary": "Jon Batiste details his creative partnership with director Michael B. Jordan as he works on The Thomas Crown Affair."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s32",
+   "label": "Chance The Rapper on Chicago music economy",
+   "artists": [
+    "Chance The Rapper"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T02:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Chance The Rapper Predicts Chicago Shop Owners Could Finance New Labels",
+     "link": "https://allhiphop.com/news/chance-the-rapper-chicago-trade-businesses-record-labels/",
+     "published": "2026-12-26T02:00:00+00:00",
+     "summary": "Chance the Rapper links Chicago's future music economy to students learning practical skills and opening businesses of their own."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s33",
+   "label": "Ja Rule and Fat Joe debate R. Kelly song",
+   "artists": [
+    "Ja Rule",
+    "Fat Joe"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T00:37:08+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Ja Rule and Fat Joe Debate Over Who Convinced R. Kelly to Get on a Song First",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZjY5VkNCVEd5ZFlnZS1pcVVhVmt3Qlo2dHZ1WExpazhDTFJSaVdIZEd4c0tUcElYRHpBRWdfVEMyd2w0MFBBNjlySFpuV284Y2R2UG9lOTJfUTdjVWxnSEtLeks2cjM1ejM5MDFaU0pqb1R3UDI0SkFZVkxFOXQybWt3ekdibmF1aHlRUg?oc=5",
+     "published": "2026-12-26T00:37:08+00:00",
+     "summary": "Ja Rule and Fat Joe Debate Over Who Convinced R. Kelly to Get on a Song First Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s30",
+   "label": "Shyne sees future of hip-hop career ahead",
+   "artists": [
+    "Shyne"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T00:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Shyne Thinks Hip-Hop Has Yet To Hear His Best Work",
+     "link": "https://allhiphop.com/news/shyne-hip-hop-has-yet-to-hear-his-best-work/",
+     "published": "2026-12-26T00:30:00+00:00",
+     "summary": "Shyne sees a place for his music alongside fellow Hip-Hop veterans and explains why he believes his best work is ahead."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s24",
+   "label": "2 Chainz preparing two albums for 2027",
+   "artists": [
+    "2 Chainz"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "announcement",
+   "talk": 0,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-25T21:44:28+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "2 Chainz Already Has Two Albums Ready for Release in 2027",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR2VpTER1V1RDdDRTWkR2ZmFKR2Z2ODJUcFVPNG9Nc3R5YnFOM29OUXpzSGxVOUFCYm0tTzJLRHJpS3R2MF9lRUk1WGNRbEdsanN3UUE4NUhOZFJoU1d4Umxkcm5iTW5ZRHF0bHBYdGlzRlNrRnRZcGItdGxiWnlfSGRtNHY?oc=5",
+     "published": "2026-12-25T21:44:28+00:00",
+     "summary": "2 Chainz Already Has Two Albums Ready for Release in 2027 Complex"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "2 Chainz Reveals Two Albums Are Coming In 2027",
+     "link": "https://www.hotnewhiphop.com/1018939-2-chainz-2027-plans",
+     "published": "2026-12-25T13:30:49+00:00",
+     "summary": "2 Chainz had a big year, and now, he is looking to keep things pushing with another couple of projects in 2027. The post 2 Chainz Reveals Two Albums Are Coming In 2027 appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s35",
+   "label": "♢ GROOVE STREET ♢ en ÆDEN, Berlín ⟋ RA",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Resident Advisor"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T02:32:23+00:00",
+   "articles": [
+    {
+     "outlet": "Resident Advisor",
+     "title": "♢ GROOVE STREET ♢ en ÆDEN, Berlín ⟋ RA",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EbjEzbG5YdW9qNjV3SmdtdVZqbkVTOHBIYTVybTYzNDd5djllUEh6RXU1VU1Xb2VPVGg3T3cwUkEwR0xIT1E?oc=5",
+     "published": "2026-12-26T02:32:23+00:00",
+     "summary": "♢ GROOVE STREET ♢ en ÆDEN, Berlín ⟋ RA Resident Advisor"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s31",
+   "label": "Jadakiss discusses Ms. Pac-Man favorite",
+   "artists": [
+    "Jadakiss"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T02:00:58+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Jadakiss Says 'Ms. Pac-Man' Is His Favorite Thing Outside of Music",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU2thd01iSFA4S2htTjZYbU5YVG1HX3o3ZDNLUG9Nc2JUWUFJYlpBQ3hieWI0VFFjNWhVMjBjLVF2OWg0bV9LenR1UGZzQ3owcFFoMjgxQ2Utd095cmt0OEowSjBwbEpqTDFZWTdsOVZac1RHYThVUE1kU0FBVGRLeEhITWhGRGlicGpj?oc=5",
+     "published": "2026-12-26T02:00:58+00:00",
+     "summary": "Jadakiss Says 'Ms. Pac-Man' Is His Favorite Thing Outside of Music Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s7",
+   "label": "Bruno Mars Japan dome tour tickets added",
+   "artists": [
+    "Bruno Mars"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "InterFM",
+    "NME Japan",
+    "au Webポータル",
+    "ニコニコニュース",
+    "フロントロウ",
+    "ライブドアニュース",
+    "リアルサウンド",
+    "山陽新聞"
+   ],
+   "n_outlets": 8,
+   "jp_outlets": [
+    "InterFM",
+    "NME Japan",
+    "au Webポータル",
+    "ニコニコニュース",
+    "フロントロウ",
+    "ライブドアニュース",
+    "リアルサウンド",
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-26T00:17:10+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "ブルーノ・マーズ、史上最大級のジャパンドームツアー決定 来年1月に全国6都市12公演",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ORVVKeWZoWmtMd0JvRXNub3hjZlpxQUVpaUtMX0owYzdKRS1FbUNqZUltb3NCQ2FZRVhvZVRkNE1jS3c2c050bzNoWE95MEQtZkoteTRoTTkyeUNnNnMxVE5ZT21xcmE4Vmktc0lzSQ?oc=5",
+     "published": "2026-12-26T00:17:10+00:00",
+     "summary": "ブルーノ・マーズ、史上最大級のジャパンドームツアー決定 来年1月に全国6都市12公演 山陽新聞"
+    },
+    {
+     "outlet": "InterFM",
+     "title": "ブルーノ・マーズ、ジャパンドームツアー 完売続出につき、チケット追加販売が急遽決定！",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05RUZZZVRLTmprQnZaN1JwZDRib25oOVBWbGVmTlhWazRMbFQ5aW1zZFlCSmdzRUEydTFwQ0ZyMHc3R0R0RGgwenl6aEdzaTNvUnp3TnFoMnVwNnBGQ0NjejBGR2toQ2hi?oc=5",
+     "published": "2026-12-25T13:19:23+00:00",
+     "summary": "ブルーノ・マーズ、ジャパンドームツアー 完売続出につき、チケット追加販売が急遽決定！ InterFM"
+    },
+    {
+     "outlet": "ニコニコニュース",
+     "title": "ブルーノ・マーズ史上最大級ドームツアー、チケットの追加販売が急遽決定",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sWExqLUhSR25mLXV4U1N5eHdyVlltT1FYbWxHdE5ld2RHRGRSSV9JVUtHRXY0Umd0ZnQ4d21IQXFXS29ncG1fZFNNMjFRS0dpUU42Ug?oc=5",
+     "published": "2026-12-25T12:00:39+00:00",
+     "summary": "ブルーノ・マーズ史上最大級ドームツアー、チケットの追加販売が急遽決定 ニコニコニュース"
+    },
+    {
+     "outlet": "リアルサウンド",
+     "title": "ブルーノ・マーズ、来日ドームツアーのチケット追加販売決定 チケットぴあにて先着販売",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11eGEzUVpNc2FqUW5DLTBUZXJhcl91cDRaUUZhUEtPNjl4Y29TUEdMcXltWEhmeldHTGlldTJacS1GUFc2ZEJSNUdjeHR2Rm5iU3pGWklzaldQZ9IBX0FVX3lxTFAtOVNTOUVHREZWclNJaTBMbU0tczhVM0t3Ym1jeS13aXhjdDFoWXZTVmZOWE1qa1BqTkpOeHAyV2VGX3ZrWjFVakZURWIxSXlzQU5YTTk0ZXFreTV3eFV3?oc=5",
+     "published": "2026-12-25T10:12:06+00:00",
+     "summary": "ブルーノ・マーズ、来日ドームツアーのチケット追加販売決定 チケットぴあにて先着販売 リアルサウンド"
+    },
+    {
+     "outlet": "ライブドアニュース",
+     "title": "ブルーノ・マーズ、来日ドームツアーのチケット追加販売決定 チケットぴあにて先着販売",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rTkJMeHRyOG9VTDJJT2hRdldwOEVLMnItUW9JbE5BUHM0eHNraUtvRFRpZXJ2bnp1Wm1vcFRQZkJ6MWg0aG13cFlxM3RLbGw3dEVCMkJzaFl4YllrU3lv?oc=5",
+     "published": "2026-12-25T10:12:06+00:00",
+     "summary": "ブルーノ・マーズ、来日ドームツアーのチケット追加販売決定 チケットぴあにて先着販売 ライブドアニュース"
+    },
+    {
+     "outlet": "au Webポータル",
+     "title": "ブルーノ・マーズ史上最大級ドームツアー、チケットの追加販売が急遽決定",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rSTNrSkE5NFhraVEyYnFTMjhWTXZhMmNndzYtSF9ZM2hRaS1xZXdreWdFclBCSEt3dHdNakdpWmtWcF9EdUdCaDA3OUVtVHVmS2Vta1VMV21NNE9BbDY5aVl6aXRqaHhSNnlrT0tB?oc=5",
+     "published": "2026-12-25T10:00:00+00:00",
+     "summary": "ブルーノ・マーズ史上最大級ドームツアー、チケットの追加販売が急遽決定 au Webポータル"
+    },
+    {
+     "outlet": "フロントロウ",
+     "title": "ブルーノ・マーズ来日公演のチケット追加販売、12月26日10時から先着",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MZDQyVTdtZXdnVXNFNjk5bTZjWGkzaHQyWjU5dWdSUktKSktTQzVqZzI2Y2JpQlIwUmg4MDVzb3pqTDNmbXdR?oc=5",
+     "published": "2026-12-25T09:14:33+00:00",
+     "summary": "ブルーノ・マーズ来日公演のチケット追加販売、12月26日10時から先着 フロントロウ"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "ブルーノ・マーズ、2027年1月の来日公演でチケット追加販売が決定",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tRWZTRHBWMzVGeFExbkk5eWtBMEdIUUVSZ2I1eThGRkVVUVowRzJwLUJXQXVCQ09GNS1sUlRvdmhweHpZZWc?oc=5",
+     "published": "2026-12-25T09:00:25+00:00",
+     "summary": "ブルーノ・マーズ、2027年1月の来日公演でチケット追加販売が決定 NME Japan"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s12",
+   "label": "Eric Johnson Japan tour added shows",
+   "artists": [
+    "Eric Johnson"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "NME Japan",
+    "リアルサウンド"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan",
+    "リアルサウンド"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-25T10:40:08+00:00",
+   "articles": [
+    {
+     "outlet": "リアルサウンド",
+     "title": "エリック・ジョンソン、ビルボードライブ横浜で追加公演開催 ビルボードライブ初登場公演の好評受け",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mdHdiZnoxUktab0RGQmdTbThrZUtka0U1Zzd0REVEdmdHTDZoc3VWcEdsNGpNVWVfcVZOdkVEbU1jX3M2eHlqOGJvWlNjcVZfQktCSkJuUjJVQdIBX0FVX3lxTE1kaUsxbHVWOUFzTjZFNGowbnRBcUNJWjdDX1hXM2hRSHZScm1Ec0hibzhIQVJWTTB4X3hFQXptS2pSck5ZMll2dldmQjE3VnF3UGI1X1BaTlFld3Ryalhv?oc=5",
+     "published": "2026-12-25T10:40:08+00:00",
+     "summary": "エリック・ジョンソン、ビルボードライブ横浜で追加公演開催 ビルボードライブ初登場公演の好評受け リアルサウンド"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "エリック・ジョンソン、2027年4月から5月にかけて行う来日公演に追加公演が決定",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5YlMxS3dfNGdSeUV0d0F3YXpMeENqZm1Wd2lJQVM2OGowaHR6ZnhBRzdNdF9vZ0ExZzVOcjA3bzFYeGxKS0E?oc=5",
+     "published": "2026-12-25T06:00:53+00:00",
+     "summary": "エリック・ジョンソン、2027年4月から5月にかけて行う来日公演に追加公演が決定 NME Japan"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s11",
+   "label": "i-dle Miyeon first solo fancon in Tokyo",
+   "artists": [
+    "Miyeon"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Kstyle",
+    "mediadogs.jp"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "Kstyle",
+    "mediadogs.jp"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-25T06:47:14+00:00",
+   "articles": [
+    {
+     "outlet": "mediadogs.jp",
+     "title": "i-dleミヨン、初のソロファンコン東京公演が2027年2月11日に決定 豊洲PITで17時開演、チケットは後日発表",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuRDNrZF9sSVFYVEV1TmZoMTN1dFJRd3BvaTRMTWp4VUNNcTI1dlkteURRTERUcGZBd3FuU3ZrNHdrNDV5UGRZcnI4eTlla3Fpbng3UnpCZGVzcU5Qc0VESnhra0FaZ09iUkZsbmIwbGRtdw?oc=5",
+     "published": "2026-12-25T06:47:14+00:00",
+     "summary": "i-dleミヨン、初のソロファンコン東京公演が2027年2月11日に決定 豊洲PITで17時開演、チケットは後日発表 https://mediadogs.jp/"
+    },
+    {
+     "outlet": "Kstyle",
+     "title": "i-dle ミヨン、2027年2月11日に日本で初のソロファンコンサート開催決定",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhUlJrb1pxMFdoSjJvSlFpdmNJM0VBSW5VVWtPRFMxM0c1V0E2MHVJS1FvVDNUdlQzaXlKOFRjY2hUMmNsUkR5MEdTT0poUzVKX1c0aWFYODZucnJ3?oc=5",
+     "published": "2026-12-25T05:28:32+00:00",
+     "summary": "i-dle ミヨン、2027年2月11日に日本で初のソロファンコンサート開催決定 Kstyle"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s1",
+   "label": "BIGBANG 20th anniversary tour Tokyo Dome broadcast",
+   "artists": [
+    "BIGBANG"
+   ],
+   "genre": "POP",
+   "kind": "broadcast",
+   "talk": 0,
+   "outlets": [
+    "Infoseek"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Infoseek"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-26T06:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Infoseek",
+     "title": "BIGBANG、デビュー20周年ワールドツアー東京ドーム公演の放送・配信が決定",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yZ0tZVVVncDhuRHdHck1xQnMzbEtzQm14a1lCNlFnaTlQUkJEOXhKWkpQMWpLS2U1anNXb2Y4dHRfZ2FvSkZXQU96SG5XZGlwV3JHaE1DN0xKc0cwdUlQQg?oc=5",
+     "published": "2026-12-26T06:00:00+00:00",
+     "summary": "BIGBANG、デビュー20周年ワールドツアー東京ドーム公演の放送・配信が決定 Infoseek"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s5",
+   "label": "tripleS Pacifico Yokohama concert ticket sales",
+   "artists": [
+    "tripleS"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "とれまがニュース"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "とれまがニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-26T03:57:49+00:00",
+   "articles": [
+    {
+     "outlet": "とれまがニュース",
+     "title": "tripleSのパシフィコ横浜公演、s席5000円とss席を先着販売 2万5000円の最上位席は先行で受け付け",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GdU5yUUlIMWNxZEdJMHRsOUdSSlJPY0hlM185eUdWSkNaalViU1AzT2NtdWpKazdmRjNGVUVVbjlla3ctcWNpdmZiakt0UzlGQWhYbWJzVUZ6cVBycFFFZ2hHMFA2WWxmRGc?oc=5",
+     "published": "2026-12-26T03:57:49+00:00",
+     "summary": "tripleSのパシフィコ横浜公演、s席5000円とss席を先着販売 2万5000円の最上位席は先行で受け付け とれまがニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s6",
+   "label": "HANA, 4EVE, BINI Asia Pop Girl Fest timetable",
+   "artists": [
+    "HANA",
+    "4EVE",
+    "BINI"
+   ],
+   "genre": "POP",
+   "kind": "festival",
+   "talk": 0,
+   "outlets": [
+    "Hwaiting!/ファイティン！"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Hwaiting!/ファイティン！"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-26T02:11:17+00:00",
+   "articles": [
+    {
+     "outlet": "Hwaiting!/ファイティン！",
+     "title": "HANA・4EVE・BINI、アジア3カ国合同ライブ「ASIA POP GIRL FEST 2027」日本公演のタイムテーブル公開！特別コラボステージも決定",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RRUZTZ3lmdC1zdGlEdldVUEJZRnprRHFrbGgzZjRBVW9FN3UtM1kzczlla3QydENPc3Z6d1FvOXZCaGVra1FrMW9LdTRSSm15RWs0cXdIdw?oc=5",
+     "published": "2026-12-26T02:11:17+00:00",
+     "summary": "HANA・4EVE・BINI、アジア3カ国合同ライブ「ASIA POP GIRL FEST 2027」日本公演のタイムテーブル公開！特別コラボステージも決定 Hwaiting!/ファイティン！"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s23",
+   "label": "Oasis announces 2027 world tour additional dates",
+   "artists": [
+    "Oasis"
+   ],
+   "genre": "Other",
+   "kind": "tour",
+   "talk": 0,
+   "outlets": [
+    "山陽新聞"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-25T20:25:06+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "オアシス、来年のワールドツアー『Oasis Live '27』追加公演を発表 日本公演は発表されず",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rY0diNFpkc2xpSHRhVEl4NXNyN3JTTGI1X2hvNy1xTFI2ZkZoRWVoRkJvalVLYVBCN3R4amEzMHlPZXNISmNhUkJONTN5cWtyM0J5N0RyWVVFRHdVb3hBSzkwTUg1cFFYU25GdUV6bw?oc=5",
+     "published": "2026-12-25T20:25:06+00:00",
+     "summary": "オアシス、来年のワールドツアー『Oasis Live '27』追加公演を発表 日本公演は発表されず 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s13",
+   "label": "Nay Palm one-night Japan concert",
+   "artists": [
+    "Nay Palm"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Yahoo!ニュース"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Yahoo!ニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-25T04:21:16+00:00",
+   "articles": [
+    {
+     "outlet": "Yahoo!ニュース",
+     "title": "ネイ・パーム、一夜かぎりの単独来日公演をブルーノート東京で開催 (CDJournal)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUzFOMkJNZVVYRFh5a1pQUmI0YTA5XzUxQWNzd1ZNZXJ0cGRVOXIwX3B2X3hmdmwyUjRwejVwZGVBc2ZobFgzcEU4MUtkbGVwOUFNeEJOWkRNZHNWUm5lYU10dU9yQnJmT09BQV82TGRwV1NLMW0yQ2FWNzhuN2V1NUxfZmNmZk9nY3ZTZ3RR?oc=5",
+     "published": "2026-12-25T04:21:16+00:00",
+     "summary": "ネイ・パーム、一夜かぎりの単独来日公演をブルーノート東京で開催 (CDJournal) Yahoo!ニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s21",
+   "label": "Bon Jovi 1984 studio history retrospective",
+   "artists": [
+    "Bon Jovi"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "au Webポータル",
+    "ｄメニューニュース"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "au Webポータル",
+    "ｄメニューニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-25T06:05:00+00:00",
+   "articles": [
+    {
+     "outlet": "ｄメニューニュース",
+     "title": "【1984年】ボン・ジョヴィはNYのスタジオの住み込み雑用係だった（東郷かおる子）",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRWFOVWkyNDd4MF9SdEM5TUJmYTV3YmZSWW9KMWJxR0g4SWdCamU5bG5kajdERDExSEY0RmZNR0VWdndTbGVWdWVNLW1QUVZ0b3V0RGxwWEgxV1FmVnVkQ0FOUmdVcWE0TkRZWnhUVDRhTHh1anlfQlNWZWVHbEJpU2ZNNVlYOUVNcUUzVFIxYjHSAZYBQVVfeXFMUEF1Q2RpZWJ5X1NjSHZHSm1NMTV4QktVdEgzMHZWeHZxeVJfaTZhNWlqaUw1UnJDNWgzN0dNbjhiRV9rQTBxVXdNNkQ3dmdTM3A3YXJjU0MxNFJVeGpGZm42QzF0MlhFQnRHdzVwUXZYNE8yWmpuZEwxbDBsWkZaTk44QTlxUVNhSnB0VERXYXhTN1Y5TW5R?oc=5",
+     "published": "2026-12-25T06:05:00+00:00",
+     "summary": "【1984年】ボン・ジョヴィはNYのスタジオの住み込み雑用係だった（東郷かおる子） ｄメニューニュース"
+    },
+    {
+     "outlet": "au Webポータル",
+     "title": "【1984年】ボン・ジョヴィはNYのスタジオの住み込み雑用係だった（東郷かおる子）",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81UTlQWm5JTnAxbllYVi1xUGJEVEFQb3N0eTBnaTR2YXhGZVpVVnlDbjZQUmg3M0hRWUVGeHpjcUQ3N1BKdUJnaU04cjBJZGp2NUU0U1dJWVJyMUl0OEhGZjBPcENCa3RvZ2o5cml3?oc=5",
+     "published": "2026-12-25T06:05:00+00:00",
+     "summary": "【1984年】ボン・ジョヴィはNYのスタジオの住み込み雑用係だった（東郷かおる子） au Webポータル"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s20",
+   "label": "Paul Young 1985 concert retrospective",
+   "artists": [
+    "Paul Young"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "ｄメニューニュース"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "ｄメニューニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-26T06:05:00+00:00",
+   "articles": [
+    {
+     "outlet": "ｄメニューニュース",
+     "title": "【1985年】生のポール・ヤングを見て一瞬で大好きになっちゃった（東郷かおる子）",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMHpiZFI5VnJYNnQ1YTdZV0dyQS1QWllfZ0Zuem45d25aT0VVUmNITEhpeE9JdFpWN183ZmttOGpBekd2S0s5Sk01S1FpYkNwbnl1M29Fb3daclI1aTE2bXdmS19sMVRhR3BUR0JNVWZfR19BZW1KR1JvS2xpN3g5b0RDYlNkS01MWkxocGkxdzR1ZGxlNWoxVW5yQnlvcURWZWFYNV9pZmlpUEVHaVpDRUFkeDRmMFhFRDU1WlVUQWdVWWxlS0ZvMlAxRkRob2JhX21EMV9IeXdNSXZqSTcyNmowMEVxZ9IBlgFBVV95cUxPNl9vNDNSX2stRENfM3d1cXF4akJtRzdCa3YwaGdqOGw3NTBTREE1eVhxb1NYa2RSdFFwUFlsT05YeDIzSm1mVG5kWEYzN2hxNVpzU0g5RFhWUzY0Vm1zcTJrMHpaMDlGVlJ0ekhDS3pDWDJHR0dNMG1rNTQ0bU1fVzVZc2k1NFF1VUVMV0s4cFdQLVJ0Vnc?oc=5",
+     "published": "2026-12-26T06:05:00+00:00",
+     "summary": "【1985年】生のポール・ヤングを見て一瞬で大好きになっちゃった（東郷かおる子） ｄメニューニュース"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s29",
+   "label": "Numskull recalls I Got 5 On It release wait",
+   "artists": [
+    "Luniz"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T03:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Numskull Recalls Two-And-A-Half-Year Wait For ‘I Got 5 On It’",
+     "link": "https://allhiphop.com/news/numskull-luniz-i-got-5-on-it-delay/",
+     "published": "2026-12-26T03:30:00+00:00",
+     "summary": "Numskull looks back on the years Luniz spent waiting to release their signature hit, which still keeps him working overseas."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s9",
+   "label": "U2 retrospective on 2026 EPs and new album",
+   "artists": [
+    "U2"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 1,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-25T15:16:58+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "2026年、U2は2枚のEPで何を伝えたかったのか？：9年ぶり新作アルバム発売記念連載最終回",
+     "link": "https://www.udiscovermusic.jp/columns/in-2026-what-did-u2-hope-to-convey-with-their-two-eps",
+     "published": "2026-12-25T15:16:58+00:00",
+     "summary": "9年ぶりの新作『Carnaval De Luz（邦題：光の祝祭～カルナバル・デ・ルス）』発売にあわせて、元ロッキング・オン編集長であり、U2を追い続けてきた宮嵜広司さんに様々な角度で長期連載として寄稿いただきます The post 2026年、U2は2枚のEPで何を伝えたかったのか？：9年ぶり新作アルバム発売記念連載最終回 appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s34",
+   "label": "NME Album of the Year 2026",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "NME Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-25T12:00:15+00:00",
+   "articles": [
+    {
+     "outlet": "NME Japan",
+     "title": "NMEが選ぶアルバム・オブ・ザ・イヤー2026",
+     "link": "https://nme-jp.com/blogs/175707/",
+     "published": "2026-12-25T12:00:15+00:00",
+     "summary": "2026年は、若手アーティストのブレイクスルー、長年努力を重ねてきたアーティストの苦労の末の成功、そして表舞台から姿を消していたアーティストの華々しいカムバックなど、様々な出来事があった。この3つのグループすべてが、2026年のベスト・アルバムのランキングに名を連ねることになったのは、アーティストが自身の直感を信じ、作りたい音楽に真摯に向き合ったからに他ならない。その結果、この12ヶ月間を予測不可能で刺激的な1年にしてくれた、妥協なき唯一無二のアルバムが揃うこととなった。"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s10",
+   "label": "Norbert Putnam bassist dies at 84",
+   "artists": [
+    "Norbert Putnam"
+   ],
+   "genre": "Other",
+   "kind": "death",
+   "talk": 0,
+   "outlets": [
+    "NME Japan",
+    "Rolling Stone"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-25T15:04:04+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
+     "link": "https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/",
+     "published": "2026-12-25T15:04:04+00:00",
+     "summary": "Alabama-born musician went from Muscle Shoals to Nashville's top-tier, working with Willie Nelson, Joan Baez, Tony Joe White, and a lengthy stint with the King"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "ノーバート・パットナムが逝去。享年84歳",
+     "link": "https://nme-jp.com/news/175654/",
+     "published": "2026-12-25T10:30:27+00:00",
+     "summary": "セッション・ベーシストやプロデューサーとして知られるノーバート・パットナムが亡くなった。享年84歳だった。"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s15",
+   "label": "ROSALÍA releases La Perla live footage",
+   "artists": [
+    "ROSALÍA"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "NME Japan",
+    "indienative"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "NME Japan",
+    "indienative"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-25T10:21:11+00:00",
+   "articles": [
+    {
+     "outlet": "indienative",
+     "title": "ROSALÍA、ワールドツアー LUX Tour マイアミ公演より「La Perla」のライブ映像を公開！",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SV1UyLVhiTGlHbkxDdVE5dm9sQkI2QlFoc3pyYzVwekV0R25xZFA0V2x0M3ZabFVoMHNnbERtcVRqYjFtdjU1S3pnNFVMa1lZc011d3lnOFFVMl9m?oc=5",
+     "published": "2026-12-25T10:21:11+00:00",
+     "summary": "ROSALÍA、ワールドツアー LUX Tour マイアミ公演より「La Perla」のライブ映像を公開！ indienative"
+    },
+    {
+     "outlet": "NME Japan",
+     "title": "ロザリア、『ラックス』ツアーのコンサート・フィルムより“La Perla”の映像が公開",
+     "link": "https://nme-jp.com/news/175648/",
+     "published": "2026-12-25T10:00:43+00:00",
+     "summary": "ロザリアは最新『ラックス』ツアーを収録したコンサート・フィルムより“La Perla”の映像が公開されている。"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s21",
+   "label": "Bon Jovi 1984 studio history retrospective",
+   "artists": [
+    "Bon Jovi"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "au Webポータル",
+    "ｄメニューニュース"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "au Webポータル",
+    "ｄメニューニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-25T06:05:00+00:00",
+   "articles": [
+    {
+     "outlet": "ｄメニューニュース",
+     "title": "【1984年】ボン・ジョヴィはNYのスタジオの住み込み雑用係だった（東郷かおる子）",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRWFOVWkyNDd4MF9SdEM5TUJmYTV3YmZSWW9KMWJxR0g4SWdCamU5bG5kajdERDExSEY0RmZNR0VWdndTbGVWdWVNLW1QUVZ0b3V0RGxwWEgxV1FmVnVkQ0FOUmdVcWE0TkRZWnhUVDRhTHh1anlfQlNWZWVHbEJpU2ZNNVlYOUVNcUUzVFIxYjHSAZYBQVVfeXFMUEF1Q2RpZWJ5X1NjSHZHSm1NMTV4QktVdEgzMHZWeHZxeVJfaTZhNWlqaUw1UnJDNWgzN0dNbjhiRV9rQTBxVXdNNkQ3dmdTM3A3YXJjU0MxNFJVeGpGZm42QzF0MlhFQnRHdzVwUXZYNE8yWmpuZEwxbDBsWkZaTk44QTlxUVNhSnB0VERXYXhTN1Y5TW5R?oc=5",
+     "published": "2026-12-25T06:05:00+00:00",
+     "summary": "【1984年】ボン・ジョヴィはNYのスタジオの住み込み雑用係だった（東郷かおる子） ｄメニューニュース"
+    },
+    {
+     "outlet": "au Webポータル",
+     "title": "【1984年】ボン・ジョヴィはNYのスタジオの住み込み雑用係だった（東郷かおる子）",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81UTlQWm5JTnAxbllYVi1xUGJEVEFQb3N0eTBnaTR2YXhGZVpVVnlDbjZQUmg3M0hRWUVGeHpjcUQ3N1BKdUJnaU04cjBJZGp2NUU0U1dJWVJyMUl0OEhGZjBPcENCa3RvZ2o5cml3?oc=5",
+     "published": "2026-12-25T06:05:00+00:00",
+     "summary": "【1984年】ボン・ジョヴィはNYのスタジオの住み込み雑用係だった（東郷かおる子） au Webポータル"
+    }
+   ],
+   "shortlisted": false
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 0
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 0
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 22
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "failed",
+   "method": "取得できず",
+   "url": "",
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 10
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 4
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 1
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 1
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 30,
+   "kept": 0
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 2
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 0
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 16
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 0
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 7
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 6
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 25
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 1
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 8,
+   "kept": 1
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 22,
+   "kept": 4
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 30,
+   "kept": 1
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 14
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 2,
+   "kept": 2
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.creativeman.co.jp/feed/",
+   "fetched": 10,
+   "kept": 1
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 10,
+   "kept": 6
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 32,
+   "kept": 15
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 0
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 41,
+   "kept": 19
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 39,
+   "kept": 20
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 10,
+   "kept": 2
+  }
+ ],
+ "cost": {
+  "usd": 0.2423,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 18173,
+    "output_tokens": 4886
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 13838,
+    "output_tokens": 7218
+   }
+  ]
+ }
+}
