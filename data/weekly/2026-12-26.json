@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-26",
+ "start": "2026-12-20",
+ "intro": "今週はFrankie Valliの訃報やJustin Timberlakeのドキュメンタリーが連日話題に。DJ界ではゲーム音楽やAI音楽が注目されました。",
+ "cost_usd": 0.1758,
+ "news": [
+  {
+   "ref": "12-21:s0",
+   "title_ja": "Frankie Valliが92歳で死去、The Four Seasonsのリーダー",
+   "summary_ja": "The Four Seasonsのリーダーで、「Can't Take My Eyes Off You」のシンガーとして知られるFrankie Valliが92歳で亡くなりました。ミュージカル『Jersey Boys』のモデルにもなった人物です。",
+   "point_ja": "BBC、CNN、The Guardianなど10媒体が報じ、翌日も8媒体が続報を伝えました。"
+  },
+  {
+   "ref": "12-23:s15",
+   "title_ja": "Justin Timberlakeのドキュメンタリーが連日話題に",
+   "summary_ja": "Apple TVのドキュメンタリーシリーズ『Timberlake』で、本人がBritney Spearsとの過去などを語りました。Britneyは「Justinをそっとしておいて」と擁護し、最終話では未発表曲の一部も流れました。",
+   "point_ja": "12月20日から24日まで連日報じられ、23日はCNNやThe Guardianなど5媒体が取り上げました。"
+  },
+  {
+   "ref": "12-24:s7",
+   "title_ja": "Travis Scott、『GTA6』の俳優が出演する新MVを公開",
+   "summary_ja": "Travis Scottが「Burn This Shit Down」のミュージックビデオを公開しました。ゲーム『Grand Theft Auto VI』でLucia Caminosを演じたManni L. Perezが出演しています。",
+   "point_ja": "5媒体が報じてその日のトップに選ばれ、関連動画は約237万回再生されました。"
+  }
+ ],
+ "dj": [
+  {
+   "ref": "12-23:s57",
+   "title_ja": "Justiceの『GTA VI』スコアがダンス・アルバム1位に",
+   "summary_ja": "Justiceが手がけたゲーム『Grand Theft Auto VI』のスコアが、ビルボードのTop Dance Albumsチャートで初登場1位を獲得しました。関連動画は約480万回再生されています。",
+   "dj_point_ja": "ゲーム発の話題作はフロアのお客さんも知っている可能性があり、選曲の引き出しに入れておきたい作品です。"
+  },
+  {
+   "ref": "12-24:s47",
+   "title_ja": "Dom Dolla、BeatportでのAI生成音楽の増加に苦言",
+   "summary_ja": "Dom Dollaが、Beatportで増えているAI生成の音楽について「本当に気が滅入る」と語りました。「間違った理由でやっている人が多い」とし、「音楽を作る喜びを見つけて」と呼びかけています。",
+   "dj_point_ja": "曲を買って掘る場所の変化を知り、自分で曲を作る意味を考えるきっかけになる話題です。"
+  }
+ ]
+}
