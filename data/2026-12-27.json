@@ -1,0 +1,1435 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T09:05:26.158171+00:00",
+ "article_count": 182,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "今日は、NSYNC再結成の停滞報道やサブスク値上げの示唆、Doja Catの未発表曲放出など、アーティストの判断と業界の仕組みを考えられる話題が中心。Danceの新しい候補はなく、来日はKATSEYEの横浜アリーナ公演が目玉。",
+  "top": [
+   {
+    "id": "s14",
+    "title_ja": "NSYNC再結成ツアー停滞、Justin Timberlakeが決断せずと報道",
+    "genre": "POP",
+    "summary_ja": "NSYNCの再結成ツアーが進んでいないと報じられている。理由は、Justin Timberlakeが参加を最後まで約束しなかったためとされている。",
+    "why_ja": "Complexが報じた話題で、ドキュメンタリーで注目を集めているJustin Timberlakeをめぐる新たな続報。グループ再結成とソロ活動の関係を考えるきっかけになる。",
+    "debate_ja": "ソロで成功したメンバーに、グループ再結成の責任はある？",
+    "line_point": "NSYNC再結成ツアーが停滞。Justin Timberlakeが参加を約束しなかったためと報道。",
+    "reels": [
+     {
+      "hook": "再結成しないのは、わがまま？",
+      "angle": "停滞の報道を紹介→ソロの成功と再結成への期待のズレを論点に→自分の見解→あなたならどうするかをコメントで募る"
+     },
+     {
+      "hook": "再結成は、なぜこんなに難しい？",
+      "angle": "報道内容を整理し、メンバー全員の足並みがそろわないと再結成が動かないという構図を解説。断定はせず、報道ベースで伝える"
+     }
+    ]
+   },
+   {
+    "id": "s11",
+    "title_ja": "Lyor Cohen、音楽サブスクには値上げの余地ありと発言",
+    "genre": "POP",
+    "summary_ja": "Lyor Cohenが、音楽を聴く人にはもっとお金を払う余地があり、サブスク料金を上げる余地があるとの見方を示した。YouTubeが料金設定や世界での成長を検討する中での発言と報じられている。",
+    "why_ja": "AllHipHopが報じた話題。サブスク料金はリスナーの財布に直接関わり、アーティストへの還元とのバランスも議論できる。",
+    "debate_ja": "音楽サブスクの値上げ、あなたは受け入れる？",
+    "line_point": "Lyor Cohen、音楽サブスクは値上げの余地ありと発言。YouTubeが料金を検討中と報道。",
+    "reels": [
+     {
+      "hook": "サブスク、まだ安すぎるらしい",
+      "angle": "発言の内容を紹介→値上げはアーティスト支援か負担増かを論点に→自分の見解→許せる上限額をコメントで募る"
+     },
+     {
+      "hook": "音楽の値段、誰が決めてる？",
+      "angle": "YouTubeが料金設定と世界での成長を検討中という報道を軸に、サブスク料金が業界の仕組みとどうつながるかを解説"
+     }
+    ]
+   },
+   {
+    "id": "s0",
+    "title_ja": "Doja Cat、未発表曲20曲の『GIRLJUNK MIXTAPE』をサプライズ公開",
+    "genre": "POP",
+    "summary_ja": "Doja Catが、未発表曲20曲を集めた『GIRLJUNK MIXTAPE』を突然リリースした。直近3作のアルバム期の楽曲を収録し、作曲クレジットにはMac DeMarcoの名前もある。本人はSNSに「聴いても聴かなくてもいいけど、楽しんでくれたらうれしい」と書いた。",
+    "why_ja": "Billboard、Rolling Stone、NMEなど6媒体が報じた。アルバム制作の裏側が見える、蔵出し音源の一挙公開。",
+    "debate_ja": "ボツ曲の一挙公開、正規アルバムより価値がある？",
+    "line_point": "Doja Cat、未発表曲20曲のミックステープを突然公開。Mac DeMarcoも作曲に参加。",
+    "reels": [
+     {
+      "hook": "ボツ曲20曲、聴きたい派？",
+      "angle": "リリースの事実を紹介→未発表曲の放出はファンへのご褒美か、作品の価値を下げるかを論点に→自分の見解→意見を募る"
+     },
+     {
+      "hook": "Mac DeMarcoの名前に注目",
+      "angle": "直近3作のアルバム期の曲という点と、意外な作曲クレジットを紹介し、アルバムに入らなかった曲から制作の裏側を読み解く"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title_ja": "Lana Del Rey、新バラードを予告。大晦日にさらに発表へ",
+    "genre": "POP",
+    "summary_ja": "Lana Del Reyが新しいバラードを予告し、大晦日にさらに何かを出すと示した。10作目のアルバムは、タイトル・発売日・ジャンルが何度も変わってきたが、本人はついに完成したと語っている。",
+    "why_ja": "BillboardとRolling Stoneが報じた。変更が続いてきた10作目のアルバムが、完成を告げて動き出した。",
+    "debate_ja": "何度も延期されたアルバム、待つほど期待は高まる？",
+    "line_point": "Lana Del Rey、新バラードを予告。10作目アルバムは完成と本人。大晦日に続報か。",
+    "reels": [
+     {
+      "hook": "延期続きのアルバム、まだ待てる？",
+      "angle": "予告の内容を紹介→延期や方向転換は作品を良くするのかを論点に→自分の見解→待てる派か待てない派かを募る"
+     },
+     {
+      "hook": "タイトルも時期もジャンルも変わった",
+      "angle": "Rolling Stoneの記事をもとに、10作目のアルバムをめぐる変更の流れを時系列で整理し、大晦日に何が来るかを予想する"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title_ja": "Fat Joe、R. Kellyとの決別を振り返り、Ja Ruleと「Wonderful」を語る",
+    "genre": "Hip-Hop",
+    "summary_ja": "Fat Joeが、R. Kellyと距離を置いたことを振り返った。また、Ja Ruleと「Wonderful」にまつわる思い出を語り合った。",
+    "why_ja": "AllHipHopが報じたインタビュー。過去の共演者や作品とどう向き合うかは、ファンの間でも意見が分かれるテーマ。",
+    "debate_ja": "問題を抱えた共演者のいる名曲、今も楽しめる？",
+    "line_point": "Fat Joe、R. Kellyと距離を置いた過去を回想。Ja Ruleと「Wonderful」の思い出も。",
+    "reels": [
+     {
+      "hook": "作品とアーティストは切り離せる？",
+      "angle": "インタビューの事実を紹介→作品と作り手を分けて考えられるかを論点に→自分の見解→断定せず、さまざまな意見を募る"
+     },
+     {
+      "hook": "00年代ヒップホップの裏話",
+      "angle": "Fat JoeとJa Ruleが語った「Wonderful」の思い出を軸に、当時のシーンを知らない世代向けに背景を紹介する"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [],
+   "POP": [
+    {
+     "id": "s9",
+     "title_ja": "Mariah Carey「恋人たちのクリスマス」は人生を変えたと語る",
+     "note": "Mariah Careyが、自身のクリスマス曲がいちばん好きで、人生を変えたと語った。"
+    }
+   ],
+   "Hip-Hop": [
+    {
+     "id": "s24",
+     "title_ja": "Ken CarsonとPlayboi Carti「DEAF NOTE」のMV公開",
+     "note": "Ken CarsonとPlayboi CartiのMVが公開され、40時間で約90万回再生。"
+    },
+    {
+     "id": "s13",
+     "title_ja": "2Pac殺害事件のKeffe D、控訴審で新しい弁護士を起用",
+     "note": "前任の弁護士が亡くなったため、Keffe Dが新しい弁護士で控訴を続ける。"
+    }
+   ],
+   "Other": [
+    {
+     "id": "s25",
+     "title_ja": "ILLIT「Do the Dance」MVが9500万回再生",
+     "note": "9500万回再生に達したILLITのMVはこれで6本目。人気の広がりを数字で語れる。"
+    },
+    {
+     "id": "s23",
+     "title_ja": "Playboi Carti＆Kid Cudi「M3tamorphosis」MVから6年",
+     "note": "世代の違う2人が共演したMVの公開6周年。当時の反響を振り返れる。"
+    },
+    {
+     "id": "s26",
+     "title_ja": "ITZYのYUNA「Yet, but」MVから3年",
+     "note": "YUNAのソロ曲MVの公開3周年。メンバーのソロ活動を振り返るネタに。"
+    }
+   ]
+  },
+  "japan_tours": [
+   {
+    "id": "s20",
+    "title_ja": "KATSEYE、2027年1月に横浜アリーナ公演決定",
+    "note": "1月に横浜アリーナ。世界各地で完売が続くワールドツアーの日本公演。"
+   },
+   {
+    "id": "s16",
+    "title_ja": "ApolloRed1初来日公演に新鋭ラッパーya$me出演へ",
+    "note": "デビューから43日で出演。2nd Single『my shawty』を12月27日に配信。"
+   },
+   {
+    "id": "s17",
+    "title_ja": "ASIA POP GIRL FEST 2027日本公演、タイムテーブル発表",
+    "note": "HANA・4EVE・BINIの特別コラボステージが決定。"
+   }
+  ],
+  "tour_candidates": 3
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s0",
+   "label": "Doja Cat surprise-releases 'GIRLJUNK MIXTAPE' with 20 unreleased tracks",
+   "artists": [
+    "Doja Cat"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "Complex",
+    "Consequence",
+    "NME",
+    "Rolling Stone",
+    "Variety"
+   ],
+   "n_outlets": 6,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 6,
+   "score": 6,
+   "latest": "2026-12-27T08:27:26+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Doja Cat surprise-releases 20-track collection of unreleased songs, ‘GIRLJUNK MIXTAPE’",
+     "link": "https://www.nme.com/news/music/doja-cat-surprise-releases-20-track-collection-unreleased-songs-girljunk-mixtape-3979925",
+     "published": "2026-12-27T08:27:26+00:00",
+     "summary": "The mixtape features material from her last three album eras, with Mac DeMarco among the songwriting credits The post Doja Cat surprise-releases 20-track collection of unreleased songs, ‘GIRLJUNK MIXTAPE’ appeared first on NME ."
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
+     "link": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
+     "published": "2026-12-26T20:40:26+00:00",
+     "summary": "\"Enjoy my mixtape or don’t but i hope you do,\" singer wrote Saturday"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcnR1Qnh1QTdfSjZLUkR5Rkx4MWhhTEFiTXJMQms2bkxPRnM5Y2R2NExmUVdKOVBuOEZwWDFwaXdGN0duQnU1bWhnZTdyS2dCcDdKOW5CV3R4eWR3YXNjbHRPVGZzc1A4aVdOdVRzZ19LMWgzd0xnbUtad3pHdFdPdzNlemE4UVhOaFZTbTlidlA?oc=5",
+     "published": "2026-12-26T20:36:10+00:00",
+     "summary": "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here Billboard"
+    },
+    {
+     "outlet": "Complex",
+     "title": "Doja Cat Opens the Vault, Unwraps Surprise 'GIRLJUNK MIXTAPE'",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY1REMVEzLWQ0SGNvQ2w0amZKR2RnbW5LdHlhX1RzallnY01fUUlZZTNuSkVCcVVwaWJyazVBVXo0NVZpNHFEWWhBd2NqREVxRnZQbHNxb0wyYjVyVEpva01JNWk4YkxMSjBWY2JrNzc4OXc5RXkxV2VUVlNkTjRDRHVVZGpZYl92cXpHU3p1Nmd4ajU0OGhJTVIyU1JfY1ZXWDFQWEJaRDJuZw?oc=5",
+     "published": "2026-12-26T20:23:29+00:00",
+     "summary": "Doja Cat Opens the Vault, Unwraps Surprise 'GIRLJUNK MIXTAPE' Complex"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
+     "link": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
+     "published": "2026-12-26T19:55:51+00:00",
+     "summary": "Doja Cat is sliding into the end of the year with the surprise release of “Girljunk Mixtape,” which arrived on Saturday. The pop star dropped the project on streaming platforms and announced its release on social media. “Enjoy my mixtape or"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Doja Cat Releases GIRLJUNK MIXTAPE Featuring Unreleased Material",
+     "link": "https://consequence.net/2026/12/doja-cat-girljunk-mixtape-unreleased-material/",
+     "published": "2026-12-26T18:04:32+00:00",
+     "summary": "A 20-track collection of previously unreleased material spanning her Planet Her, Scarlet, and Vie eras. Doja Cat Releases GIRLJUNK MIXTAPE Featuring Unreleased Material Alex Young"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s1",
+   "label": "Meek Mill releases DJ Akademiks diss track 'AK47'",
+   "artists": [
+    "Meek Mill"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "Billboard",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-27T08:11:25+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
+     "link": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/",
+     "published": "2026-12-27T08:11:25+00:00",
+     "summary": "The Philadelphia rapper released the song alongside a Kid Art-directed video, three months after tensions between the pair resurfaced."
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "“Joe Budden Podcast” Questions Meek Mill’s DJ Akademiks Diss Track",
+     "link": "https://www.hotnewhiphop.com/1018962-joe-budden-podcast-meek-mill-dj-akademiks-diss-track",
+     "published": "2026-12-26T17:00:00+00:00",
+     "summary": "Joe Budden and his cohosts reacted to \"AK-47\" and wondered if rappers like Meek Mill should diss people like DJ Akademiks who aren't MCs. The post “Joe Budden Podcast” Questions Meek Mill’s DJ Akademiks Diss Track appeared first on HotNewHi"
+    }
+   ],
+   "chart": [
+    {
+     "id": "hszft1Y5atQ",
+     "title": "Meek Mill - AK47 (Official Video)",
+     "channel": "Meek Mill",
+     "published": "2026-12-25T05:00:09Z",
+     "hours_since": 52,
+     "views": 776575,
+     "url": "https://www.youtube.com/watch?v=hszft1Y5atQ",
+     "region": "US",
+     "rank": 9
+    }
+   ],
+   "video": {
+    "id": "hszft1Y5atQ",
+    "title": "Meek Mill - AK47 (Official Video)",
+    "channel": "Meek Mill",
+    "published": "2026-12-25T05:00:09Z",
+    "hours_since": 52,
+    "views": 776575,
+    "url": "https://www.youtube.com/watch?v=hszft1Y5atQ",
+    "region": "US",
+    "rank": 9
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s5",
+   "label": "Westside Gunn ends trolling after trading shots with Freddie Gibbs",
+   "artists": [
+    "Westside Gunn",
+    "Freddie Gibbs"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-27T06:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Westside Gunn Says It’s His ‘Last Time Trolling’ After Trading Shots With Freddie Gibbs",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV21OYm9JbjQ2TUZqemctbTV0LTVhUDhYcFo3ZjFSWHBMUDA2amRsUWpxdDRIMklZTTBQSzhSdGNPSFVDMzU0NEpJVl9MMHo5VnJPN3Y2Z0xNa3lydkt5d3JZS1VZYzh4bWJXb2RSR3pQUlMwUzhpMmVPNU9QaW5YNHpCaXIzVzFVOFF3LThR?oc=5",
+     "published": "2026-12-27T06:00:00+00:00",
+     "summary": "Westside Gunn Says It’s His ‘Last Time Trolling’ After Trading Shots With Freddie Gibbs Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s11",
+   "label": "Lyor Cohen sees room for higher music subscription prices",
+   "artists": [],
+   "genre": "POP",
+   "kind": "business",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-27T02:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Lyor Cohen Sees Room For Higher Music Subscription Prices",
+     "link": "https://allhiphop.com/news/lyor-cohen-music-subscription-prices/",
+     "published": "2026-12-27T02:00:00+00:00",
+     "summary": "Lyor Cohen thinks music listeners have room to spend more as YouTube weighs subscription pricing and global growth."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s8",
+   "label": "DJ Vlad takes shot at Peter Rosenberg over Ebro comments",
+   "artists": [
+    "DJ Vlad"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T21:39:49+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "DJ Vlad Takes Shot at Peter Rosenberg Over Ebro Comments: 'Broke Loser Talk'",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYmQyV0xLR3NhY0tIZ3Y3ekFjdFd4ZmtaWEFXSmVsY0psTGlxZ3hCVmt0YXkyeHlZZVoxU0dRbjc2THJCSHVHelJCQ0FZd252aHpTcndqQWN5SjFWc1VnSDZjM2lqUE54QlNSLU1rT3pFdUdmMFVpdjNBenMtbXVBUURfcUR1Ulk3R3dwbXBsMVJ4RG1EM0pJRTFn?oc=5",
+     "published": "2026-12-26T21:39:49+00:00",
+     "summary": "DJ Vlad Takes Shot at Peter Rosenberg Over Ebro Comments: 'Broke Loser Talk' Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s14",
+   "label": "NSYNC reunion tour stalled because Justin Timberlake 'never committed'",
+   "artists": [
+    "NSYNC",
+    "Justin Timberlake"
+   ],
+   "genre": "POP",
+   "kind": "tour",
+   "talk": 2,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T17:05:24+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "NSYNC Reunion Tour Reportedly Stalled Because Justin Timberlake 'Never Committed'",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWnFlbDZ3UmNiWjFWeURyUGJPMjdjUExGdmJRVEgyS2lGeWNIZWxOS0c0TmpULW8waUZPQ2xuMldTSVVGQWhQbDY2c0RmaXFJeV9GVnlCMzVyMGdiNXlVYnRSZFloZmpaRVB0ZFBXdng0cng5aHFqN0t4MWh6T1l0TFNyVWd0a1JzZ09fSjF6TWJQQU5wU1M0b2RmSnEyeDQ?oc=5",
+     "published": "2026-12-26T17:05:24+00:00",
+     "summary": "NSYNC Reunion Tour Reportedly Stalled Because Justin Timberlake 'Never Committed' Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s4",
+   "label": "Lana Del Rey teases new ballad, promises more on New Year's Eve",
+   "artists": [
+    "Lana Del Rey"
+   ],
+   "genre": "POP",
+   "kind": "announcement",
+   "talk": 1,
+   "outlets": [
+    "Billboard",
+    "Rolling Stone"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-27T00:18:29+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNejMxelA1ME9JdTQ5UnVqeWlUSFZnaDlMMzA3a2NYbVdXRWJUNE9XYlNoV1ZBd3JJN3BaZXBIdTc4ck9HUzU0MnJsMTUyOFBMbUVqWnZrdlExV01lWm53RmlaaGFQZ1lSX0JWbENyZHFhaXJXSzd4Mk10NWl3RWR3c2xUaGJ5OERxcmtrRUpEVjBucnZ3TWxpQ252RUhNa0psZVhpckM3TkFkQUZvVmlCdVhB?oc=5",
+     "published": "2026-12-27T00:18:29+00:00",
+     "summary": "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve Billboard"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Everything We Know About Lana Del Rey’s Tenth Album",
+     "link": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/",
+     "published": "2026-12-26T19:45:55+00:00",
+     "summary": "The project has changed names, release dates, and genres — but the singer-songwriter says her next release is finally finished"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s6",
+   "label": "Young Thug questions himself amid Mariah the Scientist breakup rumors",
+   "artists": [
+    "Young Thug",
+    "Mariah the Scientist"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-26T21:58:03+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Young Thug Asks 'What Am I Doing Wrong' Amid Mariah the Scientist Breakup Rumors",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckp3VFJxLUE5dE1UaWNnNkM1S1JLVlhaY0lwazhPaGZQNXdwWTJzNURsaWZnUG13bnZMR1RTUmk5UlNJS3ZPZkNfVW9aaWp2Tl85U1JxSXp6bXJpa2dEOVJ5REJhUVhHZElBVHZBRmR0NGcxRnJObmV0Q1pXOW5QOUt3VExDU2g2UjFnY2FLdzRXLWZXUnFTQmxsMA?oc=5",
+     "published": "2026-12-26T21:58:03+00:00",
+     "summary": "Young Thug Asks 'What Am I Doing Wrong' Amid Mariah the Scientist Breakup Rumors Complex"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Young Thug Fuels Mariah The Scientist Breakup Rumors Even More",
+     "link": "https://www.hotnewhiphop.com/1018966-young-thug-mariah-the-scientist-breakup-rumors",
+     "published": "2026-12-26T20:00:00+00:00",
+     "summary": "After all the drama Young Thug and Mariah The Scientist faced in recent years, things may be over between them. The post Young Thug Fuels Mariah The Scientist Breakup Rumors Even More appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s2",
+   "label": "Fat Joe reflects on R. Kelly split, debates 'Wonderful' with Ja Rule",
+   "artists": [
+    "Fat Joe",
+    "Ja Rule",
+    "R. Kelly"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-27T09:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Fat Joe Revisits R. Kelly Split And Debates “Wonderful” With Ja Rule",
+     "link": "https://allhiphop.com/news/fat-joe-revisits-r-kelly-split-and-debates-wonderful-with-ja-rule/",
+     "published": "2026-12-27T09:00:00+00:00",
+     "summary": "Fat Joe reflects on distancing himself from R. Kelly and trades memories with Ja Rule about their \"Wonderful\" history."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s22",
+   "label": "Paul Wall jokes about discovering he's white in response to fan's group chat",
+   "artists": [
+    "Paul Wall"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-27T07:01:23+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Paul Wall Jokes He 'Just Barely Found Out' He's White in Response to Fan’s Group Chat",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUS11QVBBWGpCRXM3eHl0ejJuSGwxTlNIWGZtLVkxRGREZzBaSWhhX1BYdHBfWkRLVGlTNGRxbjN3UEU0blI0ZGZPSzhNdWI5QmI4eFhwM1k0THc5WVBaeEl5cmdZSkdaV1NiUWNQM3VqdnZjSk9hb3ZYX2VoQUctVFRJV2E0VTQ?oc=5",
+     "published": "2026-12-27T07:01:23+00:00",
+     "summary": "Paul Wall Jokes He 'Just Barely Found Out' He's White in Response to Fan’s Group Chat Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s9",
+   "label": "Mariah Carey reflects on 'All I Want for Christmas Is You' success",
+   "artists": [
+    "Mariah Carey"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T18:55:24+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZW80MUFfVHAtb0NpLXBGd0IzQTFZb0ViQUYteTZtMTVQY0VJQktDck9VS0ZoaWw4a1BqUTNPdlBhOW05Q2NxQmxkdUd2aXJ0V0dwakNRdnNaejByZFBkeGdyNlZFa2NaV2NJdzVUU3M3TXpvTk5MN3E5OXFTSzJRdThVY0U1djN5R1JBdVVUSElrZnlHMkJuYTJQUW5qRkxfY013VWN0Vncydw?oc=5",
+     "published": "2026-12-26T18:55:24+00:00",
+     "summary": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’ Billboard"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s10",
+   "label": "Wham!'s 'Last Christmas' wins U.K. Christmas No. 1 for record third time",
+   "artists": [
+    "Wham!"
+   ],
+   "genre": "POP",
+   "kind": "chart",
+   "talk": 1,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T15:49:09+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSENZTS1mdnZKaWhJYzMwbVNLc25td19yVzlFR2VKM3VXUi12YTdNbERIQUwwcVJGZWNyQ3FpQWZOR2Y5X016YkFEOWhuM2kyNDJOc3N2Wk13X3RUZF9sY2pDeUFNbjh4WWoySFVHdjBjQjFxTzRqd19ydFdHQTV3SC1sNXhfUHdwdWdyUmdxLUphMnZhUkg1Z1Bmd2tFSmtwajA2LTh0NA?oc=5",
+     "published": "2026-12-26T15:49:09+00:00",
+     "summary": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time Billboard"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s13",
+   "label": "Keffe D gets new lawyer for 2Pac murder conviction appeal",
+   "artists": [],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 0,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-26T17:59:54+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Keffe D Gets New Lawyer for 2Pac Murder Appeal After Death of Michael Sanft",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONFA4eUZwdUZ5QmxaTHhWV3IzaENJRmNYNHpDbWlZbmptTGVzRXNnanpoQTFUZ2c3ZV80TE01UjNWZUtSeGRfTXo2a091U3hhaHNSNTY5Z3VJd1NlQkVRR2NGVG1qcEpXdUNXcGlaX3RUa2ducktqRDF2ZDhucjJ2SEg0Q2Q2Y3g5ZlFJWHNMNkFZY0d4clItNmVPSQ?oc=5",
+     "published": "2026-12-26T17:59:54+00:00",
+     "summary": "Keffe D Gets New Lawyer for 2Pac Murder Appeal After Death of Michael Sanft Complex"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Keefe D Gets New Attorney To Appeal Tupac Murder Conviction",
+     "link": "https://www.hotnewhiphop.com/1018950-keefe-d-new-attorney-appeal-tupac-murder-conviction",
+     "published": "2026-12-26T15:00:00+00:00",
+     "summary": "Duane \"Keefe D\" Davis' previous defense lawyer, Michael Sanft, had passed away in the midst of their appeal process over the Tupac case. The post Keefe D Gets New Attorney To Appeal Tupac Murder Conviction appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s15",
+   "label": "50 Cent confirms Floyd Mayweather documentary for 2027 with decade of footage",
+   "artists": [
+    "50 Cent"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "announcement",
+   "talk": 0,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-26T14:26:01+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "50 Cent’s Floyd Mayweather Doc Set For 2027: “Bigger Than The Diddy Doc”",
+     "link": "https://www.hotnewhiphop.com/1018946-50-cent-floyd-mayweather-doc-2027-bigger-than-diddy",
+     "published": "2026-12-26T14:26:01+00:00",
+     "summary": "We will see if the 50 Cent-backed \"The GOAT\" ends up panning out and frustrating Floyd Mayweather as much as \"The Reckoning\" angered Diddy. The post 50 Cent’s Floyd Mayweather Doc Set For 2027: “Bigger Than The Diddy Doc” appeared first on "
+    },
+    {
+     "outlet": "Complex",
+     "title": "50 Cent Confirms His Floyd Mayweather Documentary for 2027, Says He Obtained ‘A Decade of Footage’",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdzFpcE5UTlA3SXk3UW80ZFRST3RRU0UtNTFYdlpWM3BReTU5R2hVUnhIM1M2VGdFNk83bFZGY2tZdFNBM3dwMHNmeVR4YXNEa0s4Qzk2ejJXSjdJTmp0UUU3ZWoxaDRLQU96UDhmVy1pZzVTdmVVZ2JqMy13eFpvdkJPZ2dYZTlmU3EyMGJn?oc=5",
+     "published": "2026-12-26T06:03:01+00:00",
+     "summary": "50 Cent Confirms His Floyd Mayweather Documentary for 2027, Says He Obtained ‘A Decade of Footage’ Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s12",
+   "label": "DJ Drama cosigns Young Thug's new generation with Tezzus mixtape",
+   "artists": [
+    "DJ Drama",
+    "Young Thug",
+    "Tezzus"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-27T01:32:32+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "DJ Drama Might Have Just Put Us On To Young Thug’s Next Breakout Star",
+     "link": "https://allhiphop.com/rumors/tezzus-dj-drama-young-thug-ysl-next-star/",
+     "published": "2026-12-27T01:32:32+00:00",
+     "summary": "Young Thug’s new generation gets an old-school Gangsta Grillz cosign as Tezzus teams up with DJ Drama for a Christmas Day mixtape."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s7",
+   "label": "Ye teases 'wedding film' with Bianca Censori after star-studded celebration",
+   "artists": [
+    "Ye"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "announcement",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T21:50:00+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaFd5anJ1bWRqRTNIOWV0ckdMby10dDFQZnpIWWZKMlBOV2hKbG9lRFN5ZEUzMjNTRnMzWGNVZjFRRTZOODlidDRNSE44X2owa2ZTWUR4emhRN2lhU05OMTgzOVIwNTVrclhNWlJkaV9hb2lPVm1zUF96R1o1bVdFc05FRFRtV0pMeTB4QzJjSmdHWGo1cXEzbQ?oc=5",
+     "published": "2026-12-26T21:50:00+00:00",
+     "summary": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration Billboard"
+    }
+   ],
+   "chart": [
+    {
+     "id": "xDiYQl0XfYo",
+     "title": "back number - ヒロイン / from『“Grateful Yesterdays Tour 2026 asia” at Taipei Arena』",
+     "channel": "back number",
+     "published": "2026-12-11T11:00:18Z",
+     "hours_since": 382,
+     "views": 2367974,
+     "url": "https://www.youtube.com/watch?v=xDiYQl0XfYo",
+     "region": "JP",
+     "rank": 28
+    }
+   ],
+   "video": {
+    "id": "xDiYQl0XfYo",
+    "title": "back number - ヒロイン / from『“Grateful Yesterdays Tour 2026 asia” at Taipei Arena』",
+    "channel": "back number",
+    "published": "2026-12-11T11:00:18Z",
+    "hours_since": 382,
+    "views": 2367974,
+    "url": "https://www.youtube.com/watch?v=xDiYQl0XfYo",
+    "region": "JP",
+    "rank": 28
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s24",
+   "label": "Ken Carson and Playboi Carti release 'DEAF NOTE' music video",
+   "artists": [
+    "Ken Carson",
+    "Playboi Carti"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T14:20:03+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Ken Carson and Carti’s “DEAF NOTE” music video is out now. : Playboi Carti",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lTVNoWHpDYUdva053UElSaGNhN1ptZnVOanZKVWFMQWdKd0JmRUU3eHdBcC04SnZpN0lrdWs0SzREbV9JQ1NEMjhpVlZKMW5VOTRVWUNycDBSRWljUTVKcjNVQ0pLWldYbS1mbW5VU09semJnSktV?oc=5",
+     "published": "2026-12-26T14:20:03+00:00",
+     "summary": "Ken Carson and Carti’s “DEAF NOTE” music video is out now. : Playboi Carti Complex"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "IheUzodzG3w",
+    "title": "Ken Carson - deaf note (ft. Playboi Carti) [Official Video]",
+    "channel": "Ken Carson",
+    "published": "2026-12-25T17:01:15Z",
+    "hours_since": 40,
+    "views": 907525,
+    "url": "https://www.youtube.com/watch?v=IheUzodzG3w",
+    "views_per_hour": 22688
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s16",
+   "label": "ya$me prepares for Apollo Red1 debut Japan performance, releases 2nd single",
+   "artists": [
+    "ya$me"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Dellows News",
+    "クレアウェブ",
+    "ニコニコニュース"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [
+    "Dellows News",
+    "クレアウェブ",
+    "ニコニコニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-27T04:28:34+00:00",
+   "articles": [
+    {
+     "outlet": "クレアウェブ",
+     "title": "デビューから43日でApolloRed1初来日公演へ。HISPLINTERが見出した新鋭ラッパーya＄me、2nd Single『my shawty』を12月27日リリース",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0MUhSWDFBdG5DMnJPLXUzWHgwNzhMZV9VMnRJTWlqLW55d2tSZDdMVnpiX0JWVHdISFVOMjlROHpVT3RDajBBM3o1cG9IanNEN3h0WnA1bk9jQ3k3d1I0cTM0amQyRWF2YU1ESTNqOF9uUQ?oc=5",
+     "published": "2026-12-27T04:28:34+00:00",
+     "summary": "デビューから43日でApolloRed1初来日公演へ。HISPLINTERが見出した新鋭ラッパーya＄me、2nd Single『my shawty』を12月27日リリース クレアウェブ"
+    },
+    {
+     "outlet": "ニコニコニュース",
+     "title": "デビューから43日でApolloRed1初来日公演へ。HISPLINTERが見出した新鋭ラッパーya＄me、2nd",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oNHoybUxhVFB4dFQ1ZHlMRU5Telp6T1NqaF9qWlNJY0hzLWdlVEZPNlRlcVBzallzNTJkSzBEZ2J4OHpHcl9EZHl3WWtScXdsM0U3S3ZlWGxWckVsMzh0UzVhTUo2YVBIbEhFWlVHbDJWWVJlQzRXRzY2QQ?oc=5",
+     "published": "2026-12-27T03:30:27+00:00",
+     "summary": "デビューから43日でApolloRed1初来日公演へ。HISPLINTERが見出した新鋭ラッパーya＄me、2nd ニコニコニュース"
+    },
+    {
+     "outlet": "Dellows News",
+     "title": "ya$me、2nd Single『my shawty』を12月27日に配信",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBxRTdMSG1xdHpVRllFellRMm1LenNLMW9RdXJzaTl2cDNqbklITmhJOHpSbmdyTkZidThLcGpLdEt0SmM4Vl9R?oc=5",
+     "published": "2026-12-27T03:00:01+00:00",
+     "summary": "ya$me、2nd Single『my shawty』を12月27日に配信 Dellows News"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s17",
+   "label": "HANA, 4EVE, BINI collaborate at ASIA POP GIRL FEST 2027 Japan show",
+   "artists": [
+    "HANA",
+    "4EVE",
+    "BINI"
+   ],
+   "genre": "POP",
+   "kind": "festival",
+   "talk": 0,
+   "outlets": [
+    "にじめん"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "にじめん"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-27T00:56:49+00:00",
+   "articles": [
+    {
+     "outlet": "にじめん",
+     "title": "HANA・4EVE・BINIの特別コラボステージが決定！『ASIA POP GIRL FEST 2027』日本公演のタイムテーブル発表",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiM3l0ZDdvS2ljSkt6RUU5d3FmS2hCSTFNMmMtYVgwMFZyT1c4QXRJTERPN3RBT1JyNnV3bUhLX2lOMXZNWTRPQ242VlRTYi1DWHB0YzRISTh1Zw?oc=5",
+     "published": "2026-12-27T00:56:49+00:00",
+     "summary": "HANA・4EVE・BINIの特別コラボステージが決定！『ASIA POP GIRL FEST 2027』日本公演のタイムテーブル発表 にじめん"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s20",
+   "label": "KATSEYE announces Yokohama Arena performance in January as world tour continues",
+   "artists": [
+    "KATSEYE"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "山陽新聞"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-26T04:05:28+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "KATSEYE、来年1月に横浜アリーナ公演決定 世界各地で完売続出のツアーが日本上陸",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xc1lKMUoySVNVV0w3YVdfZ3BJZzFBclU2TW9udTZqR0tEdW1vaG5NSHdNQWwzRjZ6d002aWVRWTRGMks5SFdVRjdIeUplM1dQbjRrQWx6U3dUWkhkUnpMZUVlaEltYUVz?oc=5",
+     "published": "2026-12-26T04:05:28+00:00",
+     "summary": "KATSEYE、来年1月に横浜アリーナ公演決定 世界各地で完売続出のツアーが日本上陸 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s23",
+   "label": "Playboi Carti and Kid Cudi's 'M3tamorphosis' music video turns 6 years old",
+   "artists": [
+    "Playboi Carti",
+    "Kid Cudi"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T14:40:02+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Playboi Carti and Kid Cudi’s “M3tamorphosis” music video was released 6 years ago today.",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9McEpvdkh4OWF2OWkxTDZqejVoOEZ5OU02eFUwV2FqOE1BRVRZejg5Yk5zM3dCNld1bWNQY2IxdURUS2ZVbTJibHRiMFl4ZzRibWU0QmpnMzMyMGkwYy1wXzN4ZWV1cjI5emVfVERqYUJSaUI4cE9J?oc=5",
+     "published": "2026-12-26T14:40:02+00:00",
+     "summary": "Playboi Carti and Kid Cudi’s “M3tamorphosis” music video was released 6 years ago today. Complex"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s25",
+   "label": "ILLIT's 'Do the Dance' music video reaches 95 million YouTube views",
+   "artists": [
+    "ILLIT"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T14:10:02+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "ILLIT’s “Do the Dance” MV has reached 95M views on YouTube. It’s their 6th music video to reach this milestone.",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zc2xFRUlBaVpfOUcxRUdOOGhYUUtuc0lLU0JiSnF0RjYzWllpZkJycVlQRHhHZzNLYWdLRFFGR2VqY0d0UzNXdVhPLWhzYVpMV3lTaTEwVHlnWlZvT1RzT0ZsUk5uZDBESVE?oc=5",
+     "published": "2026-12-26T14:10:02+00:00",
+     "summary": "ILLIT’s “Do the Dance” MV has reached 95M views on YouTube. It’s their 6th music video to reach this milestone. Complex"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s26",
+   "label": "ITZY's YUNA's 'Yet, but' music video turns 3 years old",
+   "artists": [
+    "ITZY"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-26T12:50:03+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "ITZY’s YUNA’s “Yet, but” music video turns 3 years old today. : ITZY",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pZ2VlcUJ5aUhKWFJYUmF6ZzAxc0ZBSHd3Q0NpMGtvNVpFNUVQMWZCRkdpaHp6Y01BT2ZJR3RHaENDUXZJUndaVVpndnlYZFlQNWdsS2RtUTQ4MEg5UW50enFUajRMSTM5?oc=5",
+     "published": "2026-12-26T12:50:03+00:00",
+     "summary": "ITZY’s YUNA’s “Yet, but” music video turns 3 years old today. : ITZY Complex"
+    }
+   ],
+   "shortlisted": true
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 0
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 0
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 30
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 1
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "failed",
+   "method": "取得できず",
+   "url": "",
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 13
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 2
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 2
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 1
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 1
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 30,
+   "kept": 0
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 6
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 0
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 21
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 0
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 7
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 9
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 0
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 20,
+   "kept": 10
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 25,
+   "kept": 2
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 30,
+   "kept": 0
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 30
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 2,
+   "kept": 0
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.creativeman.co.jp/feed/",
+   "fetched": 10,
+   "kept": 1
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 6,
+   "kept": 2
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 22,
+   "kept": 5
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 1
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 46,
+   "kept": 16
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 33,
+   "kept": 11
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 9,
+   "kept": 1
+  }
+ ],
+ "cost": {
+  "usd": 0.2092,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 14040,
+    "output_tokens": 4266
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 14286,
+    "output_tokens": 5832
+   }
+  ]
+ }
+}
