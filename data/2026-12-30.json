@@ -1,0 +1,1811 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T09:41:03.167835+00:00",
+ "article_count": 197,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "今日はEXOの3人脱退やKanye Westの著作権判決など、契約や権利をめぐる話題が目立った。SZAの意味深なコメントやHilary Duffの音楽復帰など、アーティストの言葉から考察できる話題もそろった。",
+  "top": [
+   {
+    "id": "s1",
+    "title_ja": "EXOからBaekhyun・Chen・Xiuminの3人が脱退へ",
+    "genre": "POP",
+    "summary_ja": "SMエンターテインメントが、EXOのBaekhyun、Chen、Xiuminとの契約終了を発表したと報じられている。3人は2027年1月8日付で正式にグループを離れるとされる。",
+    "why_ja": "海外のBillboardに加え、日本のJOYSOUND 音楽ニュースも報じており、日本でも関心が高い話題。人気グループのメンバー構成が大きく変わる出来事でもある。",
+    "debate_ja": "契約終了で3人が脱退、グループの今後はどうなると思う？",
+    "line_point": "EXOのBaekhyun・Chen・Xiuminが1月8日付で脱退へ。SMが契約終了を発表と報道",
+    "reels": [
+     {
+      "hook": "EXOの3人脱退、あなたはどう受け止める？",
+      "angle": "発表内容を整理→今後のグループの形はどうなるかを論点に→自分の見解を述べる→コメントでファンの受け止めを募る"
+     },
+     {
+      "hook": "今回の脱退、実は契約の話",
+      "angle": "今回は契約終了という形での脱退。K-POPでメンバーの活動と事務所との契約がどう結びつくのかを、背景から分かりやすく解説"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "title_ja": "Kanye West、「Hurricane」著作権侵害で43.9万ドル支払いへ",
+    "genre": "Hip-Hop",
+    "summary_ja": "『Donda』収録の「Hurricane」をめぐる著作権侵害の裁判で、Kanye Westに43万9000ドルの最終判決が出たと報じられている。BillboardとHotNewHipHopが伝えている。",
+    "why_ja": "BillboardとHotNewHipHopの2媒体が報道。人気アルバムの収録曲でも、権利をめぐって高額の支払いにつながりうることを示す事例として語れる。",
+    "debate_ja": "ヒット曲の著作権トラブル、アーティストの責任はどこまで？",
+    "line_point": "Kanye West、『Donda』収録「Hurricane」の著作権侵害裁判で43万9000ドルの支払い判決",
+    "reels": [
+     {
+      "hook": "43.9万ドルの支払い判決、妥当だと思う？",
+      "angle": "判決の事実→著作権侵害の線引きと責任の所在を論点に→自分の見解を述べる→コメントで意見を募る"
+     },
+     {
+      "hook": "『Donda』の人気曲に何が起きた？",
+      "angle": "「Hurricane」がどんな曲かを振り返り、判決額43万9000ドルの重みを読み解く。訴えの詳細は報道の範囲で伝える"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title_ja": "SZAとTravis Scott、「Low」のMVを公式公開",
+    "genre": "POP",
+    "summary_ja": "SZAがTravis Scottとの『SOS』時代の曲「Low」のMVを公開した。Gibson Hazardが監督し、二人がUSS Solanaでレースをする内容と報じられている。SZAは「年の終わり、ひとつの時代の終わり」「ハードドライブに他に何があるか見てみよう」とコメントしたと伝えられている。",
+    "why_ja": "Billboard、Pitchfork、Rolling Stoneなど4媒体が報道。Travis Scottは「Burn This Shit Down」が英国2位・米国3位でYouTube音楽チャートに入っており、注目が続いている。",
+    "debate_ja": "SZAの「ハードドライブ」発言は新曲の予告だと思う？",
+    "line_point": "SZAとTravis Scottが「Low」MVを公開。SZAの「時代の終わり」発言にも注目",
+    "reels": [
+     {
+      "hook": "SZAの「時代の終わり」、何を意味する？",
+      "angle": "MV公開の事実→SZAの2つのコメントの意味を論点に→次の展開への自分の予想→コメントで考察を募る"
+     },
+     {
+      "hook": "なぜ今、『SOS』の曲のMV？",
+      "angle": "『SOS』時代の締めくくりとしての公開という背景を解説し、Travis Scottの最近の勢いをチャート順位から紹介"
+     }
+    ]
+   },
+   {
+    "id": "s18",
+    "title_ja": "Hilary Duff、2026年の音楽復帰は「一周した感覚」",
+    "genre": "POP",
+    "summary_ja": "Hilary DuffがBillboardのインタビューで、2026年に音楽活動へ戻ったことを「とても素敵で、一周して戻ってきた感覚」と語った。iHeartRadio Jingle Ball 2026のNY公演で「Last Christmas」を歌う動画も公開されている。",
+    "why_ja": "Billboardが取り上げ、Jingle Ball NY公演のパフォーマンス動画は公開から約115時間で約4万4800回再生。かつてのファンと新しいリスナーの両方で語れる話題。",
+    "debate_ja": "久しぶりの音楽カムバック、あなたは応援派？慎重派？",
+    "line_point": "Hilary Duff、2026年の音楽復帰を「一周して戻ってきた感覚」と語る",
+    "reels": [
+     {
+      "hook": "ブランクからの音楽復帰、アリだと思う？",
+      "angle": "インタビューの発言→時間を空けた復帰をどう受け止めるかを論点に→自分の見解を述べる→コメントで意見を募る"
+     },
+     {
+      "hook": "Jingle Ballで歌ったのはあの名曲",
+      "angle": "NY公演の「Last Christmas」の映像を軸に、復帰後の活動を報道の範囲で紹介し、インタビューの言葉と重ねる"
+     }
+    ]
+   },
+   {
+    "id": "s0",
+    "title_ja": "Mazzy Starの創設メンバーSuki Ewersが66歳で死去",
+    "genre": "Other",
+    "summary_ja": "Mazzy Starの創設メンバーで、キーボードなど複数の楽器を担当したSuki Ewersが66歳で亡くなった。カリフォルニアのドリームポップバンドのスタジオアルバム4作すべてに参加していた。",
+    "why_ja": "Billboard、NME、Pitchfork、Rolling Stoneなど6媒体が報道。「Fade Into You」で知られるバンドとして伝える動画も、公開11時間で約3万7000回再生されている。",
+    "debate_ja": "Mazzy Starの音楽、あなたにとっての魅力は？",
+    "line_point": "Mazzy Starの創設メンバーSuki Ewersが66歳で死去。スタジオアルバム全4作に参加",
+    "reels": [
+     {
+      "hook": "「Fade Into You」を支えた人を知ってる？",
+      "angle": "訃報の事実を落ち着いて伝える→バンドの音楽の魅力を論点に→自分の見解を述べる→コメントで好きな曲や思い出を募る"
+     },
+     {
+      "hook": "4作すべてに参加した創設メンバー",
+      "angle": "カリフォルニアのドリームポップバンドの歩みを、4枚のスタジオアルバムを軸に振り返り、追悼の形で紹介"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [
+    {
+     "id": "s38",
+     "title_ja": "ドイツのNibirii Festival 2027、第1弾出演者発表",
+     "note": "Deborah De Luca、Kobosilらが来年のドイツのフェスに出演予定"
+    },
+    {
+     "id": "s34",
+     "title_ja": "Never Sleep、英国フェスBlocの記録音源をカセット化",
+     "note": "Never Sleepが英国のフェスBlocのアーカイブ音源をカセットで発売へ"
+    }
+   ],
+   "POP": [
+    {
+     "id": "s27",
+     "title_ja": "Slayyyter、バイラルヒット「Crank」の制作を語る",
+     "note": "プロデューサー2人と制作を振り返り、「Crank」を「地獄の音」に例えた"
+    },
+    {
+     "id": "s19",
+     "title_ja": "Olivia Rodrigo、豪州の年間最終チャートで1位",
+     "note": "新作アルバムが2026年最後のARIAアルバムチャートで1位に"
+    }
+   ],
+   "Hip-Hop": [
+    {
+     "id": "s26",
+     "title_ja": "Jay-Z、訴訟でTony Buzbee弁護士の携帯電話の提出を要求",
+     "note": "悪意ある訴追で訴える中、告発撤回前のうそ発見器検査の結果も求めたと報道"
+    },
+    {
+     "id": "s6",
+     "title_ja": "Diddyの釈放予定日、2028年1月7日に前倒し",
+     "note": "釈放予定日が15日早まったと報道。予定日の変更は十数回目とされる"
+    }
+   ],
+   "Other": [
+    {
+     "id": "s31",
+     "title_ja": "『ザ・シンプソンズ』に出演した音楽ゲストたち",
+     "note": "George HarrisonからU2まで、人気アニメに豪華ミュージシャンが出演してきた裏話"
+    },
+    {
+     "id": "s33",
+     "title_ja": "Jay-Z『The Blueprint 2』を振り返る",
+     "note": "名盤の続編を2枚組にした挑戦の背景。スーパーボウルのヘッドライナー発表にちなむ解説"
+    },
+    {
+     "id": "s11",
+     "title_ja": "Kula Shaker、名盤『K』30周年で完全再録盤",
+     "note": "30周年記念の完全再録盤を発売し、タワレコ渋谷店でサイン会を開催した話題"
+    }
+   ]
+  },
+  "japan_tours": [
+   {
+    "id": "s9",
+    "title_ja": "Radiohead、19年ぶりの単独来日公演決定",
+    "note": "計5公演。チケットの種類なども発表されたと報じられている"
+   },
+   {
+    "id": "s10",
+    "title_ja": "MEUTE、2027年2月に初来日公演決定",
+    "note": "2027年2月10日、渋谷ストリームホールで開催"
+   }
+  ],
+  "tour_candidates": 2
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s0",
+   "label": "Mazzy Star founding member Suki Ewers dies at 66",
+   "artists": [
+    "Mazzy Star"
+   ],
+   "genre": "Other",
+   "kind": "death",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "Complex",
+    "NME",
+    "Pitchfork",
+    "Rolling Stone",
+    "Variety"
+   ],
+   "n_outlets": 6,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 6,
+   "score": 6,
+   "latest": "2026-12-30T09:28:50+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Mazzy Star founding member Suki Ewers dies aged 66: “We have lost a true artist”",
+     "link": "https://www.nme.com/news/music/mazzy-star-founding-member-suki-ewers-dies-aged-66-we-have-lost-a-true-artist-3980023",
+     "published": "2026-12-30T09:28:50+00:00",
+     "summary": "The multi-instrumentalist played on all four of the Californian dream-pop band’s studio albums The post Mazzy Star founding member Suki Ewers dies aged 66: “We have lost a true artist” appeared first on NME ."
+    },
+    {
+     "outlet": "Complex",
+     "title": "Mazzy Star Keyboardist Suki Ewers Dead at 66",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vMklnZWlIWGRTRGZDTVhKQ0JVbTc3dWRQeE9TMXl5aXo1NkhoVFdlSWJTMU16cUZIbTEyVE14bXRSRDZuM3Q3Q2JzR0JyQnV2eklydkR6dWtTN1JtazR2cUkzcjM0dVI5dUtuaXN6bmRnTmpaZVBlVFJhd0w4Zw?oc=5",
+     "published": "2026-12-30T00:41:56+00:00",
+     "summary": "Mazzy Star Keyboardist Suki Ewers Dead at 66 Complex"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Mazzy Star’s Suki Ewers Dead at 66",
+     "link": "https://www.rollingstone.com/music/music-news/mazzy-star-suki-ewers-dead-obituary-1235684727/",
+     "published": "2026-12-29T20:13:59+00:00",
+     "summary": "Multi-instrumentalist was previously a member of Opal, which became the \"Fade Into You\" band"
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Mazzy Star’s Suki Ewers Dies at 66",
+     "link": "https://pitchfork.com/story/mazzy-stars-suki-ewers-dies-at-66/",
+     "published": "2026-12-29T20:09:29+00:00",
+     "summary": "The multi-instrumentalist’s death leaves Hope Sandoval as the dream-pop greats’ last surviving member"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Mazzy Star Founding Member Suki Ewers Dies at 66",
+     "link": "https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554/",
+     "published": "2026-12-29T19:02:16+00:00",
+     "summary": "Suki Ewers, one of the founding members of Mazzy Star, the “dream-pop” group best known for the song “Fade Into You,” died Sunday at 66. The death was announced on the band’s Facebook account Monday, with no cause of death given. “We have l"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Suki Ewers, Founding Member of ‘Fade Into You’ Band Mazzy Star, Dies at 66",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTEh0bUZzZ09MMVpmM0RxbFJHNG1KNlpmUUpKQm1vaVNYbzZDZjQySXhOTzktVVRiSi1DYXZqT1hnSGY5TDZrczJUMHRNVnJDUWt1azJZbV9UMjFJM2RoOTJaYmVTcjZNUTkzTXhwX2hSMDlsT0FMdVJ5SUs1LUwzYzBFQ19xeU5tcGs1WXRydHhvWnJCSWVocGpXdWtwaTRLbkxGZU1QVU8?oc=5",
+     "published": "2026-12-29T17:23:10+00:00",
+     "summary": "Suki Ewers, Founding Member of ‘Fade Into You’ Band Mazzy Star, Dies at 66 Billboard"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "hYdCj2bvtPI",
+    "title": "Mazzy Star founder Suki Ewers, known for hit song ‘Fade Into You’, dead at 66",
+    "channel": "Page Six",
+    "published": "2026-12-29T22:30:11Z",
+    "hours_since": 11,
+    "views": 36975,
+    "url": "https://www.youtube.com/watch?v=hYdCj2bvtPI",
+    "views_per_hour": 3361
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s23",
+   "label": "GloRilla defends fun music against rap judgmentalism",
+   "artists": [
+    "GloRilla"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-29T22:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "GloRilla Calls Rap Audiences Judgmental As She Defends Fun Music",
+     "link": "https://allhiphop.com/news/glorilla-calls-rap-audiences-judgmental-as-she-defends-fun-music/",
+     "published": "2026-12-29T22:00:00+00:00",
+     "summary": "GloRilla addresses rap's judgmental audience, quick listening habits and why artists should keep trying after a song misses."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s26",
+   "label": "Jay-Z demands cellphone from Tony Buzbee in lawsuit",
+   "artists": [
+    "Jay-Z"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "Rolling Stone"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-29T19:11:46+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Jay-Z Demands Tony Buzbee’s Cellphone, Seeks Polygraph Results for Accuser Who Recanted",
+     "link": "https://www.rollingstone.com/music/music-news/jay-z-tony-buzbee-cellphone-polygraph-accuser-recanted-1235684663/",
+     "published": "2026-12-29T19:11:46+00:00",
+     "summary": "The music mogul, who is suing Buzbee for malicious prosecution, says discovery has confirmed his rape accuser took a lie detector test before publicly recanting"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "RFq0GWtvTV8",
+    "title": "JAY-Z wants Attorneys  Tony Buzzee Cell phone Records Searched",
+    "channel": "DOWN 2 EARTH  NetWork",
+    "published": "2026-12-29T02:13:34Z",
+    "hours_since": 31,
+    "views": 24280,
+    "url": "https://www.youtube.com/watch?v=RFq0GWtvTV8",
+    "views_per_hour": 783
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s25",
+   "label": "Future's ex-girlfriend accuses rapper of rape and domestic violence",
+   "artists": [
+    "Future"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-29T15:33:26+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Future’s ex-girlfriend accuses rapper of rape and domestic violence in lawsuit",
+     "link": "https://www.nme.com/news/music/futures-ex-girlfriend-accuses-rapper-of-rape-and-domestic-violence-in-lawsuit-3980010",
+     "published": "2026-12-29T15:33:26+00:00",
+     "summary": "Brittni Mealy, who shares a son with the rapper, is seeking damages and a jury trial The post Future’s ex-girlfriend accuses rapper of rape and domestic violence in lawsuit appeared first on NME ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s6",
+   "label": "Diddy's prison release date moves up to early 2028",
+   "artists": [
+    "Diddy"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 0,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop",
+    "Variety",
+    "XXL"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 4,
+   "score": 4,
+   "latest": "2026-12-29T22:36:23+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Diddy’s Prison Release Date Moves Up 15 Days to January 7, 2028 Amid Self-Help Class Rumors",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZmFIM1dKNS1oa0VpQlVFWjcxbWo3UlAxdUFZUjlRM2p1SEdKVm1taGM3a1RhM05kOGxCdFdlS3dCeWszWVdoNmc2OGEyRnQ2UlpqRVFUS1NFZldhMDdRcWtILWYyZkpUM2hyUVFESUlDRktSZEdYNk9TZ015cWc5WDNoUnVyeFBzLWc?oc=5",
+     "published": "2026-12-29T22:36:23+00:00",
+     "summary": "Diddy’s Prison Release Date Moves Up 15 Days to January 7, 2028 Amid Self-Help Class Rumors Complex"
+    },
+    {
+     "outlet": "XXL",
+     "title": "Diddy Moves Closer to Potential Prison Release in 2027",
+     "link": "https://www.xxlmag.com/diddy-moves-closer-2027-prison-release/",
+     "published": "2026-12-29T19:58:13+00:00",
+     "summary": "The date has changed over a dozen times. Continue reading…"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Diddy’s Prison Release Date Moved Up By A Significant Margin",
+     "link": "https://www.hotnewhiphop.com/1019089-diddy-prison-release-date-moved-up",
+     "published": "2026-12-29T18:28:42+00:00",
+     "summary": "Diddy's prison release date has been shifted around a ton as of late, but now, a new date appears to be in focus. The post Diddy’s Prison Release Date Moved Up By A Significant Margin appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "Variety",
+     "title": "Diddy’s Prison Release Date Moves Up to First Week of 2028",
+     "link": "https://variety.com/2026/music/news/diddy-prison-release-date-moves-to-first-week-2028-1236985536/",
+     "published": "2026-12-29T17:46:34+00:00",
+     "summary": "Sean “Diddy” Combs may be getting out of prison a bit earlier than expected as his release date has been moved up to the first week of 2028. The 57-year-old mogul, who is currently serving a 50-month sentence, is slated to be released from "
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "O-q21nONALA",
+    "title": "UPDATE: Diddy's release date moves up again to early January 2028",
+    "channel": "LiveNOW from FOX",
+    "published": "2026-12-29T23:35:04Z",
+    "hours_since": 10,
+    "views": 13133,
+    "url": "https://www.youtube.com/watch?v=O-q21nONALA",
+    "views_per_hour": 1313
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s2",
+   "label": "SZA and Travis Scott release 'Low' music video",
+   "artists": [
+    "SZA",
+    "Travis Scott"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Billboard",
+    "HotNewHipHop",
+    "Pitchfork",
+    "Rolling Stone"
+   ],
+   "n_outlets": 4,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 4,
+   "score": 4,
+   "latest": "2026-12-29T21:20:18+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "SZA & Travis Scott Race Aboard the ‘USS Solana’ in ‘SOS’ Era ‘Low’ Music Video: ‘End of the Year, End of an Era’",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb3R1elktUTNBUVpkY1B5c0s3aEVGS1d5Wmg4RHBKUl96X3RyUnk5YUpzVE1CVDFiX3hqeENRek50bzV4SlN0SF8tZ1JiRjJRb0JQSDdaSmY5MXl0VjhNZl8yMUt1dXNMYWN5MGJFMW1Fc3IwQUNCTmUwYVYtRXFJYXRTX204b25W?oc=5",
+     "published": "2026-12-29T21:20:18+00:00",
+     "summary": "SZA & Travis Scott Race Aboard the ‘USS Solana’ in ‘SOS’ Era ‘Low’ Music Video: ‘End of the Year, End of an Era’ Billboard"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "SZA & Travis Scott Officially Release “Low” Music Video",
+     "link": "https://www.hotnewhiphop.com/1019096-sza-travis-scott-low-music-video-2",
+     "published": "2026-12-29T19:42:43+00:00",
+     "summary": "SZA and Travis Scott have teamed up for the \"Low\" music video, which was directed by the talented Gibson Hazard. The post SZA & Travis Scott Officially Release “Low” Music Video appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Watch SZA and Travis Scott Drag Race Through a New “Low” Video",
+     "link": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/",
+     "published": "2026-12-29T18:08:57+00:00",
+     "summary": "The SOS track has a new visual to close out 2026"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "SZA Drops ‘Low’ Video With Travis Scott: ‘Let’s See What Else We Got on the Hard Drive’",
+     "link": "https://www.rollingstone.com/music/music-news/sza-low-music-video-travis-scott-1235684671/",
+     "published": "2026-12-29T17:59:53+00:00",
+     "summary": "The visual release comes more than four years after the release of SZA's second studio album SOS"
+    }
+   ],
+   "chart": [
+    {
+     "id": "vpx3xSFXfSo",
+     "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+     "channel": "Travis Scott",
+     "published": "2026-12-23T20:00:07Z",
+     "hours_since": 158,
+     "views": 14389765,
+     "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+     "region": "GB",
+     "rank": 2
+    },
+    {
+     "id": "vpx3xSFXfSo",
+     "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+     "channel": "Travis Scott",
+     "published": "2026-12-23T20:00:07Z",
+     "hours_since": 158,
+     "views": 14389765,
+     "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+     "region": "US",
+     "rank": 3
+    }
+   ],
+   "video": {
+    "id": "vpx3xSFXfSo",
+    "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+    "channel": "Travis Scott",
+    "published": "2026-12-23T20:00:07Z",
+    "hours_since": 158,
+    "views": 14389765,
+    "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+    "region": "GB",
+    "rank": 2
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s1",
+   "label": "EXO members Baekhyun, Chen, Xiumin to split from group",
+   "artists": [
+    "EXO"
+   ],
+   "genre": "POP",
+   "kind": "announcement",
+   "talk": 1,
+   "outlets": [
+    "Billboard",
+    "JOYSOUND 音楽ニュース"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [
+    "JOYSOUND 音楽ニュース"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2026-12-30T06:06:16+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Baekhyun, Chen and Xiumin Will Split With EXO In Early 2027",
+     "link": "https://www.billboard.com/pro/baekhyun-chen-xiumin-split-exo-early-2027/",
+     "published": "2026-12-30T06:06:16+00:00",
+     "summary": "The three singers will officially split from the boyband with effect from Jan. 8."
+    },
+    {
+     "outlet": "JOYSOUND 音楽ニュース",
+     "title": "EXOから3名脱退へ SMがベクヒョン、チェン、シウミンとの契約終了を発表",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QdVE5cHZoMVBtNDBqZFl1Z0d5M0h3Q0tWbnpzU29Jb0hiTXMxM1BqdkE2a1g5TGZtcmIwbWFNZ3E2ZkFxUEtyeE15WTI1cUR2RHc?oc=5",
+     "published": "2026-12-29T09:02:00+00:00",
+     "summary": "EXOから3名脱退へ SMがベクヒョン、チェン、シウミンとの契約終了を発表 JOYSOUND 音楽ニュース"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s5",
+   "label": "Kanye West ordered to pay $439K for 'Hurricane' copyright infringement",
+   "artists": [
+    "Kanye West"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 1,
+   "outlets": [
+    "Billboard",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-29T23:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Kanye West Must Pay $439K Following “Hurricane” Copyright Lawsuit",
+     "link": "https://www.hotnewhiphop.com/1019117-kanye-west-judgment-hurricane-copyright-infringement",
+     "published": "2026-12-29T23:00:00+00:00",
+     "summary": "\"Hurricane\" was one of the best songs on \"Donda,\" although now, Ye is going to have to pay a pretty penny for it. The post Kanye West Must Pay $439K Following “Hurricane” Copyright Lawsuit appeared first on HotNewHipHop ."
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Ye Hit With $439,000 Final Judgment After ‘Hurricane’ Copyright Infringement Trial",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOE9jWGd1VEtUMGVYY0JSZWd4empldFhpV25WWXAzc2xsU2txZzdKZDJMNkpKNGo3YXQ4XzMtd29aUU9wUXhKa1dtN2RIM2o1S0l6dGNzdXptOGRXX3VfMi1seThPYVVfSUVOTUM2bkhNRzNtelFLSU5TM3NmUUgwNG5LQ1UyR1FuU1duQ1NwNEc?oc=5",
+     "published": "2026-12-29T16:48:32+00:00",
+     "summary": "Ye Hit With $439,000 Final Judgment After ‘Hurricane’ Copyright Infringement Trial Billboard"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s3",
+   "label": "Lil Wayne receives first Hollywood Walk of Fame star of 2027",
+   "artists": [
+    "Lil Wayne"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "award",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop",
+    "Billboard",
+    "XXL"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2026-12-30T01:42:26+00:00",
+   "articles": [
+    {
+     "outlet": "XXL",
+     "title": "Lil Wayne to Get First Hollywood Walk of Fame Star of 2027",
+     "link": "https://www.xxlmag.com/lil-wayne-walk-of-fame-first-star-2027/",
+     "published": "2026-12-30T01:42:26+00:00",
+     "summary": "From Hollygrove to Hollywood. Continue reading…"
+    },
+    {
+     "outlet": "AllHipHop",
+     "title": "Lil Wayne Will Receive The First Hollywood Walk Of Fame Star Of 2027",
+     "link": "https://allhiphop.com/news/lil-wayne-first-hollywood-walk-of-fame-star-2027/",
+     "published": "2026-12-30T01:30:00+00:00",
+     "summary": "Lil Wayne will become the first entertainer honored on the Hollywood Walk of Fame in 2027 with a January 14 ceremony."
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027",
+     "link": "https://www.billboard.com/music/rb-hip-hop/lil-wayne-hollywood-star-walk-of-fame-2027-reaction-1236302294/",
+     "published": "2026-12-29T20:43:41+00:00",
+     "summary": "We have the date, time, location and info on how to stream."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s18",
+   "label": "Hilary Duff on returning to music in 2026",
+   "artists": [
+    "Hilary Duff"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-30T04:46:09+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Hilary Duff on Why Returning to Music In 2026 Was ‘So Sweet, Full Circle’",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84eWdhbDdTdWJ1Z09zNUhLQUxXc1NCMVloYkQtdTJrZnVxNmV2RDdIa1Ztc2lDaFdWS05COW9va1FSQnlVR2xjaWJlVWNsSm5YOFZ5MXpIUVFZSGUxdnEzUVVfbVlnei1oWVE1ZXdWd0VjMDdyM084cVVFOA?oc=5",
+     "published": "2026-12-30T04:46:09+00:00",
+     "summary": "Hilary Duff on Why Returning to Music In 2026 Was ‘So Sweet, Full Circle’ Billboard"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "BiJvaiX9-QM",
+    "title": "Hilary Duff performing Last Christmas at iHeartRadio Jingle Ball 2026 NYC",
+    "channel": "moment 2 live",
+    "published": "2026-12-25T15:00:19Z",
+    "hours_since": 115,
+    "views": 44884,
+    "url": "https://www.youtube.com/watch?v=BiJvaiX9-QM",
+    "views_per_hour": 390
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s24",
+   "label": "Gunplay reflects on 2008 DJ Vlad altercation",
+   "artists": [
+    "Gunplay"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-30T02:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Gunplay Says He Has No Regrets Over 2008 DJ Vlad Altercation",
+     "link": "https://allhiphop.com/news/gunplay-dj-vlad-2008-altercation-no-regrets/",
+     "published": "2026-12-30T02:00:00+00:00",
+     "summary": "Gunplay revisits an encounter with DJ Vlad that led to a judgment against Rick Ross and criticizes Hip-Hop's business culture."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s27",
+   "label": "Slayyyter on viral hit 'Crank' in 'The Breakdown' video",
+   "artists": [
+    "Slayyyter"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Rolling Stone"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-29T17:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Slayyyter Likens Her Viral Hit ‘Crank’ to the ‘Sounds of Hell’ in New ‘The Breakdown’ Video",
+     "link": "https://www.rollingstone.com/music/music-news/slayyyter-crank-breakdown-interview-1235684492/",
+     "published": "2026-12-29T17:00:00+00:00",
+     "summary": "Producers Austin Corona and Wyatt Bernard join Grammy-nominated singer to discuss how her viral song came together"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s13",
+   "label": "Frank Ocean debuts first new song in six years",
+   "artists": [
+    "Frank Ocean"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 1,
+   "outlets": [
+    "DJ Mag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-29T15:19:55+00:00",
+   "articles": [
+    {
+     "outlet": "DJ Mag",
+     "title": "Frank Ocean debuts first new song in six years",
+     "link": "https://djmag.com/news/frank-ocean-debuts-first-new-song-six-years",
+     "published": "2026-12-29T15:19:55+00:00",
+     "summary": "Following weeks of social media rumours about new material, he shared the song via an Instagram post"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s34",
+   "label": "Never Sleep to release archival recordings from UK festival Bloc on cassette · News ⟋ RA",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Resident Advisor"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-30T09:02:18+00:00",
+   "articles": [
+    {
+     "outlet": "Resident Advisor",
+     "title": "Never Sleep to release archival recordings from UK festival Bloc on cassette · News ⟋ RA",
+     "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBSMVZkeWJQQTZ5d2JlSEI0VHRMcFdWTVlUNXZ3UnNKMnFtQTFpcTJ5TXkzcDUzT3NaRzRnWQ?oc=5",
+     "published": "2026-12-30T09:02:18+00:00",
+     "summary": "Never Sleep to release archival recordings from UK festival Bloc on cassette · News ⟋ RA Resident Advisor"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s19",
+   "label": "Olivia Rodrigo finishes Australian chart year at No. 1",
+   "artists": [
+    "Olivia Rodrigo"
+   ],
+   "genre": "POP",
+   "kind": "chart",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-30T05:15:57+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Olivia Rodrigo Finishes the Chart Year In Australia at No. 1",
+     "link": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-finishes-chart-year-australia-no-1-1236414916/",
+     "published": "2026-12-30T05:15:57+00:00",
+     "summary": "Rodrigo takes out top spot on the final ARIA Albums Chart for 2026 with \"You Seem Pretty Sad For A Girl So In Love,\" and brings some festive cheer to the singles frame with “take me home (4 christmas).”"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s22",
+   "label": "Common teams with Bilt to raise money for youth housing",
+   "artists": [
+    "Common"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-30T03:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Common Teams With Bilt To Raise Money For Youth & Help Pay Rent",
+     "link": "https://allhiphop.com/news/common-teams-with-bilt-to-raise-money-for-youth-help-pay-rent/",
+     "published": "2026-12-30T03:00:00+00:00",
+     "summary": "Common's partnership with Bilt will raise money for Free to Dream and give renters a chance at up to $2,500 for housing."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s36",
+   "label": "Victoria Monét Recalls First Beyoncé Meeting Ahead Of Grammy Faceoff",
+   "artists": [],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-29T23:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Victoria Monét Recalls First Beyoncé Meeting Ahead Of Grammy Faceoff",
+     "link": "https://allhiphop.com/news/victoria-monet-recalls-first-beyonce-meeting-ahead-of-grammy-faceoff/",
+     "published": "2026-12-29T23:00:00+00:00",
+     "summary": "Victoria Monét remembers her first meeting with Beyoncé as the R&B stars prepare to compete at the 2027 Grammy Awards."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s37",
+   "label": "Tomorrowland Thailand could take place across two weeks in 2027, report says",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "DJ Mag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-29T16:32:47+00:00",
+   "articles": [
+    {
+     "outlet": "DJ Mag",
+     "title": "Tomorrowland Thailand could take place across two weeks in 2027, report says",
+     "link": "https://djmag.com/news/tomorrowland-thailand-could-take-place-across-two-weeks-2027-report-says",
+     "published": "2026-12-29T16:32:47+00:00",
+     "summary": "Government officials are encouraging the extension of the event to boost tourism and generate longer stays in the country"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s38",
+   "label": "Nibirii Festival 2027 line-up: first names announced",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "DJ Mag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-29T15:32:57+00:00",
+   "articles": [
+    {
+     "outlet": "DJ Mag",
+     "title": "Nibirii Festival 2027 line-up: first names announced",
+     "link": "https://djmag.com/news/nibirii-festival-2027-line-first-names-announced",
+     "published": "2026-12-29T15:32:57+00:00",
+     "summary": "Deborah De Luca, Kobosil and more will play the German festival next year"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s14",
+   "label": "Mafidzodzo, South African amapiano artist, dies at 29",
+   "artists": [
+    "Mafidzodzo"
+   ],
+   "genre": "Dance",
+   "kind": "death",
+   "talk": 0,
+   "outlets": [
+    "Resident Advisor"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-29T13:04:35+00:00",
+   "articles": [
+    {
+     "outlet": "Resident Advisor",
+     "title": "South African amapiano artist Mafidzodzo dies aged 29 · News ⟋ RA",
+     "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9haXc0TVBwNWxhUGdSUUJ0OHk4bmlJUThsYWhyU3doLVl5VGlJTDh6YVJXT0tFTWM2MmVpNg?oc=5",
+     "published": "2026-12-29T13:04:35+00:00",
+     "summary": "South African amapiano artist Mafidzodzo dies aged 29 · News ⟋ RA Resident Advisor"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s16",
+   "label": "Harry Styles shares behind-the-scenes 'Berlin, Berlin' film",
+   "artists": [
+    "Harry Styles"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "NME"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-29T11:51:27+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Harry Styles shares surprise behind-the-scenes film ‘Berlin, Berlin’ documenting making of latest album",
+     "link": "https://www.nme.com/news/music/harry-styles-shares-behind-the-scenes-film-berlin-berlin-making-of-album-3979999",
+     "published": "2026-12-29T11:51:27+00:00",
+     "summary": "The 10-minute film features footage of the singer in the studio with Kid Harpoon, Tom Skinner and Nils Frahm The post Harry Styles shares surprise behind-the-scenes film ‘Berlin, Berlin’ documenting making of latest album appeared first on "
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s10",
+   "label": "MEUTE announces Japan debut performance in February 2027",
+   "artists": [
+    "MEUTE"
+   ],
+   "genre": "Dance",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "Dellows News"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "Dellows News"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-29T20:19:53+00:00",
+   "articles": [
+    {
+     "outlet": "Dellows News",
+     "title": "MEUTE初来日公演、2027年2月10日に渋谷ストリームホールで開催",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBrb25rbjVTa2sxMGo1eWJfNlRtMWZKc1FqcU5WSHlncHQ5MDVzY3locERHbjBJNm9qVXVTTnpmYUFkTGpGQmhZ?oc=5",
+     "published": "2026-12-29T20:19:53+00:00",
+     "summary": "MEUTE初来日公演、2027年2月10日に渋谷ストリームホールで開催 Dellows News"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s9",
+   "label": "Radiohead announces 19-year solo Japan tour with 5 shows",
+   "artists": [
+    "Radiohead"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "山陽新聞"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-29T18:45:55+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "レディオヘッド、“19年ぶり”単独来日公演が決定 計5公演＆チケット種類など発表【一覧】",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9za0QxVlM4b3NvN19VbVl5MlF0cGwteS14QS1HZldFRFREZTh3Z2dBdGhMcmpzcFBIcUYycmxXRnBOdWxLbzdDU1A2SEZjY0ZlN2F5eGlidmYtOTZ3bHREQVFDSzlwMG8?oc=5",
+     "published": "2026-12-29T18:45:55+00:00",
+     "summary": "レディオヘッド、“19年ぶり”単独来日公演が決定 計5公演＆チケット種類など発表【一覧】 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s28",
+   "label": "PJ Harvey curates year-end playlist with Kim Gordon, Fontaines D.C.",
+   "artists": [
+    "PJ Harvey"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Rolling Stone"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-29T20:48:44+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "PJ Harvey Closes Out the Year With Two-Hour Playlist Featuring Kim Gordon, Fontaines D.C.",
+     "link": "https://www.rollingstone.com/music/music-news/pj-harvey-2026-playlist-1235684807/",
+     "published": "2026-12-29T20:48:44+00:00",
+     "summary": "Singer-songwriter picked 35 songs she said inspired her as she worked on her new book and album this year"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s15",
+   "label": "King Crimson releases new mix of 'The Court of the Crimson King'",
+   "artists": [
+    "King Crimson"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Consequence"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-29T16:38:22+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "King Crimson Unveil New Mix of “The Court of the Crimson King” Combining 1969 Studio and 2018 Live Versions",
+     "link": "https://consequence.net/2026/12/king-crimson-the-court-of-the-crimson-king-2026-mix/",
+     "published": "2026-12-29T16:38:22+00:00",
+     "summary": "The mix comes courtesy of the ongoing \"Stormy Mondays\" series curated by Alex \"Stormy\" Mundy. King Crimson Unveil New Mix of “The Court of the Crimson King” Combining 1969 Studio and 2018 Live Versions Langdon Hickman"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s11",
+   "label": "Cooler Shaker marks 30 years with complete 'K' rerecording",
+   "artists": [
+    "Cooler Shaker"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "山陽新聞"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-29T16:30:22+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "クーラ・シェイカーがタワレコ渋谷店でサイン会開催 名盤『K』の30周年記念完全再録盤を発売",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWk3NTR6S3dFNXpIa29vLVNLQWdCOFJlc29kYThkbXNfQ0ZPYmNZRUhDRVRpMFdPZ1Z6MFdwMGM4c1hlOEQxTFRlaTIwUTlCdGFab3lmVklJcHdzamIwVHZwTGxIVWdyMTVtc3VjZlB3ZGNNbnZQcDhXbEFFdEtVRjN0TlQ5S21pZGFYVTFzM2syTEF4VmEzUURPanhYNmZxaldlS0R0X2duNFRzOWFCOHFHbXdHaVI4MHcxZUVvTkJHRUFiemFBZGpsZw?oc=5",
+     "published": "2026-12-29T16:30:22+00:00",
+     "summary": "クーラ・シェイカーがタワレコ渋谷店でサイン会開催 名盤『K』の30周年記念完全再録盤を発売 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s30",
+   "label": "Johnny Kid biography and rockabilly history retrospective",
+   "artists": [
+    "Johnny Kidd"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-29T13:58:22+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "ジョニー・キッドの真のロックンロール：「Shakin’ All Over」を生んだ海賊姿のフロントマン",
+     "link": "https://www.udiscovermusic.jp/stories/johnny-kidd-tribute",
+     "published": "2026-12-29T13:58:22+00:00",
+     "summary": "1960年の全英No.1「Shakin’ All Over」で英国ロック史に名を刻んだジョニー・キッド＆ザ・パイレーツ。録音に参加した名手、眼帯と短剣を用いたライヴ、ミック・グリーンとニック・シンパーらとの活動を振り返る。 The post ジョニー・キッドの真のロックンロール：「Shakin’ All Over」を生んだ海賊姿のフロントマン appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s31",
+   "label": "The Simpsons music guests feature retrospective",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-29T13:54:08+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "『ザ・シンプソンズ』に出演した音楽ゲスト・ベスト15：ジョージ・ハリスンからU2まで",
+     "link": "https://www.udiscovermusic.jp/udiscoverlist/the-simpsons-musical-guest-stars",
+     "published": "2026-12-29T13:54:08+00:00",
+     "summary": "1989年の放送開始以来、TVアニメ『ザ・シンプソンズ』には、実に華やかな顔ぶれのミュージシャンたちがゲスト出演してきた。90年代の子どもたちに往年の名アーティストを紹介する機会となった一方、当時の人気スターたちが、世界で最も有名なアニメ番組に登場するという異色のクロスオーバーも実現している。 The post 『ザ・シンプソンズ』に出演した音楽ゲスト・ベスト15：ジョージ・ハリスンからU2まで appeared first on uDiscoverMusic | 洋楽につい"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s32",
+   "label": "Ice Cube 'Kill At Will' EP retrospective and analysis",
+   "artists": [
+    "Ice Cube"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-29T13:45:18+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "アイス・キューブ『Kill At Will』解説：怒りと社会への視線を凝縮した1990年の傑作EP",
+     "link": "https://www.udiscovermusic.jp/stories/ice-cube-kill-at-will-feature",
+     "published": "2026-12-29T13:45:18+00:00",
+     "summary": "アイス・キューブが1990年に発表した7曲入りEP『Kill At Will』。チャック・D参加曲や「Jackin’ For Beats」「The Product」「Dead Homiez」を通して作品の魅力と制作背景を解説。 The post アイス・キューブ『Kill At Will』解説：怒りと社会への視線を凝縮した1990年の傑作EP appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s21",
+   "label": "Fatboy Slim's full Brighton Big Beach Boutique 2026 set available",
+   "artists": [
+    "Fatboy Slim"
+   ],
+   "genre": "Dance",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "DJ Mag"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2026-12-29T13:41:36+00:00",
+   "articles": [
+    {
+     "outlet": "DJ Mag",
+     "title": "Watch Fatboy Slim's full Brighton Big Beach Boutique 2026 set",
+     "link": "https://djmag.com/news/watch-fatboy-slims-full-brighton-big-beach-boutique-2026-set",
+     "published": "2026-12-29T13:41:36+00:00",
+     "summary": "The uploaded set captures footage from all four nights of his Brighton Beach shows this past summer"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s33",
+   "label": "Jay-Z 'The Blueprint 2' retrospective and analysis",
+   "artists": [
+    "Jay-Z"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2026-12-29T12:33:06+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "ジェイ・Z『The Blueprint 2: The Gift & The Curse』解説：名盤の続編の2枚組に詰め込んだ挑戦と野心",
+     "link": "https://www.udiscovermusic.jp/columns/the-review-of-jay-z-the-blueprint-2-the-gift-the-curse",
+     "published": "2026-12-29T12:33:06+00:00",
+     "summary": "第61回スーパーボウルのハーフタイムショーでジェイ・Z（JAŸ-Z）がヘッドライナーを務めることが発表となった。これを記念してジェイ・Zの集中連載をお届け。第7回は、2002年に発売された7枚目のアルバム『The Blueprint 2: The Gift & The Curse』について。 The post ジェイ・Z『The Blueprint 2: The Gift & The Curse』解説：名盤の続編の2枚組に詰め込んだ挑戦と野心 appeared first o"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s4",
+   "label": "Journey members Neal Schon and Jonathan Cain reconcile",
+   "artists": [
+    "Journey"
+   ],
+   "genre": "Other",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "Rolling Stone",
+    "Variety"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-30T04:20:30+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
+     "link": "https://www.rollingstone.com/music/music-news/journey-neal-schon-jonathan-end-feud-1235685022/",
+     "published": "2026-12-30T04:20:30+00:00",
+     "summary": "“They got us together to talk, and they say, ‘Look at all these fans. Are you guys gonna end up going out hating each other?’\" said Cain"
+    },
+    {
+     "outlet": "Variety",
+     "title": "Journey’s Neal Schon and Jonathan Cain Say They’ve Reconciled, With the Help of Their Wives, the Lord and ChatGPT",
+     "link": "https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664/",
+     "published": "2026-12-29T22:27:32+00:00",
+     "summary": "For years, if anyone was going to cite an example of band members sticking with a group despite apparently despising each other (not counting brother acts), music fans would have named Neal Schon and Jonathan Cain, the oft-feuding, occasion"
+    }
+   ],
+   "shortlisted": false
+  },
+  {
+   "id": "s20",
+   "label": "Roger Waters, Tom Morello, Shirley Manson criticize US Cuba strikes",
+   "artists": [
+    "Roger Waters",
+    "Tom Morello",
+    "Garbage"
+   ],
+   "genre": "Other",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "NME",
+    "Rolling Stone"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2026-12-29T15:12:58+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Roger Waters, Tom Morello, Garbage’s Shirley Manson Criticize U.S.’s Cuba Strikes",
+     "link": "https://www.rollingstone.com/music/music-news/roger-waters-tom-morello-shirley-manson-us-cuba-strikes-1235684592/",
+     "published": "2026-12-29T15:12:58+00:00",
+     "summary": "\"The U.S. is a murderous, criminal, terrorist state,\" former Rage Against the Machine guitarist Tom Morello writes"
+    },
+    {
+     "outlet": "NME",
+     "title": "Roger Waters, Tom Morello, Garbage’s Shirley Manson and more speak out over US strikes on Cuba",
+     "link": "https://www.nme.com/news/music/roger-waters-tom-morello-garbage-shirley-manson-speak-out-us-strikes-cuba-3979991",
+     "published": "2026-12-29T10:28:15+00:00",
+     "summary": "The Garbage frontwoman said she was “sickened and heartbroken”, while Cuban-born producer Emilio Estefan welcomed the news The post Roger Waters, Tom Morello, Garbage’s Shirley Manson and more speak out over US strikes on Cuba appeared firs"
+    }
+   ],
+   "shortlisted": false
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 1
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 6
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 32
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 1
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "failed",
+   "method": "取得できず",
+   "url": "",
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 15
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 6
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 7
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 3
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 5
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 30,
+   "kept": 2
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 4
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 0
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 16
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 4
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 17
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 4
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 21,
+   "kept": 11
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 26,
+   "kept": 8
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 30,
+   "kept": 0
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 0
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索・該当なし",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.creativeman.co.jp/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 8,
+   "kept": 2
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 25,
+   "kept": 7
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索・該当なし",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 42,
+   "kept": 15
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 40,
+   "kept": 11
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 7,
+   "kept": 0
+  }
+ ],
+ "cost": {
+  "usd": 0.3061,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 16118,
+    "output_tokens": 5085
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 16014,
+    "output_tokens": 10025
+   }
+  ]
+ }
+}
