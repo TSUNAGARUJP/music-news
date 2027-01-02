@@ -1,0 +1,2055 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T09:26:39.892767+00:00",
+ "article_count": 165,
+ "picks": {
+  "model": "claude-opus-5-5",
+  "overview": "年明けは、Rainのミャンマー公演決行、Tyler, the Creatorの中傷キャンペーン発言、QuavoのMigos再評価の訴えなど、アーティストの行動や発言をめぐって議論が起きやすい話題が中心。来日関連では、Radioheadの公演詳細やThe Weekndの天野喜孝アートワーク盤など、日本に関わる話題が多い。",
+  "top": [
+   {
+    "id": "s14",
+    "title_ja": "Rain、中止要請の中でミャンマー大晦日公演を決行",
+    "genre": "POP",
+    "summary_ja": "K-popスターのRainが、国連の人権専門家や民主化運動の活動家から中止を求められる中、ミャンマー・ヤンゴンで大晦日公演を行ったと報じられている。BBCは、クーデター以降に公演した中で最大のK-popアクトだと伝えた。所属事務所は、公演に政治的な目的はないと説明している。",
+    "why_ja": "BBCとVarietyが報道。ミャンマー政府は長年、国際的に距離を置かれてきたため、公演の是非をめぐって賛否の声が出ている。",
+    "debate_ja": "アーティストの公演は政治と切り離せる？あなたはどう考える？",
+    "line_point": "Rain、中止要請の中ミャンマー公演を決行。事務所は政治目的を否定（BBC・Variety報道）",
+    "reels": [
+     {
+      "hook": "音楽と政治、切り離せると思う？",
+      "angle": "公演決行の事実→中止を求めた側と事務所の主張を両方紹介→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "中止要請から決行まで、経緯を整理",
+      "angle": "中止を求める声が上がってから公演当日までを時系列で解説し、双方の主張と論点を中立に整理する"
+     }
+    ]
+   },
+   {
+    "id": "s38",
+    "title_ja": "Tyler, the Creator、自分は中傷キャンペーンの被害者と主張",
+    "genre": "Hip-Hop",
+    "summary_ja": "Tyler, the Creatorが、今年SNSで多くの批判を浴びたことについて、中傷キャンペーンの一環だと考えていると語ったと報じられている。本人が、自分への批判の背景をどう見ているかを明かした形だ。",
+    "why_ja": "HotNewHipHopが報道。人気ラッパー本人が自分への批判の構造に言及しており、SNS時代の批判のあり方を考えるきっかけになる。",
+    "debate_ja": "SNSの批判、正当な意見と中傷の境界はどこにある？",
+    "line_point": "Tyler, the Creator、今年のSNSでの批判は中傷キャンペーンだったと主張",
+    "reels": [
+     {
+      "hook": "叩かれたのは、作られた流れだった？",
+      "angle": "本人の発言の事実→批判と中傷の違いという論点→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "有名人への批判、どう広がる？",
+      "angle": "SNSで批判が広がる仕組みを一般論として解説し、本人の主張と照らし合わせる（断定はしない）"
+     }
+    ]
+   },
+   {
+    "id": "s12",
+    "title_ja": "Quavo、Migosの影響をもっと認めてほしいと訴え",
+    "genre": "Hip-Hop",
+    "summary_ja": "Quavoが、今のラッパーたちは自分たちのサウンドのルーツを認めていないと語り、現代ヒップホップへのMigosの影響をもっと評価してほしいと訴えた。プロデューサーのMurda Beatzも、Migosの功績を改めて主張している。",
+    "why_ja": "AllHipHopが報道。グループの影響力をどう評価するかは、ファンの間でも意見が分かれやすいテーマ。",
+    "debate_ja": "Migosは現代ヒップホップの土台を作った？あなたの評価は？",
+    "line_point": "Quavo、今のラッパーはMigosの影響を認めていないと主張。Murda Beatzも同調",
+    "reels": [
+     {
+      "hook": "Migosの功績、過小評価されてる？",
+      "angle": "Quavoの発言の事実→影響は正当に評価されているかという論点→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "Murda BeatzもMigosを援護",
+      "angle": "プロデューサー側の主張を紹介しつつ、Migosの代表曲を振り返り、今のシーンとの共通点を検証する"
+     }
+    ]
+   },
+   {
+    "id": "s30",
+    "title_ja": "Travis Scott、名前を変え2027年の新アルバムを示唆",
+    "genre": "Hip-Hop",
+    "summary_ja": "Travis Scottが名前を変え、2027年に新アルバムを出す可能性を示唆したと報じられている。Mike Deanとスタジオに戻り、新曲も予告している。",
+    "why_ja": "ComplexとHotNewHipHopが報道。『GTAVI: The Album』収録の「Burn This Shit Down」はYouTube音楽チャートで米4位・英3位、動画は約1736万回再生されている。",
+    "debate_ja": "アーティストの改名、イメージ刷新としてアリ？ナシ？",
+    "line_point": "Travis Scott、改名し2027年の新作を示唆。GTAVI曲はYouTube米4位・英3位",
+    "reels": [
+     {
+      "hook": "改名って、正直アリだと思う？",
+      "angle": "改名と新作示唆の事実→改名はプラスかという論点→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "ゲームの曲がチャート米4位",
+      "angle": "GTAVIの曲が米英のチャート上位に入った数字を読み解き、ゲームと音楽ヒットの関係を解説する"
+     }
+    ]
+   },
+   {
+    "id": "s18",
+    "title_ja": "Justin Bieber、カメラマンを押したように見える場面",
+    "genre": "POP",
+    "summary_ja": "Justin Bieberが、アスペンのレストランの外でカメラマンを押したように見える場面があったと報じられている。妻Haileyとの大晦日のディナーの後だったという。",
+    "why_ja": "ComplexとAllHipHopが報道。私生活を追う取材と、それに対する有名人の反応のあり方が改めて注目されている。",
+    "debate_ja": "パパラッチへの有名人の反応、どこまで理解できる？",
+    "line_point": "Justin Bieber、大晦日のディナー後にカメラマンを押したように見える場面と報道",
+    "reels": [
+     {
+      "hook": "気持ちは分かる？それともNG？",
+      "angle": "報道された事実→プライバシーと取材の線引きという論点→自分の見解→コメントで意見を募る"
+     },
+     {
+      "hook": "有名人とパパラッチ、何が問題？",
+      "angle": "有名人とパパラッチの関係を一般論として整理し、報道のされ方の注意点もあわせて解説する"
+     }
+    ]
+   }
+  ],
+  "runners_up": {
+   "Dance": [
+    {
+     "id": "s20",
+     "title_ja": "SHMとLykke Li、「Happiness Is So Sad」アコースティック版",
+     "note": "Swedish House MafiaとLykke Liが、同曲のアコースティック版を公開。"
+    },
+    {
+     "id": "s47",
+     "title_ja": "ノーザン・ソウルの先駆的DJ、Russ Winstanleyが死去",
+     "note": "Wigan Casinoのオールナイターを始め、ノーザン・ソウル運動の拠点にしたDJ。"
+    }
+   ],
+   "POP": [
+    {
+     "id": "s45",
+     "title_ja": "Anne Hathaway、Taylor Swiftとのコラボに前向き",
+     "note": "Anne HathawayがTaylor Swiftとのコラボに乗り気だと語ったと報道。"
+    },
+    {
+     "id": "s16",
+     "title_ja": "Ninajirachi、ビザの問題で米国ツアーを中止",
+     "note": "本人は、自分ではどうにもできず、できることはすべて試したとコメント。"
+    }
+   ],
+   "Hip-Hop": [
+    {
+     "id": "s19",
+     "title_ja": "Marco Rubio、大晦日パーティーでPitbull「Fireball」を熱唱",
+     "note": "Trump氏のパーティーで、Rubio氏がPitbullの曲を歌う姿が報じられた。"
+    },
+    {
+     "id": "s15",
+     "title_ja": "GloRillaの美容アプリGloVerse、ベータ版を卒業",
+     "note": "5800人以上の美容のプロが参加した状態で、元日に正式スタート。"
+    }
+   ],
+   "Other": [
+    {
+     "id": "s44",
+     "title_ja": "Kanye West、2001年の貴重なスタジオ映像が発掘",
+     "note": "若き日のKanyeがSmif-N-Wessunにビートを聴かせる、下積み時代の裏話。"
+    },
+    {
+     "id": "s22",
+     "title_ja": "30周年を迎える1997年の名盤たち",
+     "note": "2027年で30周年を迎える、1997年リリースの名盤を振り返る企画。"
+    },
+    {
+     "id": "s50",
+     "title_ja": "全米最高27位の名曲27選",
+     "note": "Dolly Parton、Britney Spears、Beyoncéらの、Hot 100最高27位の曲という意外な切り口。"
+    }
+   ]
+  },
+  "japan_tours": [
+   {
+    "id": "s1",
+    "title_ja": "Radiohead、19年ぶり単独来日公演の詳細を発表",
+    "note": "計5公演。チケットの種類なども発表された。"
+   },
+   {
+    "id": "s2",
+    "title_ja": "Bruno Mars、2027年日本公演の公式グッズを公開",
+    "note": "2027年日本公演の公式グッズ情報が明らかに。"
+   },
+   {
+    "id": "s11",
+    "title_ja": "JET、9年ぶりの来日ツアー決定",
+    "note": "「Are You Gonna Be My Girl」など代表曲満載の特別公演。"
+   },
+   {
+    "id": "s13",
+    "title_ja": "Megadeth、2月にフェアウェル・ジャパン・ツアー",
+    "note": "公式グッズ全50型の予約受付は1/4（月）23:59まで。"
+   },
+   {
+    "id": "s25",
+    "title_ja": "The Weeknd、天野喜孝アートワークの来日記念盤",
+    "note": "亜蘭知子を迎えた新録「Out Of Time」の配信も決定。"
+   }
+  ],
+  "tour_candidates": 5
+ },
+ "compare": null,
+ "candidates": [
+  {
+   "id": "s0",
+   "label": "Louie Pérez, Los Lobos co-founder, dies at 73",
+   "artists": [
+    "Los Lobos"
+   ],
+   "genre": "Other",
+   "kind": "death",
+   "talk": 1,
+   "outlets": [
+    "BBC",
+    "Billboard",
+    "Consequence",
+    "NME",
+    "Pitchfork",
+    "Rolling Stone",
+    "The Guardian"
+   ],
+   "n_outlets": 7,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC",
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 7,
+   "score": 9,
+   "latest": "2027-01-02T08:34:17+00:00",
+   "articles": [
+    {
+     "outlet": "NME",
+     "title": "Los Lobos co-founder Louie Pérez dies aged 73",
+     "link": "https://www.nme.com/news/music/los-lobos-co-founder-louie-perez-dies-aged-73-3980130",
+     "published": "2027-01-02T08:34:17+00:00",
+     "summary": "He was the Grammy-winning Californian band's original drummer and principal lyricist The post Los Lobos co-founder Louie Pérez dies aged 73 appeared first on NME ."
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
+     "link": "https://pitchfork.com/story/louie-perez-guitarist-and-lyricist-of-los-lobos-dies-at-73/",
+     "published": "2027-01-01T18:54:16+00:00",
+     "summary": "Initially a percussionist, Pérez co-founded the titanic Mexican American group alongside David Hidalgo"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73",
+     "link": "https://www.rollingstone.com/music/music-news/louis-perez-los-lobos-obituary-1235687334/",
+     "published": "2027-01-01T15:24:05+00:00",
+     "summary": "The musician co-founded the popular Latin group, who released 17 albums, in Los Angeles in 1973"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+     "link": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T13:48:33+00:00",
+     "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\""
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Los Lobos Co-Founder and Chicano Rock Pioneer Louie Pérez Dies at 73",
+     "link": "https://consequence.net/2027/01/los-lobos-louie-perez-diez/",
+     "published": "2027-01-01T11:38:14+00:00",
+     "summary": "Alongside his longtime songwriting partner David Hidalgo, Pérez helped shape the distinctive sound of the four-time Grammy-winning band. Los Lobos Co-Founder and Chicano Rock Pioneer Louie Pérez Dies at 73 Pedro Camacho"
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+     "link": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+     "published": "2027-01-01T09:59:43+00:00",
+     "summary": "Chart-topping band announce death of multi-instrumentalist and lyricist and pay tribute to ‘a life of music, friendship, laughter and brotherhood’ Louie Pérez, the songwriter and multi-instrumentalist who cofounded the chart-topping Latin r"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73",
+     "link": "https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/",
+     "published": "2027-01-01T04:53:52+00:00",
+     "summary": "\"There are no words to express the depth of our loss,\" Los Lobos wrote in a statement on New Year's Eve."
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "C8zqdfV5K2c",
+    "title": "Muere Louie Pérez, fundador de la emblemática banda Los Lobos | Noticias Telemundo",
+    "channel": "Noticias Telemundo",
+    "published": "2027-01-01T13:28:52Z",
+    "hours_since": 20,
+    "views": 49283,
+    "url": "https://www.youtube.com/watch?v=C8zqdfV5K2c",
+    "views_per_hour": 2464
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s14",
+   "label": "K-pop star Rain performs New Year's Eve in Yangon, Myanmar",
+   "artists": [
+    "Rain"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 2,
+   "outlets": [
+    "BBC",
+    "Variety"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 3,
+   "latest": "2027-01-02T02:33:52+00:00",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+     "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-02T02:33:52+00:00",
+     "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years."
+    },
+    {
+     "outlet": "Variety",
+     "title": "K-Pop Star Rain Plays Yangon on New Year’s Eve, Agency Insists Myanmar Concert Had No Political Aim",
+     "link": "https://variety.com/2027/music/news/kpop-star-rain-plays-myanmar-show-un-expert-plea-1236987520/",
+     "published": "2027-01-01T17:28:30+00:00",
+     "summary": "K-pop star Rain went ahead with a New Year’s Eve concert in Yangon, Myanmar, despite appeals from a United Nations human rights expert and pro-democracy campaigners, with his agency saying on Friday that the appearance carried no political "
+    }
+   ],
+   "chart": [
+    {
+     "id": "jAXzWwo5e4o",
+     "title": "【第68回 輝く！レコード大賞 披露曲】超特急『ガチ夢中！』from 超特急 BULLET TRAIN 1st DOME LIVE 「Signal」",
+     "channel": "超特急",
+     "published": "2026-12-30T13:00:10Z",
+     "hours_since": 68,
+     "views": 611921,
+     "url": "https://www.youtube.com/watch?v=jAXzWwo5e4o",
+     "region": "JP",
+     "rank": 9
+    }
+   ],
+   "video": {
+    "id": "jAXzWwo5e4o",
+    "title": "【第68回 輝く！レコード大賞 披露曲】超特急『ガチ夢中！』from 超特急 BULLET TRAIN 1st DOME LIVE 「Signal」",
+    "channel": "超特急",
+    "published": "2026-12-30T13:00:10Z",
+    "hours_since": 68,
+    "views": 611921,
+    "url": "https://www.youtube.com/watch?v=jAXzWwo5e4o",
+    "region": "JP",
+    "rank": 9
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s31",
+   "label": "Smashing Pumpkins perform on New Year's Eve in Chicago with Frank Iero",
+   "artists": [
+    "Smashing Pumpkins",
+    "My Chemical Romance"
+   ],
+   "genre": "Other",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "Consequence",
+    "NME",
+    "Rolling Stone"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2027-01-01T14:43:48+00:00",
+   "articles": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Watch the Smashing Pumpkins Perform ‘1979’ on New Year’s Eve in Chicago",
+     "link": "https://www.rollingstone.com/music/music-news/smashing-pumpkins-perform-new-years-eve-chicago-1235685443/",
+     "published": "2027-01-01T14:43:48+00:00",
+     "summary": "My Chemical Romance’s Frank Iero joined the band for their hometown set"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "The Smashing Pumpkins Perform with MCR’s Frank Iero on New Year’s Rockin’ Eve",
+     "link": "https://consequence.net/2027/01/smashing-pumpkins-frank-iero-new-years-rockin-eve/",
+     "published": "2027-01-01T13:23:30+00:00",
+     "summary": "Billy Corgan and co. rang in the New Year with a three-song set from Chicago's Navy Pier. The Smashing Pumpkins Perform with MCR’s Frank Iero on New Year’s Rockin’ Eve Spencer Kaufman"
+    },
+    {
+     "outlet": "NME",
+     "title": "Watch Smashing Pumpkins ring in 2027 with My Chemical Romance’s Frank Iero at hometown New Year’s Eve show",
+     "link": "https://www.nme.com/news/music/smashing-pumpkins-2027-my-chemical-romance-frank-iero-new-years-eve-show-3980122",
+     "published": "2027-01-01T11:23:46+00:00",
+     "summary": "The guitarist stepped in for James Iha and Kiki Wong, having been a fan of the band since 1993 The post Watch Smashing Pumpkins ring in 2027 with My Chemical Romance’s Frank Iero at hometown New Year’s Eve show appeared first on NME ."
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "0mtDCsnQTC8",
+    "title": "The Smashing Pumpkins - \"1979\" | New Years Rockin Eve 2027",
+    "channel": "Dick Clark's New Year's Rockin' Eve",
+    "published": "2027-01-01T09:30:21Z",
+    "hours_since": 24,
+    "views": 535341,
+    "url": "https://www.youtube.com/watch?v=0mtDCsnQTC8",
+    "views_per_hour": 22306
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s5",
+   "label": "Robbie Williams defends Justin Timberlake after docuseries backlash",
+   "artists": [
+    "Justin Timberlake",
+    "Robbie Williams"
+   ],
+   "genre": "POP",
+   "kind": "beef",
+   "talk": 2,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-02T05:05:57+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Robbie Williams Defends Justin Timberlake After Docuseries Backlash: 'Have We Lost Our Minds?'",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZEJQMDY0SlFuZ1o2eFRlNkd0WVhBWWRwOFgzUXJwMlhKak5OMTdUalNhaG1VcDJuWllsVktEWTNDSUxhaktMTDdjWTdxdXBhLWZ6a1M2WWRwY3d5TDAxdkhmb0M0YUJMWUJwVEZCekRjM3hmSXBFSlNiRlhsVXlWd3hxcThsTi1zdTdBRXFuaDBHbmlUN2lZMEJfVzFOMm10WnlYU2hRRQ?oc=5",
+     "published": "2027-01-02T05:05:57+00:00",
+     "summary": "Robbie Williams Defends Justin Timberlake After Docuseries Backlash: 'Have We Lost Our Minds?' Complex"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s10",
+   "label": "Charleston White plans to sue Lil Baby's 4PF after Miami nightclub brawl",
+   "artists": [
+    "Charleston White",
+    "Lil Baby"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "legal",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-02T03:42:11+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Charleston White Threatens To Sue Lil Baby’s 4PF Crew & Miami Nightclub After Brawl",
+     "link": "https://allhiphop.com/news/charleston-white-lil-baby-4pf-booby-trap-lawsuit-threat/",
+     "published": "2027-01-02T03:42:11+00:00",
+     "summary": "Charleston White says he plans to sue B#### Trap and Lil Baby's 4PF crew following an alleged assault at a Miami nightclub."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s12",
+   "label": "Quavo seeks more credit for Migos' influence on modern hip-hop",
+   "artists": [
+    "Quavo",
+    "Migos"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-02T03:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Quavo Wants More Credit For Migos’ Influence On Modern Hip-Hop",
+     "link": "https://allhiphop.com/news/quavo-wants-more-credit-for-migos-influence-on-modern-hip-hop/",
+     "published": "2027-01-02T03:00:00+00:00",
+     "summary": "Quavo says today's rappers aren't recognizing the roots of their own sound as Murda Beatz shares his renewed case for Migos."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s38",
+   "label": "Tyler, the Creator claims he was victim of smear campaign",
+   "artists": [
+    "Tyler, the Creator"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "interview",
+   "talk": 2,
+   "outlets": [
+    "HotNewHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-01T13:37:16+00:00",
+   "articles": [
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Tyler, the Creator Claims He Was The Victim Of A Smear Campaign",
+     "link": "https://www.hotnewhiphop.com/1019258-tyler-the-creator-victim-of-smear-campaign",
+     "published": "2027-01-01T13:37:16+00:00",
+     "summary": "Tyler, the Creator has been hit with loads of criticism on social media this year, and he believes it's all part of a smear campaign. The post Tyler, the Creator Claims He Was The Victim Of A Smear Campaign appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s18",
+   "label": "Justin Bieber appears to shove photographer in Aspen",
+   "artists": [
+    "Justin Bieber"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop",
+    "Complex"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2027-01-02T02:05:15+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Justin Bieber Appears to Shove Photographer In Aspen",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR0tYSFJSdmJocW9aajZDMDZVb1dsNTIxU3F2ajdvZkg5OGZTOEh3LThUWEdETGZvNzA5Q3otSjBwZVBxZC0xQU9wcjE1cmZGYWYwb0xjRERqaHNJTi05RUhRckR3eEQxZ0hvajIyc0hRVWMyYlZfWDRJTFlKanJSVjE4ZTM0Y0lqMWhYOVRBOEQzYUpLdUc4?oc=5",
+     "published": "2027-01-02T02:05:15+00:00",
+     "summary": "Justin Bieber Appears to Shove Photographer In Aspen Complex"
+    },
+    {
+     "outlet": "AllHipHop",
+     "title": "Justin Bieber Appears To Shove Photographer After New Year’s Eve Dinner In Aspen",
+     "link": "https://allhiphop.com/news/justin-bieber-appears-shove-photographer-new-years-eve-aspen/",
+     "published": "2027-01-02T01:15:00+00:00",
+     "summary": "Justin Bieber appears to push a photographer outside an Aspen restaurant after another holiday outing with his wife Hailey."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s30",
+   "label": "Travis Scott changes name and hints at 2027 album",
+   "artists": [
+    "Travis Scott"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "announcement",
+   "talk": 1,
+   "outlets": [
+    "Complex",
+    "HotNewHipHop"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2027-01-01T22:31:32+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Travis Scott Teases New Music as He Gets Back in the Studio With Mike Dean",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbFVOaTNGRmxzbTROUmZQUjFxLWdJMDFjRXRqaEZpZzV2ME5PakVFOXQ4dDJDa2dFcFRRc3Yxei1mMGwzeG1fODhyZ2s5enNidG9QY19WTXV6TWVOQ00xTWFVNWxPSjlkbENxWTBuWDJ3a09mUWNrWC05OGpEUEdHQ3dhY1h0aUZ2WlFWYWRB?oc=5",
+     "published": "2027-01-01T22:31:32+00:00",
+     "summary": "Travis Scott Teases New Music as He Gets Back in the Studio With Mike Dean Complex"
+    },
+    {
+     "outlet": "HotNewHipHop",
+     "title": "Travis Scott Changes His Name And Hints At New Album In 2027",
+     "link": "https://www.hotnewhiphop.com/1019264-travis-scott-name-change-new-album",
+     "published": "2027-01-01T15:16:04+00:00",
+     "summary": "Travis Scott is looking to have a massive 2027, and it appears as though fans could be getting a brand-new album. The post Travis Scott Changes His Name And Hints At New Album In 2027 appeared first on HotNewHipHop ."
+    }
+   ],
+   "chart": [
+    {
+     "id": "vpx3xSFXfSo",
+     "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+     "channel": "Travis Scott",
+     "published": "2026-12-23T20:00:07Z",
+     "hours_since": 229,
+     "views": 17362755,
+     "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+     "region": "GB",
+     "rank": 3
+    },
+    {
+     "id": "vpx3xSFXfSo",
+     "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+     "channel": "Travis Scott",
+     "published": "2026-12-23T20:00:07Z",
+     "hours_since": 229,
+     "views": 17362755,
+     "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+     "region": "US",
+     "rank": 4
+    }
+   ],
+   "video": {
+    "id": "vpx3xSFXfSo",
+    "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+    "channel": "Travis Scott",
+    "published": "2026-12-23T20:00:07Z",
+    "hours_since": 229,
+    "views": 17362755,
+    "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+    "region": "GB",
+    "rank": 3
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s28",
+   "label": "Chappell Roan, Sabrina Carpenter tease new music for 2027",
+   "artists": [
+    "Chappell Roan",
+    "Sabrina Carpenter"
+   ],
+   "genre": "POP",
+   "kind": "announcement",
+   "talk": 1,
+   "outlets": [
+    "Consequence",
+    "Rolling Stone"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2027-01-01T21:57:02+00:00",
+   "articles": [
+    {
+     "outlet": "Consequence",
+     "title": "Chappell Roan, Sabrina Carpenter Tease New Music to Kick Off 2027",
+     "link": "https://consequence.net/2027/01/chappell-roan-sabrina-carpenter-new-music-2027/",
+     "published": "2027-01-01T21:57:02+00:00",
+     "summary": "2027 is shaping to be a big year for pop music as both Roan and Chappelle Roan teased new projects on New Year's Eve. Chappell Roan, Sabrina Carpenter Tease New Music to Kick Off 2027 Alex Young"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Chappell Roan Says ‘Fun’ New Album is ‘80% Written’: ‘I’m Happy Again’",
+     "link": "https://www.rollingstone.com/music/music-news/chappell-roan-new-album-80-written-fan-letter-1235687366/",
+     "published": "2027-01-01T18:11:38+00:00",
+     "summary": "The pop star called 2026 \"maybe the worst year of my life\""
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s45",
+   "label": "Anne Hathaway says she's 'so down' to collaborate with Taylor Swift",
+   "artists": [
+    "Taylor Swift",
+    "Anne Hathaway"
+   ],
+   "genre": "POP",
+   "kind": "interview",
+   "talk": 1,
+   "outlets": [
+    "Billboard",
+    "Rolling Stone"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2027-01-01T20:49:29+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Here’s What Anne Hathaway Said About a Potential Taylor Swift Collaboration",
+     "link": "https://www.billboard.com/music/music-news/anne-hathaway-taylor-swift-potential-collaboration-1236415929/",
+     "published": "2027-01-01T20:49:29+00:00",
+     "summary": "The Odyssey star has previously cited Swift as an inspiration."
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Anne Hathaway Says She’s ‘So Down’ to Collaborate With Taylor Swift",
+     "link": "https://www.rollingstone.com/music/music-news/anne-hathaway-taylor-swift-collaboration-interview-1235687381/",
+     "published": "2027-01-01T18:51:19+00:00",
+     "summary": "The pop star announced she was planning to direct her feature debut film back in 2022"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s47",
+   "label": "Russ Winstanley obituary: Pioneering northern soul DJ",
+   "artists": [
+    "Russ Winstanley"
+   ],
+   "genre": "Dance",
+   "kind": "death",
+   "talk": 1,
+   "outlets": [
+    "The Guardian"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "The Guardian"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2027-01-01T14:47:39+00:00",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "title": "Russ Winstanley obituary",
+     "link": "https://www.theguardian.com/music/2027/jan/01/russ-winstanley-obituary",
+     "published": "2027-01-01T14:47:39+00:00",
+     "summary": "Pioneering DJ who launched the all-nighters that turned Wigan Casino into a focal point of the northern soul movement Among the small group of club disc jockeys whose dedication to unearthing obscure Black American dance records gave birth "
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "_Vi9SAtLweM",
+    "title": "Wigan Casino DJ Russ Winstanley Dies at 74 | Northern Soul Tribute – Three Before Eight",
+    "channel": "Breaking News Jingles",
+    "published": "2026-12-30T16:50:38Z",
+    "hours_since": 65,
+    "views": 22066,
+    "url": "https://www.youtube.com/watch?v=_Vi9SAtLweM",
+    "views_per_hour": 339
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s17",
+   "label": "Alicia Keys to host 2027 Grammy Awards (third time)",
+   "artists": [
+    "Alicia Keys"
+   ],
+   "genre": "POP",
+   "kind": "award",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop",
+    "Billboard",
+    "Pitchfork"
+   ],
+   "n_outlets": 3,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 3,
+   "score": 3,
+   "latest": "2027-01-02T02:15:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Alicia Keys Lands Third Grammy Hosting Gig, A First For Women",
+     "link": "https://allhiphop.com/news/alicia-keys-2027-grammys-host-first-woman-three-times/",
+     "published": "2027-01-02T02:15:00+00:00",
+     "summary": "Alicia Keys announces her third Grammy hosting gig during the New Year's special as the awards prepare to return to ABC."
+    },
+    {
+     "outlet": "Pitchfork",
+     "title": "Alicia Keys to Host 2027 Grammys",
+     "link": "https://pitchfork.com/story/alicia-keys-to-host-2027-grammys/",
+     "published": "2027-01-01T15:12:34+00:00",
+     "summary": "Seventeen-statuette holder Keys returns after hosting in 2019 and 2020"
+    },
+    {
+     "outlet": "Billboard",
+     "title": "Alicia Keys Set to Host 2027 Grammys",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMENSbFV4NkthU3g1RDN4WEpTaVNzMjA2dUZuNjlFQi0zaEJSTnNkUDBYdjE4NW9WOXgtR1ZwNWRUdzNhZ1BNRG5ENkdtZXNELURMelhpMEpjeDBJMXM1bVVRcnRZQ0NpTTU5eG1GZUZlSHpFQ0tEeWo4Z1d5aHpDR1dwdUR3a0E?oc=5",
+     "published": "2027-01-01T06:37:04+00:00",
+     "summary": "Alicia Keys Set to Host 2027 Grammys Billboard"
+    }
+   ],
+   "chart": [],
+   "video": {
+    "id": "fLqXuEXKtIg",
+    "title": "Alicia Keys is Hosting the 2027 Grammys!",
+    "channel": "ABC",
+    "published": "2027-01-01T05:18:42Z",
+    "hours_since": 28,
+    "views": 17093,
+    "url": "https://www.youtube.com/watch?v=fLqXuEXKtIg",
+    "views_per_hour": 610
+   },
+   "shortlisted": true
+  },
+  {
+   "id": "s8",
+   "label": "Tiwa Savage named UN Global Advocate for Women and Girls",
+   "artists": [
+    "Tiwa Savage"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 1,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-02T04:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Tiwa Savage Named UN Global Advocate For Women And Girls",
+     "link": "https://allhiphop.com/news/tiwa-savage-named-un-global-advocate-for-women-and-girls/",
+     "published": "2027-01-02T04:00:00+00:00",
+     "summary": "Tiwa Savage joins the United Nations' global campaign to protect women and girls after working with survivors in Malawi."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s16",
+   "label": "Ninajirachi cancels U.S. tour due to visa issues",
+   "artists": [
+    "Ninajirachi"
+   ],
+   "genre": "POP",
+   "kind": "tour",
+   "talk": 1,
+   "outlets": [
+    "Pitchfork"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-02T02:21:22+00:00",
+   "articles": [
+    {
+     "outlet": "Pitchfork",
+     "title": "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
+     "link": "https://pitchfork.com/story/ninajirachi-cancels-us-tour-due-to-visa-issues/",
+     "published": "2027-01-02T02:21:22+00:00",
+     "summary": "“This has been completely out of my control and I have literally tried everything within my power,” she wrote online"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s27",
+   "label": "Tainy releasing new album 'Bestia' with Penélope Cruz narration",
+   "artists": [
+    "Tainy"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Consequence",
+    "Pitchfork"
+   ],
+   "n_outlets": 2,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 2,
+   "score": 2,
+   "latest": "2027-01-01T19:42:22+00:00",
+   "articles": [
+    {
+     "outlet": "Pitchfork",
+     "title": "Tainy Releasing New Album Bestia Next Week",
+     "link": "https://pitchfork.com/story/tainy-releasing-new-album-bestia-next-week/",
+     "published": "2027-01-01T19:42:22+00:00",
+     "summary": "Penélope Cruz narrates a trailer for the Data follow-up"
+    },
+    {
+     "outlet": "Consequence",
+     "title": "Bad Bunny Producer Tainy Teases Long-Awaited New Album BESTIA with Penélope Cruz-Narrated Video",
+     "link": "https://consequence.net/2027/01/tainy-new-album-teaser-penelope-cruz/",
+     "published": "2027-01-01T12:40:18+00:00",
+     "summary": "The follow-up to 2023’s DATA has already yielded collaborations with Karol G, Feid, Rauw Alejandro, and Jhayco. Bad Bunny Producer Tainy Teases Long-Awaited New Album BESTIA with Penélope Cruz-Narrated Video Pedro Camacho"
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s40",
+   "label": "Lana Del Rey reveals release dates for two new albums",
+   "artists": [
+    "Lana Del Rey"
+   ],
+   "genre": "POP",
+   "kind": "announcement",
+   "talk": 0,
+   "outlets": [
+    "BBC"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [
+    "BBC"
+   ],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 2,
+   "latest": "2027-01-01T11:19:42+00:00",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "title": "Lana Del Rey reveals release date for two new albums",
+     "link": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T11:19:42+00:00",
+     "summary": "The US star has also shared the tracklists on what will be her first studio albums since 2023."
+    }
+   ],
+   "chart": [],
+   "video": null,
+   "shortlisted": true
+  },
+  {
+   "id": "s3",
+   "label": "Cris O-D album 'To: La Femme Nikita With Love' features Jadakiss, Juelz Santana",
+   "artists": [
+    "Cris O-D",
+    "Jadakiss",
+    "Juelz Santana"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-02T06:14:19+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Connecticut’s Cris O-D Brings Out Jadakiss & Juelz Santana For Sixth Studio LP To: La Femme Nikita With Love",
+     "link": "https://allhiphop.com/music/connecticuts-cris-o-d-brings-out-jadakiss-juelz-santana-for-sixth-studio-lp-to-la-femme-nikita-with-love/",
+     "published": "2027-01-02T06:14:19+00:00",
+     "summary": "Connecticut’s Cris O-D goes bar-for-bar with Jadakiss and Juelz Santana on his sixth studio album, To: La Femme Nikita With Love, delivering 13 tracks of gritty East Coast lyricism and cinematic production."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s15",
+   "label": "GloRilla's beauty app GloVerse launches out of beta",
+   "artists": [
+    "GloRilla"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "business",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-02T02:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "GloRilla Brings GloVerse Out Of Beta With 5,800+ Beauty Professionals",
+     "link": "https://allhiphop.com/news/glorilla-gloverse-beauty-bookings-5800-professionals/",
+     "published": "2027-01-02T02:30:00+00:00",
+     "summary": "GloRilla's beauty app comes out of beta on New Year's Day with thousands of customers and professionals ready to connect."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s19",
+   "label": "Marco Rubio sings Pitbull's 'Fireball' at Trump New Year's Eve party",
+   "artists": [
+    "Pitbull"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "AllHipHop"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-02T01:30:00+00:00",
+   "articles": [
+    {
+     "outlet": "AllHipHop",
+     "title": "Marco Rubio Sings Along To Pitbull’s “Fireball” At Trump’s New Year’s Eve Party",
+     "link": "https://allhiphop.com/news/marco-rubio-pitbull-fireball-trump-new-years-eve/",
+     "published": "2027-01-02T01:30:00+00:00",
+     "summary": "Marco Rubio rings in 2027 with a Miami party anthem from Pitbull and puts his longtime love for Hip-Hop on display."
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s20",
+   "label": "Swedish House Mafia & Lykke Li release acoustic version of 'Happiness Is So Sad'",
+   "artists": [
+    "Swedish House Mafia",
+    "Lykke Li"
+   ],
+   "genre": "Dance",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-02T00:14:33+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Swedish House Mafia and Lykke Li Strip Back \"Happiness Is So Sad\" With New Acoustic Version",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa1ZxZ0xySk03NFRydnpzcEh5VWEzR2w3QTZCTGI0bnFDYmZfaXA2OGtGRUVSR1FZbU9YS3k1ZGgtUks1SFlocW9UTjF3OGlnOVFENl9NVjVab2RweWUtT0d2RmNqdGw5OHB6d0J2b3cwNG1VRGdGdkNES2F5d0JqY2s5YjB0ODVNX1NDQkRBSkZJVWc0VXN4TGZTcFJUU2VZbDNXZHlYZw?oc=5",
+     "published": "2027-01-02T00:14:33+00:00",
+     "summary": "Swedish House Mafia and Lykke Li Strip Back \"Happiness Is So Sad\" With New Acoustic Version Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s29",
+   "label": "Lizzo releases 'Flop Cake' video reflecting on 2026",
+   "artists": [
+    "Lizzo"
+   ],
+   "genre": "POP",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-01T21:37:41+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Lizzo Lights Candles for Her Worst Moments of 2026 in 'Flop Cake' Video",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdzJETzlsOTV5WVgyWEJuOUo1OHdBMVJjVzJlbkswd0U0WmgxNE5Qb2h1U2ZhVnQ3ZGZxNHlId1lwTlJlb1ZGVnpFeE5qOHJaWUFGdGkzSkI1eGNrakJVV2tFTVZLbHJiSm9jSVFjMG1MM0hMeEI3ZFRjZHF4QlN0NlVSWnRiQnBod09kSg?oc=5",
+     "published": "2027-01-01T21:37:41+00:00",
+     "summary": "Lizzo Lights Candles for Her Worst Moments of 2026 in 'Flop Cake' Video Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s26",
+   "label": "Black Coffee and Shimza launch KIN Group for world-class eventing",
+   "artists": [
+    "Black Coffee",
+    "Shimza"
+   ],
+   "genre": "Dance",
+   "kind": "business",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-01T21:14:24+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Black Coffee and Shimza Launch KIN Group to Bring 'World-Class Eventing' Home",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMkRLUURaeFVFVUM1VGhEV2JJQlJnNTB1cUxvOC1nUTJiZXVZbTRRdFRhU1p1SlhMbkw4Y0lxVFdWZkhlUk1xLXVybWM2VExmNHprT2lCLUYzd2w5aXRLZXFyTkJ3OGFoX294OTBsSDB5YzJCN1pBMmpoN1FlVjZLYl9KN3V4amh4VjBDeWYzR1Ezb1RCVGVCWWJHcEpfdHVYeElRcg?oc=5",
+     "published": "2027-01-01T21:14:24+00:00",
+     "summary": "Black Coffee and Shimza Launch KIN Group to Bring 'World-Class Eventing' Home Complex"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s46",
+   "label": "JoJo engaged to jazz pianist Emmet Cohen",
+   "artists": [
+    "JoJo"
+   ],
+   "genre": "POP",
+   "kind": "other",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-01T17:56:05+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlZQazdJeGlzcUItbm5pUFZac3R4SWRSc2N1S0xoUjZaakdaNDJ3Y1FQNzBseHVKODktejAtZmpZTWtmckhjQVBwRnQ0NWNCTE5vdDJuNkI1bHRzSWQ5bS16aVJCU1lRSGlpdThmWWRiQnhGM0xPbEJ0bGlIVjNIZnJ6TGtYOXpWZ3E4am15cjZDUG5TOVUycVBQbDFvc2Vu?oc=5",
+     "published": "2027-01-01T17:56:05+00:00",
+     "summary": "JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’ Billboard"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s34",
+   "label": "Otto Benson drops new ambient downtempo record 'Pocket Loops'",
+   "artists": [
+    "Otto Benson"
+   ],
+   "genre": "Dance",
+   "kind": "release",
+   "talk": 0,
+   "outlets": [
+    "Pitchfork"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-01T14:26:02+00:00",
+   "articles": [
+    {
+     "outlet": "Pitchfork",
+     "title": "Otto Benson Drops New Batch of Pocket Loops",
+     "link": "https://pitchfork.com/story/otto-benson-drops-new-batch-of-pocket-loops/",
+     "published": "2027-01-01T14:26:02+00:00",
+     "summary": "An ambient downtempo record is 2027’s new-year release from the NYC producer"
+    }
+   ],
+   "chart": [],
+   "shortlisted": true
+  },
+  {
+   "id": "s1",
+   "label": "Radiohead announce 19-year Japan tour, 5 shows",
+   "artists": [
+    "Radiohead"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "山陽新聞"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2027-01-02T08:01:40+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "レディオヘッド、“19年ぶり”単独来日公演が決定 計5公演＆チケット種類など発表【一覧】",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mczItaTMzbV9qclp3X1JqYkRqQjlxUW40RUlvVUl4SmZkdDFvZmlUZnNHUm5lWkYzNG10NXVNTUNJZ0ZmREQ1cTltWHBoaWpOeDNQLWxsSDE5Q2pQTDh6TTZnYw?oc=5",
+     "published": "2027-01-02T08:01:40+00:00",
+     "summary": "レディオヘッド、“19年ぶり”単独来日公演が決定 計5公演＆チケット種類など発表【一覧】 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s2",
+   "label": "Bruno Mars 2027 Japan tour merchandise revealed",
+   "artists": [
+    "Bruno Mars"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "djplumadventuretimes.com"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "djplumadventuretimes.com"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2027-01-02T06:42:21+00:00",
+   "articles": [
+    {
+     "outlet": "djplumadventuretimes.com",
+     "title": "ブルーノ・マーズ、2027年日本公演の公式グッズ情報が明らかに",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QZ1ltOVRGempxUG4yUlY1ZDY4UEp1ZkIzREdjbExRVFpsQlctbm9icVNPOTRSOHg0YzRLZ3V1b21ERzJSNUQ1M3ktMmQ2WjBfRVc4LU5KdVV2dlcxNUwtcWtOSEVVYXlsVzdma2pMRHdGS1k?oc=5",
+     "published": "2027-01-02T06:42:21+00:00",
+     "summary": "ブルーノ・マーズ、2027年日本公演の公式グッズ情報が明らかに https://djplumadventuretimes.com/"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s11",
+   "label": "JET announce 9-year Japan tour return",
+   "artists": [
+    "JET"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "山陽新聞"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2027-01-02T03:11:15+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "JET、9年ぶり来日ツアー決定 代表曲「Are You Gonna Be My Girl」など名曲満載の特別公演に",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IQkZlS0x4VWJJbjRuM05CZWxRaDk0ZV9rUVBzbHRHTlhGOW9RaGhDbTRnbEF6V29UME5zbUx2MGtpWFNBa3k2dzFDQjd0d0xFRHM2WDMzOEJLU1Rm?oc=5",
+     "published": "2027-01-02T03:11:15+00:00",
+     "summary": "JET、9年ぶり来日ツアー決定 代表曲「Are You Gonna Be My Girl」など名曲満載の特別公演に 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s13",
+   "label": "Megadeth farewell Japan tour merchandise pre-order ending",
+   "artists": [
+    "Megadeth"
+   ],
+   "genre": "Other",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "激ロック"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "激ロック"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2027-01-02T03:00:00+00:00",
+   "articles": [
+    {
+     "outlet": "激ロック",
+     "title": "【締切迫る！】MEGADETH公式バンド・マーチ予約受付、1/4（月）23:59でいよいよ終了！2月にフェアウェル・ジャパン・ツアーを控える彼らの\"Crossed Swords\"や\"Budokan\"デザインのバンドTシャツをはじめ、全50型がラインナップ！",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pUW91dE9PQkZvVmExV0xtQnVWWUUza1JRbVRTVmdud1ZXT3ZXZmp4X2k2UjdpVmdFX0NFX3NRMUdDREFhV3BJdnRiVklJVVRFTm55R0E4aVVfNDRDdHFkejNTQ0dYSDF2YUQ4bU9abzhxZ19qUnhNLUR3?oc=5",
+     "published": "2027-01-02T03:00:00+00:00",
+     "summary": "【締切迫る！】MEGADETH公式バンド・マーチ予約受付、1/4（月）23:59でいよいよ終了！2月にフェアウェル・ジャパン・ツアーを控える彼らの\"Crossed Swords\"や\"Budokan\"デザインのバンドTシャツをはじめ、全50型がラインナップ！ 激ロック"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s25",
+   "label": "The Weeknd Japan tour commemorative release with Yoshitaka Amano artwork",
+   "artists": [
+    "The Weeknd"
+   ],
+   "genre": "POP",
+   "kind": "japan_tour",
+   "talk": 0,
+   "outlets": [
+    "山陽新聞"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "山陽新聞"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": true,
+   "is_tour": true,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2027-01-01T22:27:34+00:00",
+   "articles": [
+    {
+     "outlet": "山陽新聞",
+     "title": "ザ・ウィークエンドの来日記念盤発売、アートワークを天野喜孝が担当 亜蘭知子を迎えた新録「Out Of Time」も配信決定",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02MXVGVWk2dzQyaUdGVWNOVmxGZjZ0SEprN1RMNUtRMWdVcEh4UnRFVEZMeGxGbDZ2OUQ5Y3ZvUko4UDZKdkJaX2xxcE1oRWd4OVdHU1dXMy1BSUhnejBRMg?oc=5",
+     "published": "2027-01-01T22:27:34+00:00",
+     "summary": "ザ・ウィークエンドの来日記念盤発売、アートワークを天野喜孝が担当 亜蘭知子を迎えた新録「Out Of Time」も配信決定 山陽新聞"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s6",
+   "label": "Enrique Iglesias album retrospective: 1999's 'Enrique'",
+   "artists": [
+    "Enrique Iglesias"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2027-01-02T04:12:03+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "エンリケ・イグレシアス『Enrique』：世界的スターへの飛躍を果たしたアルバム",
+     "link": "https://www.udiscovermusic.jp/stories/enrique-iglesias-enrique-album",
+     "published": "2027-01-02T04:12:03+00:00",
+     "summary": "エンリケ・イグレシアスが英語圏へ進出した1999年のセルフタイトル作『Enrique』を振り返る。「Bailamos」「Be With You」、ホイットニー・ヒューストンとのデュエットなど、ラテン・ポップのスターが世界へ羽ばたいた転機となる一作。 The post エンリケ・イグレシアス『Enrique』：世界的スターへの飛躍を果たしたアルバム appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s7",
+   "label": "Smokey Robinson & The Miracles 1968 album 'Special Occasion' retrospective",
+   "artists": [
+    "Smokey Robinson & The Miracles"
+   ],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2027-01-02T04:07:09+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "スモーキー・ロビンソン＆ザ・ミラクルズ『Special Occasion』解説：R&B首位に返り咲いた名作",
+     "link": "https://www.udiscovermusic.jp/stories/smokey-robinson-miracles-special-occasion-album",
+     "published": "2027-01-02T04:07:09+00:00",
+     "summary": "スモーキー・ロビンソン＆ザ・ミラクルズの1968年作『Special Occasion』。3曲のR&Bヒットを収録し、約3年ぶりにR&Bアルバム・チャートで首位に立った名作を振り返る。 The post スモーキー・ロビンソン＆ザ・ミラクルズ『Special Occasion』解説：R&B首位に返り咲いた名作 appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s9",
+   "label": "Jay-Z career retrospective: Rapper and businessman",
+   "artists": [
+    "Jay-Z"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2027-01-02T03:43:23+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "ジェイ・Zの経歴：実業家の顔も持つブルックリン出身のヒップホップ・アイコン",
+     "link": "https://www.udiscovermusic.jp/stories/jay-z-2",
+     "published": "2027-01-02T03:43:23+00:00",
+     "summary": "ジェイ・Zは存命のラッパーの中で屈指の知名度を誇り、数十年のキャリアを通して『The Blueprint』や『Reasonable Doubt』といった傑作アルバムを残してきた。 The post ジェイ・Zの経歴：実業家の顔も持つブルックリン出身のヒップホップ・アイコン appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s49",
+   "label": "Best EDM songs of 2026 ranking",
+   "artists": [],
+   "genre": "Dance",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "EDM.com"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-02T00:46:01+00:00",
+   "articles": [
+    {
+     "outlet": "EDM.com",
+     "title": "The Best EDM Songs of 2026",
+     "link": "https://edm.com/music-releases/best-edm-songs-2026/",
+     "published": "2027-01-02T00:46:01+00:00",
+     "summary": "Discover and listen to our top 100 dance tracks of 2026. The post The Best EDM Songs of 2026 appeared first on EDM ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s21",
+   "label": "Nirvana retrospective: Bleach, Nevermind, In Utero",
+   "artists": [
+    "Nirvana"
+   ],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2027-01-02T00:14:06+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "ニルヴァーナ/Nirvanaの軌跡：グランジを超えてロック史に刻まれた3枚の名盤と伝説",
+     "link": "https://www.udiscovermusic.jp/stories/nirvana",
+     "published": "2027-01-02T00:14:06+00:00",
+     "summary": "ニルヴァーナの結成から『Bleach』『Nevermind』『In Utero』、ライヴ盤や編集盤までを振り返る。 The post ニルヴァーナ/Nirvanaの軌跡：グランジを超えてロック史に刻まれた3枚の名盤と伝説 appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s48",
+   "label": "Music release calendar for upcoming 2027 albums",
+   "artists": [],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-01T23:52:28+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
+     "link": "https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/",
+     "published": "2027-01-01T23:52:28+00:00",
+     "summary": "We'll be updating this list as music acts announce their new projects, so keep checking back for the latest release dates!"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s44",
+   "label": "Rare Kanye West 2001 studio footage surfaces with Smif-N-Wessun",
+   "artists": [
+    "Kanye West",
+    "Smif-N-Wessun"
+   ],
+   "genre": "Hip-Hop",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Complex"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-01T23:48:29+00:00",
+   "articles": [
+    {
+     "outlet": "Complex",
+     "title": "Rare Kanye West 2001 Studio Footage Surfaces, Shows Him Playing Beats for Smif-N-Wessun",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc3lReVpXRVRaTjZqQkJaNzBid0FoYmhCTkd2Zmdkb0ctV25zdFhmYkRpYnZjcW13Zy1rb3A1SWNYa2xDejh5SUxCdTg2WkZjVGxYX1dZNnhod2VJcXQ3dW9VWENqSFFMV2JDVThzUVVFZkZETkZiOVRZQURuckdIc3lCdWtsQzdVM2JqeUk0Sm1oc2FWUEE0?oc=5",
+     "published": "2027-01-01T23:48:29+00:00",
+     "summary": "Rare Kanye West 2001 Studio Footage Surfaces, Shows Him Playing Beats for Smif-N-Wessun Complex"
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s22",
+   "label": "1997 album retrospective: 30-year anniversary",
+   "artists": [],
+   "genre": "Other",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [
+    "uDiscoverMusic Japan"
+   ],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 0,
+   "score": 1,
+   "latest": "2027-01-01T23:39:34+00:00",
+   "articles": [
+    {
+     "outlet": "uDiscoverMusic Japan",
+     "title": "1997年に発売されたアルバム・ベスト：30周年を迎える名盤たち",
+     "link": "https://www.udiscovermusic.jp/stories/best-1997-albums",
+     "published": "2027-01-01T23:39:34+00:00",
+     "summary": "おそらく多くの人には、1991年はニルヴァーナの『Nevermind』がリリースされたことで、グランジが躍進した年として広く記憶されているだろう。しかし1991年のアルバムのリストにはあらゆる分野の素晴らしい音楽が含まれることになる。 The post 1997年に発売されたアルバム・ベスト：30周年を迎える名盤たち appeared first on uDiscoverMusic | 洋楽についての音楽サイト ."
+    }
+   ],
+   "shortlisted": true
+  },
+  {
+   "id": "s50",
+   "label": "27 No. 27 Hot 100 hits retrospective",
+   "artists": [],
+   "genre": "POP",
+   "kind": "evergreen",
+   "talk": 0,
+   "outlets": [
+    "Billboard"
+   ],
+   "n_outlets": 1,
+   "jp_outlets": [],
+   "mainstream_outlets": [],
+   "visit_source": false,
+   "is_tour": false,
+   "n_overseas": 1,
+   "score": 1,
+   "latest": "2027-01-01T14:02:26+00:00",
+   "articles": [
+    {
+     "outlet": "Billboard",
+     "title": "27 No. 27 Hot 100 Hits for ‘27: Dolly Parton, Britney Spears, Beyoncé & More",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLTFoUzNMY1lrQW9EMHhmN0JpMlZ2LUhVcVE1QzRUN0tSenpYSHBLc1c0VjJqUWQ3bER2aElHYzBhVWFRbUs0YXhaekwzMHUzMDBlUlpJU2NWQWZUUDRrbkRNc3NBOUNZcDFiYnlpaWVlSnVVU3M3Vk00elFZSnNuX2NMSGRsZw?oc=5",
+     "published": "2027-01-01T14:02:26+00:00",
+     "summary": "27 No. 27 Hot 100 Hits for ‘27: Dolly Parton, Britney Spears, Beyoncé & More Billboard"
+    }
+   ],
+   "shortlisted": true
+  }
+ ],
+ "health": [
+  {
+   "name": "Mixmag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://mixmag.net/rss.xml",
+   "fetched": 80,
+   "kept": 0
+  },
+  {
+   "name": "DJ Mag",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://djmag.com/rss.xml",
+   "fetched": 15,
+   "kept": 0
+  },
+  {
+   "name": "Resident Advisor",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Ara.co%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 21
+  },
+  {
+   "name": "EDM.com",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://edm.com/.rss/full/",
+   "fetched": 10,
+   "kept": 1
+  },
+  {
+   "name": "Your EDM",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "failed",
+   "method": "取得できず",
+   "url": "",
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "name": "Billboard Dance",
+   "genre": "Dance",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Abillboard.com%20dance%20OR%20electronic%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 8
+  },
+  {
+   "name": "Billboard",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.billboard.com/feed/",
+   "fetched": 10,
+   "kept": 4
+  },
+  {
+   "name": "Rolling Stone",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "fetched": 10,
+   "kept": 9
+  },
+  {
+   "name": "Variety（Music）",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://variety.com/v/music/feed/",
+   "fetched": 10,
+   "kept": 2
+  },
+  {
+   "name": "NME",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.nme.com/news/music/feed",
+   "fetched": 10,
+   "kept": 2
+  },
+  {
+   "name": "Pitchfork",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "fetched": 30,
+   "kept": 5
+  },
+  {
+   "name": "Consequence",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://consequence.net/feed/",
+   "fetched": 15,
+   "kept": 7
+  },
+  {
+   "name": "The Fader",
+   "genre": "POP",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.thefader.com/feed/",
+   "fetched": 20,
+   "kept": 0
+  },
+  {
+   "name": "Complex",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acomplex.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 13
+  },
+  {
+   "name": "XXL",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.xxlmag.com/feed/",
+   "fetched": 35,
+   "kept": 0
+  },
+  {
+   "name": "HotNewHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.hotnewhiphop.com/feed",
+   "fetched": 10,
+   "kept": 7
+  },
+  {
+   "name": "Vibe",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.vibe.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "AllHipHop",
+   "genre": "Hip-Hop",
+   "group": "海外音楽",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://allhiphop.com/feed/",
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "name": "NME Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://nme-jp.com/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  {
+   "name": "Billboard JAPAN",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "前回のURL",
+   "url": "https://www.billboard-japan.com/d_news/doc.xml",
+   "fetched": 30,
+   "kept": 8
+  },
+  {
+   "name": "uDiscoverMusic Japan",
+   "genre": "POP",
+   "group": "日本",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.udiscovermusic.jp/feed",
+   "fetched": 15,
+   "kept": 5
+  },
+  {
+   "name": "CNN",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Acnn.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 31,
+   "kept": 7
+  },
+  {
+   "name": "BBC",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "fetched": 26,
+   "kept": 5
+  },
+  {
+   "name": "The Guardian",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "設定のURL",
+   "url": "https://www.theguardian.com/music/rss",
+   "fetched": 30,
+   "kept": 3
+  },
+  {
+   "name": "AP通信",
+   "genre": "General",
+   "group": "一般",
+   "status": "ok",
+   "method": "Googleニュース経由",
+   "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20music%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+   "keyword": false,
+   "fetched": 100,
+   "kept": 16
+  },
+  {
+   "name": "Live Nation H.I.P.（旧H.I.P.・Live Nation Japan）",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20OR%20%22Live%20Nation%22%20OR%20%22H.I.P.%22%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 1
+  },
+  {
+   "name": "クリエイティブマン",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%9E%E3%83%B3%20OR%20%22SUMMER%20SONIC%22%20OR%20%E3%82%B5%E3%83%9E%E3%82%BD%E3%83%8B%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 0
+  },
+  {
+   "name": "SMASH",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%20OR%20%22FUJI%20ROCK%22%20OR%20%E3%83%95%E3%82%B8%E3%83%AD%E3%83%83%E3%82%AF%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 9,
+   "kept": 1
+  },
+  {
+   "name": "ウドー音楽事務所",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%A6%E3%83%89%E3%83%BC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 22,
+   "kept": 3
+  },
+  {
+   "name": "キョードー東京",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%89%E3%83%BC%E6%9D%B1%E4%BA%AC%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 1,
+   "kept": 0
+  },
+  {
+   "name": "検索：来日公演",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%E5%85%AC%E6%BC%94%20%E6%B1%BA%E5%AE%9A%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 43,
+   "kept": 13
+  },
+  {
+   "name": "検索：初来日",
+   "genre": "General",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E5%88%9D%E6%9D%A5%E6%97%A5%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 37,
+   "kept": 14
+  },
+  {
+   "name": "検索：DJの来日",
+   "genre": "Dance",
+   "group": "来日",
+   "status": "ok",
+   "method": "Googleニュース検索",
+   "url": "https://news.google.com/rss/search?q=%E6%9D%A5%E6%97%A5%20DJ%20when%3A2d&hl=ja&gl=JP&ceid=JP:ja",
+   "keyword": true,
+   "fetched": 7,
+   "kept": 0
+  }
+ ],
+ "cost": {
+  "usd": 0.2778,
+  "jpy_per_usd": 150,
+  "detail": [
+   {
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 14120,
+    "output_tokens": 6184
+   },
+   {
+    "model": "claude-opus-5-5",
+    "input_tokens": 17775,
+    "output_tokens": 8085
+   }
+  ]
+ }
+}
